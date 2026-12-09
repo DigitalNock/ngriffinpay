@@ -8198,6 +8198,941 @@ export const BLOG_POSTS = [
       },
     ],
   },
+  {
+    slug: "labour-welfare-fund-lwf-2026-employer-guide",
+    title: "Labour Welfare Fund (LWF) in 2026: The Complete Employer Guide",
+    date: "2026-12-08",
+    category: "State Compliance",
+    author: "NGriffinPay Team",
+    image: I("labour-welfare-fund-lwf-2026-employer-guide.jpg"),
+    excerpt: "Labour Welfare Fund (LWF) in 2026: state-wise rates, due dates, 2026 changes in Karnataka, Haryana and Madhya Pradesh, penalties and a practical employer compliance checklist.",
+    content: [
+      {
+        type: "h2",
+        text: "Why LWF deserves a line on your 2026 compliance calendar",
+      },
+      {
+        type: "p",
+        text: "Labour Welfare Fund (LWF) is a small per-employee contribution, but in 2026 it is one of the easiest statutory dues to miss, because every state sets its own rate, frequency and due date. Karnataka widened its net in January 2026, Haryana raised its monthly cap, and the new labour codes are changing the wider compliance backdrop.",
+      },
+      {
+        type: "p",
+        text: "For a payroll team, the risk is rarely the amount, which is usually between ₹1 and ₹150 per employee per period. The risk is the calendar: a December deduction in one state, a June and December deduction in another, a monthly one in a third. A single missed cycle can trigger interest, penalties and an inspection question about every other statutory filing.",
+      },
+      {
+        type: "p",
+        text: "This guide explains what LWF is, how it works, what changed for 2026, and how to run it cleanly across states.",
+      },
+      {
+        type: "h2",
+        text: "The legal framework: state laws, no central Act",
+      },
+      {
+        type: "p",
+        text: "LWF has no central Act, no national portal and no uniform rate. Each contributing state runs its own Labour Welfare Fund Act through its own Welfare Board, which is why a company with offices in four states can face four rates and three payment cycles. Around 16 states and union territories levy it.",
+      },
+      {
+        type: "p",
+        text: "The state where the employee actually works decides whether LWF applies, not the state of the registered office.",
+      },
+      {
+        type: "p",
+        text: "**What the labour codes changed, and did not.** All four labour codes took effect on 21 November 2025, consolidating 29 central laws. State LWF Acts continue to apply unchanged. Central and state rules under the codes were still being finalised as of the government's reply in Parliament, so keep watching state notifications.",
+      },
+      {
+        type: "p",
+        text: "**What did change in 2026 at the state level:**",
+      },
+      {
+        type: "list",
+        items: [
+          "**Karnataka** cut its coverage threshold from more than 50 employees to 10 or more, from 7 January 2026, per law-firm reports (see the Karnataka section).",
+          "**Haryana** raised its monthly caps to ₹35 (employee) and ₹70 (employer) from 1 January 2026, notified in May 2026.",
+          "**Madhya Pradesh** raised the employer share from ₹30 to ₹50, with a ₹2,500 minimum per establishment, by a notification dated 28 January 2026.",
+          "**Maharashtra** (2024) and **Karnataka** (2025) rate increases are now in their first full compliance cycles.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "How LWF works: who pays, on whom, and when",
+      },
+      {
+        type: "p",
+        text: "LWF is usually a flat sum per employee, not a percentage of salary. Haryana is the exception, charging 0.2% of wages up to a cap. The money goes into a pooled fund run by the state Welfare Board, not into an individual account like PF.",
+      },
+      {
+        type: "p",
+        text: "**Who contributes.** The employee and the employer both contribute, and several states add a government share on top. The employer then remits the combined amount to the Board. In Maharashtra, for example, the employer remits ₹100 per employee per half-year (₹25 + ₹75), and the state adds ₹50 separately.",
+      },
+      {
+        type: "p",
+        text: "**Who is counted.** Liability attaches to employees on the establishment register on a cut-off date, usually 30 June and 31 December. Someone who joins on 1 July is not counted for the first half-year in Maharashtra. Exclusions differ by state:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Maharashtra** excludes managerial staff, supervisors earning above ₹3,500 a month, and apprentices.",
+          "**Tamil Nadu** excludes supervisors above ₹15,000 a month, apprentices and part-timers.",
+          "**Karnataka and Haryana** have no managerial or supervisory carve-out; everyone on the register counts.",
+        ],
+      },
+      {
+        type: "p",
+        text: "**How the deduction works.** The employee's share may be recovered only by deduction from wages. In Maharashtra it comes out of June and December wages, and a missed deduction can be made later only with the Inspector's written permission. The employer can never recover its own share from the employee, and failing to deduct is no defence for non-payment.",
+      },
+      {
+        type: "p",
+        text: "**Work location rules.** The state where the employee works decides the rate and calendar. When an employee transfers between states during a period, the payroll must switch to the new state's formula; pasting one state's logic into another's payroll over- or under-deducts.",
+      },
+      {
+        type: "h2",
+        text: "State-wise LWF rates and due dates for 2026",
+      },
+      {
+        type: "p",
+        text: "These are the figures best supported by statute-level sources as of 2 December 2026. Amounts are in rupees per employee. Rate cards copied across the web contain errors, so check the notes column before loading any rate into payroll.",
+      },
+      {
+        type: "table",
+        head: ["State / UT", "Employee", "Employer", "Frequency", "Due date", "Note"],
+        rows: [
+          ["Andhra Pradesh", "30", "70", "Yearly", "31 January", "–"],
+          [
+            "Chandigarh",
+            "5 per month",
+            "20 per month",
+            "Monthly, remitted half-yearly",
+            "15 October and 15 April",
+            "–",
+          ],
+          [
+            "Chhattisgarh",
+            "15",
+            "45",
+            "Half-yearly",
+            "15 July and 15 January",
+            "Employer minimum ₹1,500 per establishment",
+          ],
+          ["Delhi", "0.75", "2.25", "Half-yearly", "15 July and 15 January", "State adds ₹1.50"],
+          [
+            "Goa",
+            "Sources conflict",
+            "Sources conflict",
+            "Half-yearly or yearly",
+            "31 July and 31 January (statement)",
+            "₹10/₹30 per half-year, ₹60/₹180 and ₹120/₹360 all appear. Confirm with the Board",
+          ],
+          ["Gujarat", "6", "12", "Half-yearly", "15 July and 15 January", "–"],
+          [
+            "Haryana",
+            "0.2% of wages, max ₹35 per month",
+            "2× employee share, max ₹70 per month",
+            "Monthly",
+            "Annual deposit by 31 December",
+            "Caps rose from ₹34/₹68 on 1 January 2026",
+          ],
+          ["Karnataka", "50", "100", "Yearly", "15 January", "State adds ₹50. Deduct in December"],
+          [
+            "Kerala (LWF Act 1975)",
+            "45",
+            "45",
+            "Half-yearly",
+            "15 July and 15 January",
+            "Separate Act and Board below",
+          ],
+          [
+            "Kerala (Shops Act 2006)",
+            "50 per month",
+            "50 per month",
+            "Monthly",
+            "Separate Board",
+            "–",
+          ],
+          [
+            "Madhya Pradesh",
+            "10",
+            "50",
+            "Half-yearly",
+            "15 July and 15 January",
+            "Employer share raised from ₹30 on 30 January 2026; minimum ₹2,500 per establishment",
+          ],
+          [
+            "Maharashtra",
+            "25",
+            "75",
+            "Half-yearly",
+            "Payment by 15 July and 15 January; Form A-1 by 31 July and 31 January",
+            "Flat rate for all wages; state adds ₹50",
+          ],
+          [
+            "Odisha",
+            "20 per year",
+            "40 per year",
+            "Yearly, remitted half-yearly",
+            "15 July and 15 January",
+            "Form F",
+          ],
+          [
+            "Punjab",
+            "5 per month",
+            "20 per month",
+            "Monthly, remitted half-yearly",
+            "15 October and 15 April",
+            "A bill to raise rates was reported passed in July 2025; confirm status",
+          ],
+          [
+            "Tamil Nadu",
+            "20",
+            "40",
+            "Yearly",
+            "31 January, with Form A",
+            "One source gives 31 July; the Board's notice points to 31 January",
+          ],
+          ["Telangana", "2", "5", "Yearly", "31 January", "–"],
+          [
+            "West Bengal",
+            "3",
+            "30 or 15",
+            "Half-yearly",
+            "15 July and 15 January",
+            "Employer share ₹30 per a November 2024 notification; one source still shows ₹15",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "**States with no LWF payroll deduction.** Bihar, Rajasthan, Jharkhand, Assam, Himachal Pradesh, Jammu & Kashmir, Ladakh, Sikkim, Puducherry and the other North-Eastern states have no LWF Act. Uttar Pradesh and Uttarakhand have the Act but no contribution section, so there is no payroll deduction.",
+      },
+      {
+        type: "h2",
+        text: "Key states in detail",
+      },
+      {
+        type: "h3",
+        text: "Karnataka: the biggest 2026 change",
+      },
+      {
+        type: "p",
+        text: "Karnataka charges ₹50 from the employee and ₹100 from the employer per year, with the state adding ₹50, so the employer remits ₹150 per employee. The rates were raised from ₹20 and ₹40 by a notification dated 10 January 2025.",
+      },
+      {
+        type: "p",
+        text: "The bigger story is coverage. Law-firm and compliance sources report that the Karnataka Labour Welfare Fund (Amendment) Act, 2025 was operationalised on 7 January 2026, cutting the threshold from more than 50 employees to 10 or more, with newly covered establishments needing to register.",
+      },
+      {
+        type: "p",
+        text: "Practical points for Karnataka employers:",
+      },
+      {
+        type: "list",
+        items: [
+          "Everyone on the payroll counts. The Act has no managerial or supervisory exclusion.",
+          "Deduct in December payroll, pay and file by 15 January (Form F).",
+          "Payment is online through the Board's portal.",
+          "Interest after a demand notice runs at 12% a year for three months and 18% thereafter.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "Maharashtra: flat ₹25 and ₹75, slabs gone",
+      },
+      {
+        type: "p",
+        text: "A 2024 amendment replaced the old wage slabs with one flat rate of ₹25 (employee) and ₹75 (employer) per half-year for every employee on the register. The Board's own Form A-1 still prints the old slabs, and some payroll systems still apply ₹6 and ₹18 to lower-paid staff, which short-pays.",
+      },
+      {
+        type: "p",
+        text: "There are two dates to track. Payment is due before 15 July and 15 January. The Form A-1 return is due by 31 July and 31 January. Establishments with five or more persons are covered, and once covered, an establishment stays covered until headcount has been below five for three continuous months.",
+      },
+      {
+        type: "h3",
+        text: "Tamil Nadu: annual, December wages",
+      },
+      {
+        type: "p",
+        text: "Tamil Nadu collects ₹20 from the employee and ₹40 from the employer once a year from December wages, covering anyone who worked at least 30 days in the year. Payment goes with Form A by 31 January of the next year, per the Board's notice. Supervisors earning above ₹15,000 a month are excluded, which is a much higher cut-off than the older ₹3,500 figure still quoted on many rate cards.",
+      },
+      {
+        type: "h3",
+        text: "Haryana: the only percentage-based state",
+      },
+      {
+        type: "p",
+        text: "Haryana takes 0.2% of wages from the employee, capped at ₹35 a month from 1 January 2026, and twice that from the employer, capped at ₹70. The Haryana Labour Welfare Board's notification of 8 May 2026 confirmed the higher cap with effect from January, so January to April deductions made at the old ₹34 cap need review.",
+      },
+      {
+        type: "callout",
+        title: "Example",
+        text: "On a ₹20,000 monthly salary, 0.2% is ₹40, so the employee share is capped at ₹35 and the employer share is ₹70.",
+      },
+      {
+        type: "h3",
+        text: "Madhya Pradesh: higher employer share",
+      },
+      {
+        type: "p",
+        text: "Madhya Pradesh raised the employer rate from ₹30 to ₹50, and the minimum per establishment from ₹1,500 to ₹2,500, by a notification dated 28 January 2026. The first half-year at the new rate is the one ended 30 June 2026. The employee share stays at ₹10, and the Board's own guidelines page still shows the old employer figure.",
+      },
+      {
+        type: "h2",
+        text: "Compliance calendar, penalties and hidden liabilities",
+      },
+      {
+        type: "h3",
+        text: "What falls due next",
+      },
+      {
+        type: "p",
+        text: "The heaviest window is December to January, because the year-end and June-December cycles all close together.",
+      },
+      {
+        type: "table",
+        head: ["When", "What to do", "States"],
+        rows: [
+          [
+            "December payroll",
+            "Deduct the employee share",
+            "Karnataka, Tamil Nadu, and the December half-year in Maharashtra, Gujarat, Delhi, West Bengal, MP, Chhattisgarh, Odisha",
+          ],
+          ["31 December", "Deposit the year's contribution", "Haryana"],
+          [
+            "15 January",
+            "Pay both shares",
+            "Maharashtra, Gujarat, Delhi, West Bengal, MP, Chhattisgarh, Odisha, Karnataka",
+          ],
+          [
+            "31 January",
+            "Pay both shares (Tamil Nadu with Form A); Maharashtra Form A-1 return",
+            "Tamil Nadu, Andhra Pradesh, Telangana, Maharashtra (return)",
+          ],
+          ["15 April", "Remit October to March contributions", "Chandigarh, Punjab"],
+          ["15 July", "Pay January to June contributions", "Half-yearly states above"],
+          ["15 October", "Remit April to September contributions", "Chandigarh, Punjab"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Goa's half-yearly statement dates are 31 July and 31 January.",
+      },
+      {
+        type: "h3",
+        text: "Penalties and interest",
+      },
+      {
+        type: "p",
+        text: "In most states, non-payment is a recovery and interest problem rather than a prosecution problem. Contributions are recoverable as arrears of land revenue, and interest usually starts only after a demand notice of about 30 days. Indicative interest rates:",
+      },
+      {
+        type: "table",
+        head: ["State", "Interest after demand notice"],
+        rows: [
+          ["Maharashtra", "1.5% a month for three months, then 2% a month"],
+          ["Karnataka", "12% a year for three months, then 18% a year"],
+          ["Gujarat", "12% a year, then 18% a year"],
+          ["Goa", "2% a month, then 4.5% a month (accumulations and fines)"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Several states have also moved from imprisonment to monetary penalties. Andhra Pradesh, West Bengal and Goa are examples.",
+      },
+      {
+        type: "h3",
+        text: "Unpaid accumulations: the larger exposure",
+      },
+      {
+        type: "p",
+        text: "The contribution itself is small. The larger risk is unpaid accumulations. State Acts require employers to hand over wages, bonus and gratuity that stayed unclaimed beyond a set period (three years in most states, one in Gujarat, two in Haryana, five in Odisha), plus fines collected from employees. Writing back old wage payables to profit and loss does not discharge the liability.",
+      },
+      {
+        type: "h3",
+        text: "Income tax treatment",
+      },
+      {
+        type: "p",
+        text: "CalcGuru's reading is that a late employee-share contribution is permanently disallowed for assessment years up to 2026-27 under the 1961 Act, while the Income-tax Act 2025 allows it if credited by the return due date from tax year 2026-27. The employer's own share is deductible on payment. Have your tax advisor confirm which regime applies to your filing.",
+      },
+      {
+        type: "h2",
+        text: "Common mistakes and a practical LWF checklist",
+      },
+      {
+        type: "h3",
+        text: "Mistakes that cost money",
+      },
+      {
+        type: "steps",
+        items: [
+          "**Using outdated rate cards.** Maharashtra's old ₹6/₹18 and ₹12/₹36 slabs are still circulating. Goa figures vary across sources, and West Bengal and Madhya Pradesh rates changed recently.",
+          "**Applying one state's formula to another.** A Haryana percentage formula running on a Maharashtra payroll, or the reverse, produces wrong deductions in both.",
+          "**Treating payment and return dates as one.** Maharashtra payment is due before the 15th, but Form A-1 is due by month-end.",
+          "**Missing minimum floors.** Madhya Pradesh and Chhattisgarh set per-establishment minimums for the employer share, so a small office can pay far more than headcount times rate.",
+          "**Treating Kerala as one levy.** Kerala runs two Acts with two Boards, and a shop can be liable under both.",
+          "**Ignoring newly covered establishments.** Karnataka employers with 10 to 50 staff should confirm whether registration is now required.",
+          "**Recovering the employer share from staff.** This is prohibited in the state Acts.",
+          "**Forgetting unpaid accumulations.** Stale wage and bonus payables can be a statutory liability to the Board.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "Employer checklist",
+      },
+      {
+        type: "list",
+        items: [
+          "List every state where employees physically work, including remote and branch staff.",
+          "Confirm LWF applicability and headcount thresholds for each state.",
+          "Register with each state Welfare Board and note the portal and login.",
+          "Load rates, caps, minimums and cut-off dates as dated entries in the payroll rate master.",
+          "Set exclusion flags for managerial, supervisory, apprentice and part-time staff where the state excludes them.",
+          "Deduct in the correct months only (December for Karnataka and Tamil Nadu, June and December for half-yearly states).",
+          "Calendar both the payment date and the return date for each state.",
+          "Review unpaid wages, bonus and fines older than the state's threshold each quarter.",
+          "Re-check rates and notifications before each filing, since states revise them quietly.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Building LWF into payroll",
+      },
+      {
+        type: "p",
+        text: "A payroll system handles LWF reliably only if it treats it as a location-driven, date-driven rule rather than a flat deduction. It needs to:",
+      },
+      {
+        type: "list",
+        items: [
+          "Pick the rate and calendar from the employee's work location, and switch when the employee transfers.",
+          "Apply the right basis: flat sum, percentage with cap, or minimum per establishment.",
+          "Take the deduction only in the months the state allows.",
+          "Keep effective dates, so a notification issued in May with effect from January (as Haryana's was) can be applied retrospectively and the difference traced.",
+          "Produce a state-wise remittance statement and return data for the Board.",
+          "Keep an audit trail linking each rate to its notification.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Conclusion: what to do this month",
+      },
+      {
+        type: "p",
+        text: "LWF in 2026 is a calendar problem more than a cost problem. December is the pressure point: confirm Karnataka and Tamil Nadu deductions in December payroll, deposit Haryana's year contribution by 31 December, and prepare 15 January payments for the half-yearly states. Then use the checklist above to re-verify every state's rate against its Board before each filing.",
+      },
+      {
+        type: "p",
+        text: "Two 2026 changes deserve a second look in any multi-state payroll: Karnataka's widened coverage and Haryana's retrospective cap increase. And wherever sources disagree, as they do for Goa, West Bengal and Tamil Nadu's due date, get the Board's position in writing.",
+      },
+      {
+        type: "p",
+        text: "This guide is general information as of 2 December 2026, not legal advice. State rates and rules change by notification.",
+      },
+    ],
+  },
+  {
+    slug: "payroll-documentation-code-on-wages-india",
+    title: "Payroll Documentation Under the Code on Wages: A Practical Guide for Indian Employers",
+    date: "2026-12-09",
+    category: "Compliance",
+    author: "NGriffinPay Team",
+    image: I("payroll-documentation-code-on-wages-india.jpg"),
+    excerpt: "Understand wage registers, attendance records, payslip requirements and record-retention rules under India's Code on Wages. A practical 2026 guide for employers.",
+    content: [
+      {
+        type: "p",
+        text: "Payroll is more than calculating salaries and transferring money to employees' bank accounts. Every payroll cycle creates records that demonstrate how wages were calculated, how attendance was considered, which deductions were made and whether employees received the amounts payable to them.",
+      },
+      {
+        type: "p",
+        text: "For many Indian businesses, these records are maintained across different systems: attendance software, Excel spreadsheets, payroll applications, finance records and statutory portals. When these systems do not match, employers may face difficulties responding to employee queries, internal audits and statutory inspections.",
+      },
+      {
+        type: "p",
+        text: "The implementation of the Code on Wages, 2019 and the subsequent notification of the Central Rules in 2026 make it important for employers to review their wage documentation processes.",
+      },
+      {
+        type: "p",
+        text: "This article explains the key record-keeping requirements, practical controls and the role of integrated HRMS platforms in improving payroll documentation.",
+      },
+      {
+        type: "h2",
+        text: "1. Why payroll documentation matters",
+      },
+      {
+        type: "p",
+        text: "A properly maintained payroll record should establish a clear connection between:",
+      },
+      {
+        type: "list",
+        items: [
+          "Employee details and employment terms.",
+          "Attendance, leave and payable working days.",
+          "Approved overtime and other earnings.",
+          "Salary components and gross wages.",
+          "Statutory and other authorised deductions.",
+          "Net salary payable and actual payment.",
+          "Payslips issued to employees.",
+        ],
+      },
+      {
+        type: "p",
+        text: "For example, if an employee questions why their monthly salary is lower than expected, the employer should be able to trace the calculation to the relevant attendance records, approved leave, salary structure and deductions.",
+      },
+      {
+        type: "p",
+        text: "Without reliable supporting records, even a correctly calculated salary can become difficult to explain or substantiate.",
+      },
+      {
+        type: "p",
+        text: "Payroll documentation therefore serves three purposes: statutory compliance, financial control and employee transparency.",
+      },
+      {
+        type: "h2",
+        text: "2. What changed under the Code on Wages?",
+      },
+      {
+        type: "p",
+        text: "The Code on Wages, 2019 consolidates provisions relating to minimum wages, payment of wages, bonus and equal remuneration.",
+      },
+      {
+        type: "p",
+        text: "The relevant substantive provisions were brought into force from **21 November 2025** through a Central Government notification.",
+      },
+      {
+        type: "p",
+        text: "The Government subsequently notified the **Code on Wages (Central) Rules, 2026** in the Gazette on **8 May 2026**. These Rules came into force on the date of publication.",
+      },
+      {
+        type: "p",
+        text: "For employers, one important aspect is the formal structure prescribed for maintaining employee, wage and attendance records.",
+      },
+      {
+        type: "h3",
+        text: "An important jurisdictional distinction",
+      },
+      {
+        type: "p",
+        text: "The Central Rules should not automatically be treated as applicable to every establishment in India.",
+      },
+      {
+        type: "p",
+        text: "Under Section 2(d) of the Code on Wages:",
+      },
+      {
+        type: "list",
+        items: [
+          "The Central Government is the appropriate Government for establishments carried on under its authority and specified sectors and entities, including railways, mines, oil fields, major ports, air transport, telecommunications, banking and insurance companies, and specified Central Government-controlled entities.",
+          "The State Government is the appropriate Government for other establishments.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Accordingly, employers must identify the appropriate Government for each establishment and follow the corresponding Central or State rules. Businesses operating in multiple states should not assume that one set of forms applies uniformly to all their locations.",
+      },
+      {
+        type: "h2",
+        text: "3. Key registers prescribed under the Wages (Central) Rules, 2026",
+      },
+      {
+        type: "p",
+        text: "For establishments governed by the Central Rules, Rule 51 specifies three principal registers. These may be maintained electronically or physically in the prescribed formats.",
+      },
+      {
+        type: "table",
+        head: ["Prescribed record", "Purpose", "Practical information to maintain"],
+        rows: [
+          [
+            "Form I – Employee Register",
+            "Maintains employee and employment particulars",
+            "Employee identification, joining date, designation, employment category, pay and relevant employment details",
+          ],
+          [
+            "Form IV – Register of Wages, Overtime, Advances, Fines and Deductions",
+            "Records wage calculations and specified additions and deductions",
+            "Wage period, days worked, overtime, earnings, deductions and net payment",
+          ],
+          [
+            "Form IX – Attendance Register-cum-Muster Roll",
+            "Records employee attendance and working time",
+            "Employee details, shift, workplace, dates, in/out timings, days worked and overtime hours",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "These records should not be treated as independent documents. They should reconcile with one another.",
+      },
+      {
+        type: "p",
+        text: "For example, overtime reflected in the attendance record should be supported by the relevant approval and correctly considered in the wage register.",
+      },
+      {
+        type: "h3",
+        text: "Form I – Employee Register",
+      },
+      {
+        type: "p",
+        text: "The employee register establishes the employment record against which payroll is processed.",
+      },
+      {
+        type: "p",
+        text: "Employers should ensure that employee information is updated whenever there is a change in designation, employment status, pay or other relevant particulars.",
+      },
+      {
+        type: "p",
+        text: "A practical control is to ensure that every employee has a unique employee code and that the same code is consistently used in attendance, payroll and statutory records.",
+      },
+      {
+        type: "h3",
+        text: "Form IV – Wage Register",
+      },
+      {
+        type: "p",
+        text: "Form IV is particularly important for payroll teams because it records the financial details of the wage period.",
+      },
+      {
+        type: "p",
+        text: "The prescribed format includes:",
+      },
+      {
+        type: "list",
+        items: [
+          "Wage period and duration of payment.",
+          "Total days worked.",
+          "Overtime hours or production, where relevant.",
+          "Basic pay, dearness allowance and allowances.",
+          "Wages earned, including overtime.",
+          "Specified deductions such as PF, ESI, income tax, advances and fines.",
+          "Total deductions and net payment.",
+          "Date of payment and employee receipt or bank transaction reference.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The format makes it important for employers to maintain a traceable calculation from gross wages to net wages.",
+      },
+      {
+        type: "h3",
+        text: "Form IX – Attendance Register-cum-Muster Roll",
+      },
+      {
+        type: "p",
+        text: "Attendance data is a key input in salary calculation.",
+      },
+      {
+        type: "p",
+        text: "Employers should ensure that attendance records capture the relevant working dates, in/out timings, shifts, total days worked and overtime hours.",
+      },
+      {
+        type: "p",
+        text: "Where biometric, GPS-based or other digital attendance systems are used, the employer should retain reliable records and ensure that corrections or regularisations are properly authorised.",
+      },
+      {
+        type: "h2",
+        text: "4. Payslip requirements: What employers should know",
+      },
+      {
+        type: "p",
+        text: "A payslip is not merely an employee communication document. It provides a breakdown of the wages payable and deductions made during a wage period.",
+      },
+      {
+        type: "p",
+        text: "Under Rule 52 of the Code on Wages (Central) Rules, 2026, employers covered by these Rules must issue wage slips electronically or physically in **Form V, on or before payment of wages**.",
+      },
+      {
+        type: "p",
+        text: "The prescribed Form V captures key particulars such as:",
+      },
+      {
+        type: "list",
+        items: [
+          "Employee name and designation.",
+          "Establishment details.",
+          "Wage period.",
+          "Rate of wages, including basic, DA and allowances.",
+          "Total attendance or units of work.",
+          "Overtime wages.",
+          "Gross wages payable.",
+          "Total deductions, including PF, ESI and other deductions.",
+          "Net wages paid.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The Ministry's FAQ compilation dated 25 October 2026 also clarifies that the wage slip need not be issued one day before payday; the requirement is issuance on or before payment of wages.",
+      },
+      {
+        type: "callout",
+        title: "Practical recommendation",
+        text: "Employers should review their existing payslip format against the applicable prescribed form rather than assuming that a previously used salary slip remains sufficient.",
+      },
+      {
+        type: "p",
+        text: "For establishments governed by State rules, the applicable State-prescribed format should be checked separately.",
+      },
+      {
+        type: "h2",
+        text: "5. How long should payroll registers be maintained?",
+      },
+      {
+        type: "p",
+        text: "Record retention is an important part of payroll governance.",
+      },
+      {
+        type: "p",
+        text: "Under Rule 51(4) of the Code on Wages (Central) Rules, 2026, the registers maintained under the Rule must be preserved for **five years after the date of the last entry**. The Ministry's FAQ compilation also clarifies a five-year preservation period for registers and records maintained under the Central Rules.",
+      },
+      {
+        type: "p",
+        text: "Employers should therefore establish a documented retention process covering:",
+      },
+      {
+        type: "steps",
+        items: [
+          "Employee and employment records.",
+          "Monthly wage registers.",
+          "Attendance and overtime records.",
+          "Wage slips and salary payment records.",
+          "Supporting approvals and payroll adjustments.",
+          "Records of deductions and recoveries.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The five-year period cited above is the Central Rules requirement. Employers should verify the corresponding retention provisions under the rules applicable to their establishment and check whether any other law, proceeding or internal legal hold requires longer preservation.",
+      },
+      {
+        type: "h2",
+        text: "6. Payroll timelines and documentation must work together",
+      },
+      {
+        type: "p",
+        text: "Payroll compliance is not complete merely because the salary calculation is correct. The payment must also be made within the applicable statutory timeline.",
+      },
+      {
+        type: "p",
+        text: "Section 16 of the Code on Wages provides that the wage period may be daily, weekly, fortnightly or monthly, but cannot exceed one month.",
+      },
+      {
+        type: "p",
+        text: "Under Section 17, the general payment timelines include:",
+      },
+      {
+        type: "table",
+        head: ["Wage period", "General statutory payment timeline"],
+        rows: [
+          ["Daily", "At the end of the shift"],
+          ["Weekly", "On the last working day of the week, before the weekly holiday"],
+          ["Fortnightly", "Before the end of the second day after the fortnight"],
+          ["Monthly", "Before expiry of the seventh day of the succeeding month"],
+        ],
+      },
+      {
+        type: "p",
+        text: "The Code also provides a two-working-day timeline for payment of wages in specified separation situations, including resignation, removal, dismissal and retrenchment. The appropriate Government may prescribe another reasonable timeline in the circumstances permitted by the Code, and other applicable laws must also be considered.",
+      },
+      {
+        type: "p",
+        text: "Employers should therefore align payroll processing, approvals, bank transfers and payslip issuance with the applicable payment deadline.",
+      },
+      {
+        type: "h2",
+        text: "7. Common payroll documentation gaps employers should avoid",
+      },
+      {
+        type: "p",
+        text: "Even businesses with payroll software can experience documentation gaps when employee data, attendance and payroll are managed separately.",
+      },
+      {
+        type: "p",
+        text: "Some common issues include:",
+      },
+      {
+        type: "h3",
+        text: "1. Mismatch between attendance and payroll",
+      },
+      {
+        type: "p",
+        text: "Attendance records show one number of payable days, while the payroll calculation reflects another, without supporting adjustments.",
+      },
+      {
+        type: "h3",
+        text: "2. Incomplete employee master data",
+      },
+      {
+        type: "p",
+        text: "Employee details, employment status, joining dates and salary information are not updated consistently.",
+      },
+      {
+        type: "h3",
+        text: "3. Unsupported overtime payments",
+      },
+      {
+        type: "p",
+        text: "Overtime appears in payroll without a corresponding attendance record or approval.",
+      },
+      {
+        type: "h3",
+        text: "4. Unclear salary deductions",
+      },
+      {
+        type: "p",
+        text: "Employees' payslips show deductions without a clear supporting record or explanation.",
+      },
+      {
+        type: "h3",
+        text: "5. Inconsistent payslip formats",
+      },
+      {
+        type: "p",
+        text: "Different locations or departments use different formats without checking the applicable statutory requirements.",
+      },
+      {
+        type: "h3",
+        text: "6. Missing payment evidence",
+      },
+      {
+        type: "p",
+        text: "The wage register shows salary as paid, but the employer cannot readily trace the corresponding bank transaction or payment reference.",
+      },
+      {
+        type: "h3",
+        text: "7. Inadequate record retention",
+      },
+      {
+        type: "p",
+        text: "Payroll files are stored across individual computers, email accounts and spreadsheets without a centralised retention process.",
+      },
+      {
+        type: "p",
+        text: "These gaps can increase the time and effort required to resolve salary disputes and respond to compliance reviews.",
+      },
+      {
+        type: "h2",
+        text: "8. A practical monthly payroll documentation checklist",
+      },
+      {
+        type: "p",
+        text: "HR, payroll and finance teams should use a standard payroll-close process.",
+      },
+      {
+        type: "table",
+        head: ["Stage", "Control activity", "Expected outcome"],
+        rows: [
+          [
+            "Employee data",
+            "Verify new joiners, exits and employee changes",
+            "Updated employee register",
+          ],
+          ["Attendance", "Reconcile attendance, leave and shift records", "Verified payable days"],
+          ["Overtime", "Validate approved overtime", "Supported overtime calculation"],
+          ["Salary calculation", "Verify salary components and earnings", "Accurate gross wages"],
+          [
+            "Deductions",
+            "Review statutory and other authorised deductions",
+            "Traceable deductions",
+          ],
+          ["Payroll approval", "Obtain authorised review before disbursement", "Approved payroll"],
+          ["Salary payment", "Reconcile net salary with bank payment data", "Payment evidence"],
+          ["Payslips", "Issue applicable wage slips on time", "Employee-level wage transparency"],
+          [
+            "Record storage",
+            "Archive registers and supporting documents",
+            "Retrievable payroll records",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "A monthly sign-off by the responsible HR and finance personnel can further strengthen accountability.",
+      },
+      {
+        type: "h2",
+        text: "9. How an integrated HRMS can improve payroll record management",
+      },
+      {
+        type: "p",
+        text: "Managing employee records, attendance, leave and payroll through disconnected applications creates avoidable reconciliation work.",
+      },
+      {
+        type: "p",
+        text: "An integrated HRMS can help establish a more consistent flow of employee information across the organisation.",
+      },
+      {
+        type: "p",
+        text: "For example:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Core HR:** Maintains centralised employee and employment information.",
+          "**Attendance:** Captures working days, shifts and attendance inputs.",
+          "**Leave Management:** Helps HR teams account for approved leave in payroll processing.",
+          "**Payroll:** Consolidates earnings, deductions and net salary calculations.",
+          "**Employee Self-Service:** Provides employees with access to relevant salary and HR information.",
+          "**Statutory workflows and reports:** Help teams organise compliance-related information and supporting reports.",
+        ],
+      },
+      {
+        type: "p",
+        text: "An HRMS should be configured to match the applicable statutory requirements. Employers must still validate the prescribed forms, legal calculations, jurisdictional rules and actual filing or payment obligations.",
+      },
+      {
+        type: "h3",
+        text: "How NGriffinPay supports this process",
+      },
+      {
+        type: "p",
+        text: "NGriffinPay is an integrated, AI-enabled HRMS developed by NGriffin Technologies Pvt Ltd, supported by the HR, payroll and labour-compliance expertise of N Griffin Management Consulting.",
+      },
+      {
+        type: "p",
+        text: "Its integrated approach brings together Core HR, attendance, leave, payroll, statutory workflows, employee self-service, performance and other employee lifecycle processes.",
+      },
+      {
+        type: "p",
+        text: "By bringing important employee and payroll inputs into a connected workflow, NGriffinPay can help organisations reduce fragmented data handling, improve payroll visibility and strengthen their internal documentation processes.",
+      },
+      {
+        type: "h2",
+        text: "Conclusion",
+      },
+      {
+        type: "p",
+        text: "Payroll compliance should not be viewed as a monthly salary calculation exercise. It is an ongoing process of maintaining accurate employee information, validating attendance, recording wages and deductions, issuing payslips and preserving supporting records.",
+      },
+      {
+        type: "p",
+        text: "The Code on Wages and the 2026 Central Rules provide employers with a clear framework for wage documentation within their applicable jurisdiction. Businesses should review their existing payroll processes, identify gaps and ensure that their HR, payroll and finance teams work with consistent records.",
+      },
+      {
+        type: "p",
+        text: "A structured payroll process supported by an integrated HRMS can make this work more transparent, organised and manageable.",
+      },
+      {
+        type: "p",
+        text: "**Simplify HR and payroll management with NGriffinPay.** Connect employee information, attendance, leave and payroll processes through one integrated HRMS platform.",
+      },
+      {
+        type: "callout",
+        title: "Important legal disclaimer",
+        text: "This article is intended for general informational and educational purposes and does not constitute legal, tax or professional advice. The Code on Wages, 2019, Central Rules, State Rules, notifications and other applicable legislation must be examined based on the nature of the establishment, its location and the appropriate Government. Employers should obtain professional advice before implementing statutory changes.",
+      },
+      {
+        type: "h2",
+        text: "Official references and source material",
+      },
+      {
+        type: "steps",
+        items: [
+          "**Code on Wages, 2019 – Ministry of Labour and Employment:** statutory provisions, including wage periods and payment timelines. (labour.gov.in)",
+          "**Notification bringing relevant provisions of the Code on Wages into force – 21 November 2025:** commencement notification. (labour.gov.in)",
+          "**Code on Wages (Central) Rules, 2026 – Gazette notification dated 8 May 2026:** Rules 51 and 52, prescribed registers and wage slip formats. (labour.gov.in)",
+          "**Ministry of Labour and Employment – Compilation of FAQs on Four Labour Codes and Central Rules, as on 25 October 2026:** clarifications on payslip issuance, record retention and Central versus State jurisdiction. (labour.gov.in)",
+          "**Ministry of Labour and Employment – Labour Codes and Rules:** official repository of Labour Codes, Central Rules and related notifications. (labour.gov.in)",
+        ],
+      },
+    ],
+  },
 ];
 
 /* ---------- helpers ---------- */
