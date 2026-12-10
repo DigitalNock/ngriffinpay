@@ -9133,6 +9133,527 @@ export const BLOG_POSTS = [
       },
     ],
   },
+  {
+    slug: "maternity-benefit-act-india-leave-eligibility-employer-compliance",
+    title: "Maternity Benefit Act, 1961: A Complete Guide to Maternity Benefits and Employer Responsibilities in India",
+    date: "2026-12-10",
+    category: "Compliance",
+    author: "NGriffinPay Team",
+    image: I("maternity-benefit-act-india-leave-eligibility-employer-compliance.jpg"),
+    excerpt: "Understand maternity benefit eligibility, 26 weeks of leave, employer responsibilities, nursing breaks, creche facilities and the transition to the Social Security Code.",
+    content: [
+      {
+        type: "h2",
+        text: "Introduction",
+      },
+      {
+        type: "p",
+        text: "Maternity protection is an important component of employee welfare and workplace compliance.",
+      },
+      {
+        type: "p",
+        text: "Employers must ensure that eligible women employees receive the maternity benefits prescribed under Indian law, while HR and payroll teams must maintain appropriate records and process the related benefits correctly.",
+      },
+      {
+        type: "p",
+        text: "For many years, these requirements were governed by the Maternity Benefit Act, 1961, along with its amendments and applicable rules.",
+      },
+      {
+        type: "p",
+        text: "The Maternity Benefit (Amendment) Act, 2017 introduced significant changes, including the increase in maternity leave from twelve weeks to twenty-six weeks for eligible women with fewer than two surviving children.",
+      },
+      {
+        type: "p",
+        text: "However, there has been an important legislative development.",
+      },
+      {
+        type: "p",
+        text: "The Code on Social Security, 2020 came into force on 21 November 2025. It repealed the Maternity Benefit Act, 1961 and consolidated maternity benefit provisions within the new Code.",
+      },
+      {
+        type: "p",
+        text: "Therefore, employers should understand the historical Act as well as the current Social Security Code framework.",
+      },
+      {
+        type: "h2",
+        text: "1. What was the Maternity Benefit Act, 1961?",
+      },
+      {
+        type: "p",
+        text: "The Maternity Benefit Act, 1961 was introduced to regulate the employment of women in specified establishments before and after childbirth and provide maternity-related benefits.",
+      },
+      {
+        type: "p",
+        text: "Its objectives included:",
+      },
+      {
+        type: "list",
+        items: [
+          "Protecting eligible women employees during maternity.",
+          "Providing paid maternity leave.",
+          "Preventing unlawful dismissal due to maternity absence.",
+          "Providing nursing breaks.",
+          "Supporting women returning to work.",
+          "Providing creche facilities in specified establishments.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The Act underwent significant amendments in 2017.",
+      },
+      {
+        type: "p",
+        text: "Following the implementation of the Social Security Code, its maternity benefit provisions are now contained in the new legislation.",
+      },
+      {
+        type: "h2",
+        text: "2. Current legal framework: Code on Social Security, 2020",
+      },
+      {
+        type: "p",
+        text: "The Code on Social Security, 2020 consolidates several earlier social security laws, including the Maternity Benefit Act, 1961.",
+      },
+      {
+        type: "p",
+        text: "Section 164 provides for repeal of the earlier Maternity Benefit Act.",
+      },
+      {
+        type: "p",
+        text: "The Central Government brought the relevant provisions of the Social Security Code into force on 21 November 2025. The repeal and savings provisions also came into force as part of the notification.",
+      },
+      {
+        type: "p",
+        text: "The Code retains important maternity protections, including eligibility for maternity benefit, maternity leave, benefits for adopting and commissioning mothers, nursing breaks and creche facilities.",
+      },
+      {
+        type: "p",
+        text: "Earlier actions, rules and notifications are protected by the savings provision to the extent that they are not inconsistent with the new Code and until they are replaced by corresponding provisions.",
+      },
+      {
+        type: "h2",
+        text: "3. Who is eligible for maternity benefits?",
+      },
+      {
+        type: "p",
+        text: "Under Section 60 of the Code on Social Security, a woman must have actually worked in the establishment from which she claims maternity benefit for at least eighty days during the twelve months immediately preceding the expected date of delivery.",
+      },
+      {
+        type: "p",
+        text: "For calculating the relevant period, certain days such as paid holidays and days of lay-off are also taken into account as specified by the Code.",
+      },
+      {
+        type: "p",
+        text: "Employers should therefore review:",
+      },
+      {
+        type: "list",
+        items: [
+          "Employment records.",
+          "Date of joining.",
+          "Attendance records.",
+          "Paid holiday records.",
+          "Relevant lay-off records, where applicable.",
+          "Expected delivery date and supporting documentation.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Eligibility should be assessed based on the applicable statutory provisions, not merely the employee's probation or confirmation status.",
+      },
+      {
+        type: "h2",
+        text: "4. How many weeks of maternity leave are available?",
+      },
+      {
+        type: "p",
+        text: "The Code provides different maternity benefit periods depending on the employee's circumstances.",
+      },
+      {
+        type: "table",
+        head: ["Category", "Maternity benefit period"],
+        rows: [
+          ["Eligible woman with fewer than two surviving children", "26 weeks"],
+          ["Eligible woman having two or more surviving children", "12 weeks"],
+          ["Eligible adopting mother adopting a child below three months", "12 weeks"],
+          ["Eligible commissioning mother", "12 weeks"],
+        ],
+      },
+      {
+        type: "p",
+        text: "For a woman eligible for twenty-six weeks of maternity benefit, not more than eight weeks may be taken before the expected date of delivery.",
+      },
+      {
+        type: "p",
+        text: "For a woman having two or more surviving children, not more than six weeks may be taken before the expected date of delivery.",
+      },
+      {
+        type: "h2",
+        text: "5. Maternity benefit calculation",
+      },
+      {
+        type: "p",
+        text: "Maternity benefit is payable at the rate of the average daily wage for the period of the employee's actual absence, subject to the applicable statutory provisions.",
+      },
+      {
+        type: "p",
+        text: "The Code calculates average daily wage based on the wages payable for the days worked during the three calendar months immediately preceding the date from which the employee is absent on account of maternity, subject to the prescribed minimum wage reference.",
+      },
+      {
+        type: "h3",
+        text: "Illustrative example",
+      },
+      {
+        type: "p",
+        text: "Assume an eligible employee has an average daily wage of ₹1,000.",
+      },
+      {
+        type: "p",
+        text: "If the employee is entitled to twenty-six weeks of maternity benefit, the payment should be calculated using the applicable statutory wage formula and the eligible period of absence.",
+      },
+      {
+        type: "p",
+        text: "The following calculation is only an illustration of the principle; it is not a final payroll calculation:",
+      },
+      {
+        type: "callout",
+        title: "Formula",
+        text: "Maternity Benefit = Applicable Average Daily Wage × Eligible Paid Days",
+      },
+      {
+        type: "p",
+        text: "Payroll teams should verify the applicable wage components and calculation method before processing payment.",
+      },
+      {
+        type: "h2",
+        text: "6. Benefits available to adopting and commissioning mothers",
+      },
+      {
+        type: "p",
+        text: "The Social Security Code also recognises maternity benefits for eligible adopting and commissioning mothers.",
+      },
+      {
+        type: "p",
+        text: "A woman who legally adopts a child below three months of age is entitled to twelve weeks of maternity benefit from the date the child is handed over.",
+      },
+      {
+        type: "p",
+        text: "A commissioning mother is also entitled to twelve weeks from the date the child is handed over.",
+      },
+      {
+        type: "p",
+        text: "Employers should ensure that their maternity policies and HR workflows recognise these categories instead of limiting maternity administration to childbirth alone.",
+      },
+      {
+        type: "h2",
+        text: "7. Work-from-home facility after maternity leave",
+      },
+      {
+        type: "p",
+        text: "The Code recognises work-from-home arrangements in circumstances where the nature of work assigned to the woman permits it.",
+      },
+      {
+        type: "p",
+        text: "After availing maternity benefit, the employer may allow work from home based on mutual agreement between the employer and employee.",
+      },
+      {
+        type: "p",
+        text: "This is not an unconditional right to demand work from home for every role.",
+      },
+      {
+        type: "p",
+        text: "For example:",
+      },
+      {
+        type: "list",
+        items: [
+          "A finance professional may be able to perform certain responsibilities remotely.",
+          "A software professional may be able to work remotely depending on the role and security requirements.",
+          "A production-line operator may not be able to perform the same work from home.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Employers should assess the nature of work and document mutually agreed arrangements.",
+      },
+      {
+        type: "h2",
+        text: "8. Nursing breaks for women employees",
+      },
+      {
+        type: "p",
+        text: "Women employees returning to work after childbirth are entitled to two nursing breaks during the working day, in addition to the normal intervals for rest.",
+      },
+      {
+        type: "p",
+        text: "These breaks are available until the child attains fifteen months of age.",
+      },
+      {
+        type: "p",
+        text: "Employers should make suitable arrangements to enable eligible employees to use these breaks without unnecessary difficulty.",
+      },
+      {
+        type: "h2",
+        text: "9. Creche facility requirements",
+      },
+      {
+        type: "p",
+        text: "Creche facilities form an important part of maternity-related workplace welfare.",
+      },
+      {
+        type: "p",
+        text: "Section 67 of the Code on Social Security provides that covered establishments employing fifty employees or such other prescribed number must provide a creche facility within the prescribed distance.",
+      },
+      {
+        type: "p",
+        text: "The facility may be provided independently or through a common arrangement.",
+      },
+      {
+        type: "p",
+        text: "The provision also permits employers to use common facilities provided by governments, municipalities, private entities, NGOs or groups of establishments pooling resources.",
+      },
+      {
+        type: "p",
+        text: "The Code further provides for four visits per day to the creche by the woman employee, including rest intervals.",
+      },
+      {
+        type: "p",
+        text: "Employers should review creche arrangements separately as part of their statutory welfare compliance.",
+      },
+      {
+        type: "h2",
+        text: "10. Employer responsibilities under maternity benefit legislation",
+      },
+      {
+        type: "p",
+        text: "Maternity compliance should be handled through a structured HR and payroll process.",
+      },
+      {
+        type: "p",
+        text: "Important responsibilities include:",
+      },
+      {
+        type: "h3",
+        text: "A. Employee awareness",
+      },
+      {
+        type: "p",
+        text: "Communicate applicable maternity benefits and workplace policies to employees.",
+      },
+      {
+        type: "p",
+        text: "Section 67(2) requires covered establishments to intimate the benefits available under the relevant chapter in writing and electronically to every woman at the time of initial appointment.",
+      },
+      {
+        type: "h3",
+        text: "B. Eligibility verification",
+      },
+      {
+        type: "p",
+        text: "Review the employee's qualifying service and relevant records.",
+      },
+      {
+        type: "h3",
+        text: "C. Maternity benefit processing",
+      },
+      {
+        type: "p",
+        text: "Calculate and process maternity benefits in accordance with the applicable provisions.",
+      },
+      {
+        type: "h3",
+        text: "D. Employment protection",
+      },
+      {
+        type: "p",
+        text: "Ensure that employees are not subjected to prohibited dismissal or disadvantage because of maternity-related absence.",
+      },
+      {
+        type: "h3",
+        text: "E. Nursing breaks",
+      },
+      {
+        type: "p",
+        text: "Establish a suitable process for granting nursing breaks after the employee resumes work.",
+      },
+      {
+        type: "h3",
+        text: "F. Creche arrangements",
+      },
+      {
+        type: "p",
+        text: "Assess whether the establishment meets the applicable threshold and provide the required facility.",
+      },
+      {
+        type: "h3",
+        text: "G. Record maintenance",
+      },
+      {
+        type: "p",
+        text: "Maintain appropriate maternity benefit, leave, payroll and related employment records.",
+      },
+      {
+        type: "h2",
+        text: "11. Common maternity compliance mistakes made by employers",
+      },
+      {
+        type: "p",
+        text: "Employers should avoid the following mistakes:",
+      },
+      {
+        type: "steps",
+        items: [
+          "Treating maternity leave as a discretionary company benefit.",
+          "Incorrectly calculating the eighty-day eligibility period.",
+          "Applying the same leave entitlement to every employee without considering the number of surviving children.",
+          "Ignoring eligible adopting and commissioning mothers.",
+          "Delaying eligible maternity benefit payments.",
+          "Failing to communicate statutory benefits.",
+          "Not providing nursing breaks after the employee resumes work.",
+          "Assuming creche facilities are required only in factories.",
+          "Failing to review the applicable statutory framework after the Social Security Code came into force.",
+          "Incorrectly treating an employee's probation or confirmation status as the sole determinant of eligibility.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "12. Maternity benefit compliance checklist for HR and payroll teams",
+      },
+      {
+        type: "list",
+        items: [
+          "Review establishment coverage under the Social Security Code.",
+          "Communicate applicable maternity benefits to employees.",
+          "Maintain accurate joining and attendance records.",
+          "Verify the eighty-day eligibility requirement.",
+          "Review the applicable maternity leave entitlement.",
+          "Identify eligible adopting and commissioning mothers.",
+          "Calculate maternity benefit correctly.",
+          "Process applicable payments on time.",
+          "Provide nursing breaks after return to work.",
+          "Assess work-from-home arrangements where relevant.",
+          "Review creche requirements.",
+          "Maintain appropriate employee and payroll records.",
+          "Ensure employment decisions comply with maternity protections.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "13. How NGriffinPay supports maternity-related HR administration",
+      },
+      {
+        type: "p",
+        text: "Maternity benefit administration involves coordination between HR, payroll and management.",
+      },
+      {
+        type: "p",
+        text: "An integrated HRMS can help organise relevant information through:",
+      },
+      {
+        type: "list",
+        items: [
+          "Employee master data.",
+          "Joining and employment records.",
+          "Attendance information.",
+          "Leave management.",
+          "Payroll processing.",
+          "Employee Self-Service.",
+          "Employee lifecycle records.",
+        ],
+      },
+      {
+        type: "p",
+        text: "NGriffinPay, developed by NGriffin Technologies Pvt Ltd, provides an integrated HRMS environment covering Core HR, attendance, leave, payroll, statutory workflows and employee lifecycle management.",
+      },
+      {
+        type: "p",
+        text: "These functions can help HR teams maintain organised employee records and manage related administrative processes.",
+      },
+      {
+        type: "p",
+        text: "However, the employer must ensure that maternity benefit calculations, eligibility decisions and statutory actions comply with the applicable law.",
+      },
+      {
+        type: "faq",
+        title: "Frequently Asked Questions",
+        items: [
+          {
+            q: "Is the Maternity Benefit Act, 1961 still in force?",
+            a: "The Maternity Benefit Act, 1961 was repealed as part of the implementation of the Code on Social Security, 2020, effective 21 November 2025. Maternity benefit provisions are now contained in the Social Security Code.",
+          },
+          {
+            q: "How many weeks of maternity leave are available in India?",
+            a: "Eligible women with fewer than two surviving children are entitled to up to twenty-six weeks. Women with two or more surviving children are entitled to twelve weeks, subject to statutory conditions.",
+          },
+          {
+            q: "What is the eligibility requirement for maternity benefit?",
+            a: "The employee must have worked for at least eighty days during the twelve months immediately preceding the expected date of delivery, subject to the Code's provisions.",
+          },
+          {
+            q: "Are adopting mothers eligible for maternity benefits?",
+            a: "Yes. An eligible woman who legally adopts a child below three months of age is entitled to twelve weeks of maternity benefit from the date the child is handed over.",
+          },
+          {
+            q: "Are commissioning mothers eligible for maternity benefits?",
+            a: "Yes. The Code provides twelve weeks of maternity benefit for an eligible commissioning mother from the date the child is handed over.",
+          },
+          {
+            q: "Are nursing breaks mandatory?",
+            a: "Yes. Eligible women returning to work after childbirth are entitled to two nursing breaks per working day until the child attains fifteen months of age.",
+          },
+          {
+            q: "Is a creche mandatory for offices?",
+            a: "The Social Security Code provides for a creche facility in covered establishments when the prescribed threshold of fifty employees is reached.",
+          },
+          {
+            q: "Can an employer reject maternity leave because the employee is on probation?",
+            a: "Eligibility must be determined under the applicable statutory provisions. Probation status by itself should not be treated as a reason to deny an otherwise valid statutory maternity benefit claim.",
+          },
+        ],
+      },
+      {
+        type: "h2",
+        text: "Conclusion",
+      },
+      {
+        type: "p",
+        text: "Maternity protection is a statutory responsibility and an important part of employee welfare.",
+      },
+      {
+        type: "p",
+        text: "Indian employers must understand the maternity benefit provisions under the Code on Social Security, 2020, which replaced the earlier Maternity Benefit Act, 1961 framework from 21 November 2025.",
+      },
+      {
+        type: "p",
+        text: "HR and payroll teams should ensure correct eligibility verification, maternity benefit calculations, employee communication, nursing breaks and creche arrangements.",
+      },
+      {
+        type: "p",
+        text: "A structured HRMS environment can help organisations maintain the employee records and workflows needed to administer these responsibilities effectively.",
+      },
+      {
+        type: "p",
+        text: "**Manage your employee lifecycle and payroll processes more systematically with NGriffinPay.**",
+      },
+      {
+        type: "h2",
+        text: "Sources and references",
+      },
+      {
+        type: "steps",
+        items: [
+          "**Code on Social Security, 2020** – India Code. (indiacode.nic.in)",
+          "**Code on Social Security – Section 60:** Maternity Benefit. (indiacode.nic.in)",
+          "**Code on Social Security – Section 67:** Creche Facility. (indiacode.nic.in)",
+          "**Ministry of Labour and Employment** – Maternity Benefit Amendment Clarifications. (labour.gov.in)",
+          "**Press Information Bureau** – Code on Social Security, 2020. (pib.gov.in)",
+        ],
+      },
+      {
+        type: "p",
+        text: "Disclaimer: This article is for general HR and compliance information. Maternity benefit eligibility and payment calculations must be verified against the current Social Security Code, applicable rules, notifications and employee-specific circumstances. It does not constitute legal advice.",
+      },
+    ],
+  },
 ];
 
 /* ---------- helpers ---------- */
