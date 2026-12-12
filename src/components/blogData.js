@@ -9654,6 +9654,7712 @@ export const BLOG_POSTS = [
       },
     ],
   },
+  {
+    slug: "hr-analytics-india-workforce-data-business-decisions",
+    title: "HR Analytics in India: How to Turn Workforce Data into Better Business Decisions",
+    date: "2026-12-03",
+    category: "HR Operations",
+    author: "NGriffinPay Team",
+    image: I("hr-analytics-india-workforce-data-business-decisions.jpg"),
+    excerpt: "Learn how HR analytics helps Indian businesses understand attrition, absenteeism, recruitment, payroll costs and workforce productivity through data-driven decisions.",
+    content: [
+      {
+        type: "h2",
+        text: "Introduction: Why HR needs to move beyond maintaining employee records",
+      },
+      {
+        type: "p",
+        text: "Human Resources generates valuable business information every day.",
+      },
+      {
+        type: "p",
+        text: "Recruitment teams record hiring activity. Attendance systems capture working hours and absenteeism. Payroll teams process salary information. Managers review employee performance, while HR teams handle employee engagement, training, retention and workforce planning.",
+      },
+      {
+        type: "p",
+        text: "Yet many organisations use this information only for routine administration.",
+      },
+      {
+        type: "p",
+        text: "For example, a company may know how many employees resigned last month, but not which departments have consistently high attrition. It may know the total overtime paid, but not which shifts or operational units are driving the increase. It may track recruitment numbers without understanding why selected candidates are declining offers.",
+      },
+      {
+        type: "p",
+        text: "This is where HR analytics becomes important.",
+      },
+      {
+        type: "p",
+        text: "HR analytics helps organisations examine workforce information, identify patterns, understand operational challenges and make better-informed decisions.",
+      },
+      {
+        type: "p",
+        text: "For Indian businesses managing growing workforces, multiple locations and increasingly complex HR operations, it can provide a more structured approach to workforce management.",
+      },
+      {
+        type: "p",
+        text: "The objective is not to collect more employee data. It is to use relevant, reliable information to answer meaningful business questions.",
+      },
+      {
+        type: "h2",
+        text: "1. What is HR analytics?",
+      },
+      {
+        type: "p",
+        text: "HR analytics, also known as people analytics or workforce analytics, is the systematic analysis of employee and workforce-related information to support organisational and HR decisions.",
+      },
+      {
+        type: "p",
+        text: "It combines information from sources such as:",
+      },
+      {
+        type: "list",
+        items: [
+          "Employee master records.",
+          "Recruitment and onboarding systems.",
+          "Attendance and leave records.",
+          "Payroll information.",
+          "Performance reviews.",
+          "Training and development records.",
+          "Employee engagement surveys.",
+          "Employee separation records.",
+          "Workforce cost reports.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The Chartered Institute of Personnel and Development (CIPD), in its People Analytics factsheet dated 7 February 2025, describes people analytics as analysing people-related data to solve business problems. It also explains that information may come from HR systems, IT systems, other organisational systems and external sources.",
+      },
+      {
+        type: "p",
+        text: "The distinction between ordinary HR reporting and HR analytics is important.",
+      },
+      {
+        type: "table",
+        head: ["HR reporting", "HR analytics"],
+        rows: [
+          ["Reports employee headcount", "Examines workforce trends and changes"],
+          ["Shows monthly attrition", "Investigates possible reasons for attrition"],
+          ["Reports attendance percentage", "Identifies patterns in absenteeism"],
+          ["Shows recruitment closures", "Examines recruitment delays and conversion rates"],
+          ["Reports payroll expenditure", "Analyses workforce cost trends"],
+          ["Lists training programmes", "Evaluates participation and relevant outcomes"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Reporting tells management what happened. Analytics helps management investigate why it happened and what action may be appropriate.",
+      },
+      {
+        type: "h2",
+        text: "2. Why HR analytics matters for Indian businesses",
+      },
+      {
+        type: "p",
+        text: "For a growing organisation, workforce decisions directly affect operating costs, productivity, service delivery and business continuity.",
+      },
+      {
+        type: "p",
+        text: "HR analytics can help management address several important questions.",
+      },
+      {
+        type: "h3",
+        text: "A. Understanding employee attrition",
+      },
+      {
+        type: "p",
+        text: "Employee exits can affect recruitment expenditure, training costs, customer relationships and operational continuity.",
+      },
+      {
+        type: "p",
+        text: "A monthly attrition report may show that 12 employees resigned. However, management needs more context:",
+      },
+      {
+        type: "list",
+        items: [
+          "Which departments experienced the exits?",
+          "Were employees concentrated in particular roles?",
+          "Were exits occurring during probation?",
+          "Were particular locations affected?",
+          "Were there recurring themes in exit feedback?",
+        ],
+      },
+      {
+        type: "p",
+        text: "This information can help HR investigate potential retention issues rather than relying on assumptions.",
+      },
+      {
+        type: "h3",
+        text: "B. Improving attendance management",
+      },
+      {
+        type: "p",
+        text: "Attendance information can help organisations identify recurring absenteeism patterns.",
+      },
+      {
+        type: "p",
+        text: "For example, an organisation may notice higher unplanned absence in a particular department or shift.",
+      },
+      {
+        type: "p",
+        text: "Management can investigate whether the pattern is associated with scheduling, workload, transport arrangements, workplace conditions or other operational factors.",
+      },
+      {
+        type: "p",
+        text: "The data identifies where to investigate; it does not automatically establish the reason.",
+      },
+      {
+        type: "h3",
+        text: "C. Monitoring recruitment effectiveness",
+      },
+      {
+        type: "p",
+        text: "Recruitment analytics helps HR understand the efficiency of the hiring process.",
+      },
+      {
+        type: "p",
+        text: "Useful questions include:",
+      },
+      {
+        type: "list",
+        items: [
+          "How long does it take to close approved positions?",
+          "Which recruitment sources generate suitable candidates?",
+          "At what stage do candidates withdraw?",
+          "How frequently are offers declined?",
+          "Which departments experience repeated vacancies?",
+        ],
+      },
+      {
+        type: "p",
+        text: "These insights can help HR and hiring managers improve recruitment planning.",
+      },
+      {
+        type: "h3",
+        text: "D. Managing payroll and workforce costs",
+      },
+      {
+        type: "p",
+        text: "Payroll is a significant recurring business expenditure.",
+      },
+      {
+        type: "p",
+        text: "Analysing payroll and workforce information can help finance and HR teams understand:",
+      },
+      {
+        type: "list",
+        items: [
+          "Monthly salary expenditure.",
+          "Department-wise workforce costs.",
+          "Overtime expenditure.",
+          "Changes in headcount.",
+          "Cost trends across locations.",
+          "Recruitment and replacement-related costs.",
+        ],
+      },
+      {
+        type: "p",
+        text: "This supports financial planning and workforce budgeting.",
+      },
+      {
+        type: "h3",
+        text: "E. Supporting better management decisions",
+      },
+      {
+        type: "p",
+        text: "When HR information is organised and presented clearly, leadership teams can make more informed decisions about staffing, training, employee development and workforce allocation.",
+      },
+      {
+        type: "h2",
+        text: "3. Important HR analytics metrics every business should monitor",
+      },
+      {
+        type: "p",
+        text: "An effective HR analytics framework does not need dozens of complicated metrics.",
+      },
+      {
+        type: "p",
+        text: "Businesses should begin with a manageable set of indicators that directly relate to their workforce and operating objectives.",
+      },
+      {
+        type: "p",
+        text: "The following examples provide a practical starting point.",
+      },
+      {
+        type: "h3",
+        text: "3.1 Employee headcount",
+      },
+      {
+        type: "p",
+        text: "Headcount represents the number of employees at a specified point in time.",
+      },
+      {
+        type: "p",
+        text: "It can be analysed by:",
+      },
+      {
+        type: "list",
+        items: [
+          "Department.",
+          "Designation.",
+          "Location.",
+          "Employment category.",
+          "Business unit.",
+          "Reporting structure.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "Formula:",
+      },
+      {
+        type: "callout",
+        title: "Calculation",
+        text: "Headcount = Number of active employees on the reporting date",
+      },
+      {
+        type: "p",
+        text: "For example, a business with 250 active employees at the end of November can compare its headcount with October to understand workforce growth or reduction.",
+      },
+      {
+        type: "p",
+        text: "The organisation should define how it treats employees on leave, employees serving notice and other employment categories to maintain consistency.",
+      },
+      {
+        type: "h3",
+        text: "3.2 Employee attrition rate",
+      },
+      {
+        type: "p",
+        text: "Attrition measures employee exits over a specified period relative to the workforce.",
+      },
+      {
+        type: "p",
+        text: "A commonly used calculation is:",
+      },
+      {
+        type: "callout",
+        title: "Calculation",
+        text: "Attrition Rate = (Number of employee exits during the period ÷ Average headcount during the period) × 100",
+      },
+      {
+        type: "h3",
+        text: "Example:",
+      },
+      {
+        type: "list",
+        items: [
+          "Employees at the beginning of the month: 200",
+          "Employees at the end of the month: 210",
+          "Employee exits during the month: 8",
+          "Average headcount: 205",
+        ],
+      },
+      {
+        type: "callout",
+        title: "Calculation",
+        text: "(8 ÷ 205)×100 = 3.90",
+      },
+      {
+        type: "p",
+        text: "Illustrative calculation. Organisations should define whether the measure includes voluntary exits, involuntary exits or both.",
+      },
+      {
+        type: "p",
+        text: "Separating voluntary and involuntary attrition can provide additional insight into workforce movement.",
+      },
+      {
+        type: "h3",
+        text: "3.3 Absenteeism rate",
+      },
+      {
+        type: "p",
+        text: "Absenteeism measures the proportion of scheduled working time lost through absence under a defined methodology.",
+      },
+      {
+        type: "p",
+        text: "A commonly used formula is:",
+      },
+      {
+        type: "callout",
+        title: "Calculation",
+        text: "Absenteeism Rate = (Unplanned absent workdays ÷ Total scheduled workdays) × 100",
+      },
+      {
+        type: "p",
+        text: "For example, if a department has 1,000 scheduled employee workdays in a month and records 30 unplanned absent workdays:",
+      },
+      {
+        type: "callout",
+        title: "Calculation",
+        text: "(30 ÷ 1000)×100 = 3",
+      },
+      {
+        type: "p",
+        text: "The organisation should clearly define which categories of absence are included and excluded. Approved leave, statutory leave and other authorised absences should not be casually grouped with unauthorised absence.",
+      },
+      {
+        type: "h3",
+        text: "3.4 Time to hire",
+      },
+      {
+        type: "p",
+        text: "Time to hire measures the elapsed time between a defined recruitment milestone and the candidate accepting an offer.",
+      },
+      {
+        type: "p",
+        text: "One possible methodology is:",
+      },
+      {
+        type: "callout",
+        title: "Calculation",
+        text: "Average Time to Hire = (Total time to hire for completed recruitments ÷ Number of completed recruitments)",
+      },
+      {
+        type: "p",
+        text: "HR teams should define the start and end points consistently. Time to hire is not necessarily the same as time to fill, which often measures the period from approval or opening of a vacancy to its closure.",
+      },
+      {
+        type: "h3",
+        text: "3.5 Offer acceptance rate",
+      },
+      {
+        type: "p",
+        text: "This metric measures the proportion of offers accepted against the total offers issued within the reporting period.",
+      },
+      {
+        type: "callout",
+        title: "Calculation",
+        text: "Offer Acceptance Rate = (Offers accepted ÷ Offers issued) ×100",
+      },
+      {
+        type: "p",
+        text: "It can help recruitment teams identify whether offer conversion requires further investigation.",
+      },
+      {
+        type: "h3",
+        text: "3.6 Overtime percentage",
+      },
+      {
+        type: "p",
+        text: "For organisations with shift-based operations, overtime can be an important workforce cost indicator.",
+      },
+      {
+        type: "p",
+        text: "A useful measure is:",
+      },
+      {
+        type: "callout",
+        title: "Calculation",
+        text: "Overtime Cost Percentage = (Overtime expenditure ÷ Total wage expenditure) ×100",
+      },
+      {
+        type: "p",
+        text: "Management can examine this metric by department, shift or location.",
+      },
+      {
+        type: "p",
+        text: "However, a high overtime percentage should not automatically be interpreted as poor workforce management. It may reflect seasonal demand, production requirements, unexpected absences or other legitimate operational conditions.",
+      },
+      {
+        type: "h3",
+        text: "3.7 Training participation",
+      },
+      {
+        type: "p",
+        text: "Training metrics can help HR monitor whether planned development activities are reaching the intended workforce.",
+      },
+      {
+        type: "p",
+        text: "Possible indicators include:",
+      },
+      {
+        type: "list",
+        items: [
+          "Employees enrolled in training.",
+          "Employees completing training.",
+          "Training hours per employee.",
+          "Completion of mandatory training.",
+          "Assessment results, where relevant.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Participation alone does not establish that training improved job performance. Organisations should consider suitable follow-up measures.",
+      },
+      {
+        type: "h2",
+        text: "4. Department-wise HR analytics dashboard: What should management see?",
+      },
+      {
+        type: "p",
+        text: "A dashboard should present relevant information to the people responsible for taking action.",
+      },
+      {
+        type: "p",
+        text: "The following table provides an illustrative dashboard structure.",
+      },
+      {
+        type: "table",
+        head: ["Department", "Useful metrics", "Management question"],
+        rows: [
+          [
+            "HR",
+            "Headcount, attrition, open positions",
+            "Is the workforce aligned with staffing plans?",
+          ],
+          [
+            "Recruitment",
+            "Time to hire, offer acceptance, source effectiveness",
+            "Where are hiring delays occurring?",
+          ],
+          [
+            "Payroll",
+            "Payroll cost, overtime, salary variance",
+            "Are workforce costs changing unexpectedly?",
+          ],
+          [
+            "Attendance",
+            "Absenteeism, late arrivals, shift attendance",
+            "Are there recurring attendance patterns?",
+          ],
+          [
+            "Performance",
+            "Objective completion, review status",
+            "Are performance reviews progressing?",
+          ],
+          [
+            "Training",
+            "Participation and completion",
+            "Are planned development activities being completed?",
+          ],
+          [
+            "Finance",
+            "Department-wise workforce expenditure",
+            "Are personnel costs aligned with budgets?",
+          ],
+          [
+            "Senior management",
+            "Workforce trends and key risks",
+            "Which workforce issues require management attention?",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Not every employee should have access to every dashboard.",
+      },
+      {
+        type: "p",
+        text: "For example, department-level attendance trends may be appropriate for a manager, while detailed salary information should remain restricted to authorised users.",
+      },
+      {
+        type: "h2",
+        text: "5. The four levels of HR analytics",
+      },
+      {
+        type: "p",
+        text: "Organisations can develop analytics capabilities progressively.",
+      },
+      {
+        type: "p",
+        text: "They do not need to begin with predictive models or artificial intelligence.",
+      },
+      {
+        type: "h3",
+        text: "Level 1: Descriptive analytics – What happened?",
+      },
+      {
+        type: "p",
+        text: "Descriptive analytics summarises historical information.",
+      },
+      {
+        type: "p",
+        text: "Examples:",
+      },
+      {
+        type: "list",
+        items: [
+          "How many employees joined last month?",
+          "How many employees resigned?",
+          "What was the monthly absenteeism rate?",
+          "How much overtime was recorded?",
+          "How many positions were closed?",
+        ],
+      },
+      {
+        type: "p",
+        text: "This is generally the most accessible starting point for businesses.",
+      },
+      {
+        type: "h3",
+        text: "Level 2: Diagnostic analytics – Why did it happen?",
+      },
+      {
+        type: "p",
+        text: "Diagnostic analytics investigates possible explanations behind observed patterns.",
+      },
+      {
+        type: "p",
+        text: "Examples:",
+      },
+      {
+        type: "list",
+        items: [
+          "Why did attrition increase in one department?",
+          "Why are certain recruitment positions taking longer to close?",
+          "Why has overtime expenditure increased?",
+          "Why are attendance corrections more frequent in a particular location?",
+        ],
+      },
+      {
+        type: "p",
+        text: "The analysis may identify associations or possible contributing factors. It should not present a correlation as proof of causation.",
+      },
+      {
+        type: "h3",
+        text: "Level 3: Predictive analytics – What may happen next?",
+      },
+      {
+        type: "p",
+        text: "Predictive analytics uses historical data and suitable analytical methods to estimate possible future outcomes.",
+      },
+      {
+        type: "p",
+        text: "Illustrative applications include:",
+      },
+      {
+        type: "list",
+        items: [
+          "Forecasting workforce requirements.",
+          "Estimating future recruitment demand.",
+          "Identifying potential overtime pressures.",
+          "Estimating staffing requirements for seasonal operations.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Predictions are estimates, not guarantees. Their reliability depends on the quality and relevance of the underlying data and assumptions.",
+      },
+      {
+        type: "h3",
+        text: "Level 4: Prescriptive analytics – What action should be considered?",
+      },
+      {
+        type: "p",
+        text: "Prescriptive analytics evaluates possible actions in light of defined objectives and constraints.",
+      },
+      {
+        type: "p",
+        text: "For example, a workforce planning model might help management compare different staffing arrangements for a projected increase in production.",
+      },
+      {
+        type: "p",
+        text: "The final decision should consider operational realities, employee welfare, applicable law and managerial judgement.",
+      },
+      {
+        type: "p",
+        text: "The distinction between descriptive, predictive and prescriptive analytics is also discussed in the CIPD's people analytics resources.",
+      },
+      {
+        type: "h2",
+        text: "6. Using HR analytics for workforce planning",
+      },
+      {
+        type: "p",
+        text: "Workforce planning is one of the most practical applications of HR analytics.",
+      },
+      {
+        type: "p",
+        text: "Businesses often recruit reactively when employees resign or business demand increases. A more structured approach uses workforce information to anticipate requirements.",
+      },
+      {
+        type: "p",
+        text: "Consider a manufacturing company planning to increase production capacity.",
+      },
+      {
+        type: "p",
+        text: "HR and operations teams may need to evaluate:",
+      },
+      {
+        type: "list",
+        items: [
+          "Current employee headcount.",
+          "Required workforce by production line.",
+          "Existing shift coverage.",
+          "Skills available within the organisation.",
+          "Expected employee exits.",
+          "Training and upskilling requirements.",
+          "Recruitment lead times.",
+          "Overtime trends.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A simple illustrative workforce planning exercise might look like this:",
+      },
+      {
+        type: "table",
+        head: ["Workforce requirement", "Current position", "Planned requirement", "Gap"],
+        rows: [
+          ["Production operators", "80", "100", "20"],
+          ["Quality personnel", "12", "16", "4"],
+          ["Maintenance technicians", "8", "10", "2"],
+          ["Supervisors", "6", "8", "2"],
+        ],
+      },
+      {
+        type: "p",
+        text: "The organisation can then decide whether to recruit, train existing employees, reorganise shifts or use another appropriate staffing approach.",
+      },
+      {
+        type: "p",
+        text: "The table is an example of a planning model, not a recommended staffing ratio.",
+      },
+      {
+        type: "h2",
+        text: "7. Using external Indian workforce data responsibly",
+      },
+      {
+        type: "p",
+        text: "Internal HR data explains what is happening within a particular organisation. External labour-market information can provide broader context.",
+      },
+      {
+        type: "p",
+        text: "One important official source is the **Periodic Labour Force Survey (PLFS)** published by the Ministry of Statistics and Programme Implementation (MoSPI).",
+      },
+      {
+        type: "p",
+        text: "The PLFS Annual Report for January–December 2025 was released on 27 March 2026. It provides national labour-market indicators, including labour force participation, worker population ratios, unemployment and employment patterns.",
+      },
+      {
+        type: "p",
+        text: "For example, the report estimated that the worker population ratio for persons aged 15 years and above, on usual status, was 57.4% in 2025. This is a national labour-market indicator, not an estimate of employment or workforce productivity in any individual company.",
+      },
+      {
+        type: "p",
+        text: "Businesses can use external information for context when assessing:",
+      },
+      {
+        type: "list",
+        items: [
+          "Broad employment trends.",
+          "Regional labour-market conditions.",
+          "Sector-level workforce changes.",
+          "Potential recruitment challenges.",
+          "Workforce planning assumptions.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Other useful sources include:",
+      },
+      {
+        type: "list",
+        items: [
+          "MoSPI – Periodic Labour Force Survey",
+          "Ministry of Labour and Employment",
+          "Labour Bureau",
+          "RBI Database on Indian Economy",
+        ],
+      },
+      {
+        type: "p",
+        text: "External statistics should be compared carefully. Differences in survey definitions, reference periods, worker categories and geographic coverage can make direct comparisons misleading.",
+      },
+      {
+        type: "h2",
+        text: "8. How to build an HR analytics framework",
+      },
+      {
+        type: "p",
+        text: "Businesses do not need an expensive analytics programme to begin. A practical framework can be developed in stages.",
+      },
+      {
+        type: "h3",
+        text: "Step 1: Identify the business problem",
+      },
+      {
+        type: "p",
+        text: "Start with a specific question rather than collecting every available data point.",
+      },
+      {
+        type: "p",
+        text: "For example:",
+      },
+      {
+        type: "p",
+        text: "\"Why has employee attrition increased in the sales department?\"",
+      },
+      {
+        type: "p",
+        text: "This gives the analysis a clear purpose.",
+      },
+      {
+        type: "h3",
+        text: "Step 2: Identify the relevant data",
+      },
+      {
+        type: "p",
+        text: "Determine what information is required.",
+      },
+      {
+        type: "p",
+        text: "For the attrition example, relevant data may include:",
+      },
+      {
+        type: "list",
+        items: [
+          "Employee joining dates.",
+          "Exit dates.",
+          "Department and designation.",
+          "Tenure.",
+          "Employment category.",
+          "Voluntary or involuntary exit classification.",
+          "Documented exit feedback, where appropriately collected.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "Step 3: Assess data quality",
+      },
+      {
+        type: "p",
+        text: "Before analysing information, check whether it is complete, accurate and consistent.",
+      },
+      {
+        type: "p",
+        text: "Common problems include:",
+      },
+      {
+        type: "list",
+        items: [
+          "Duplicate employee records.",
+          "Incorrect joining or exit dates.",
+          "Missing department details.",
+          "Inconsistent job titles.",
+          "Attendance records that do not reconcile.",
+          "Different calculation methods across locations.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Poor data quality can produce misleading conclusions.",
+      },
+      {
+        type: "h3",
+        text: "Step 4: Define metric formulas",
+      },
+      {
+        type: "p",
+        text: "Every metric should have a documented definition.",
+      },
+      {
+        type: "p",
+        text: "For example, if one location includes all employee exits in its attrition calculation while another includes only voluntary resignations, the results cannot be compared reliably.",
+      },
+      {
+        type: "h3",
+        text: "Step 5: Analyse and interpret",
+      },
+      {
+        type: "p",
+        text: "Look for trends, changes and relevant differences across departments, locations or time periods.",
+      },
+      {
+        type: "p",
+        text: "Where possible, validate findings with managers and other operational stakeholders.",
+      },
+      {
+        type: "h3",
+        text: "Step 6: Present actionable insights",
+      },
+      {
+        type: "p",
+        text: "A dashboard should not simply display numbers. It should help management understand what requires attention.",
+      },
+      {
+        type: "p",
+        text: "For example:",
+      },
+      {
+        type: "p",
+        text: "\"Overtime expenditure increased in the packaging department over the last three reporting periods. Review shift coverage, production demand and approved overtime records.\"",
+      },
+      {
+        type: "p",
+        text: "This is more useful than presenting an unexplained overtime figure.",
+      },
+      {
+        type: "h3",
+        text: "Step 7: Evaluate the impact",
+      },
+      {
+        type: "p",
+        text: "After implementing an action, review whether the expected outcome occurred.",
+      },
+      {
+        type: "p",
+        text: "If management changes shift allocation to address overtime pressure, the organisation can monitor subsequent overtime, production output, quality and employee feedback.",
+      },
+      {
+        type: "p",
+        text: "This completes the analytics cycle.",
+      },
+      {
+        type: "p",
+        text: "The CIPD recommends a structured people analytics process that includes planning, defining success measures, auditing data, analysing information, reporting recommendations and evaluating outcomes.",
+      },
+      {
+        type: "h2",
+        text: "9. HR analytics challenges faced by Indian SMEs",
+      },
+      {
+        type: "p",
+        text: "Large organisations may have dedicated HR analytics teams, but SMEs often work with limited resources and multiple disconnected systems.",
+      },
+      {
+        type: "p",
+        text: "Common challenges include:",
+      },
+      {
+        type: "h3",
+        text: "1. Fragmented employee information",
+      },
+      {
+        type: "p",
+        text: "Employee records, attendance, payroll and performance information may be stored in different applications or spreadsheets.",
+      },
+      {
+        type: "h3",
+        text: "2. Inconsistent reporting methods",
+      },
+      {
+        type: "p",
+        text: "Different departments may calculate attrition, absenteeism and workforce cost differently.",
+      },
+      {
+        type: "h3",
+        text: "3. Limited analytical expertise",
+      },
+      {
+        type: "p",
+        text: "HR teams may be comfortable preparing reports but less experienced in interpreting statistical patterns.",
+      },
+      {
+        type: "h3",
+        text: "4. Incomplete historical records",
+      },
+      {
+        type: "p",
+        text: "A lack of consistent historical information can limit meaningful trend analysis.",
+      },
+      {
+        type: "h3",
+        text: "5. Unclear business objectives",
+      },
+      {
+        type: "p",
+        text: "Organisations sometimes prepare dashboards without first identifying the management decisions they are expected to support.",
+      },
+      {
+        type: "h3",
+        text: "6. Excessive data collection",
+      },
+      {
+        type: "p",
+        text: "Collecting more employee information does not necessarily improve decision-making. Unnecessary data can increase administrative, security and privacy risks.",
+      },
+      {
+        type: "h3",
+        text: "7. Misinterpretation of findings",
+      },
+      {
+        type: "p",
+        text: "A statistical association should not automatically be treated as proof that one factor caused another.",
+      },
+      {
+        type: "p",
+        text: "For example, employees with higher absence rates may also have lower performance ratings. This does not prove that absence alone caused the lower ratings. Other factors may be involved.",
+      },
+      {
+        type: "h2",
+        text: "10. Employee privacy, fairness and responsible use of HR analytics",
+      },
+      {
+        type: "p",
+        text: "HR analytics involves information about people, making responsible data use essential.",
+      },
+      {
+        type: "p",
+        text: "Organisations should establish appropriate controls before analysing employee information.",
+      },
+      {
+        type: "p",
+        text: "Key practices include:",
+      },
+      {
+        type: "list",
+        items: [
+          "Define the business purpose for each analytics activity.",
+          "Use only information relevant to that purpose.",
+          "Restrict access based on authorised responsibilities.",
+          "Apply suitable data security measures.",
+          "Maintain clear data definitions and documentation.",
+          "Review the quality and limitations of analytical models.",
+          "Avoid inappropriate employee surveillance.",
+          "Assess potential bias in employee-related decisions.",
+          "Provide suitable human review for consequential decisions.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If analytics uses employee monitoring information, organisations should be transparent about the purpose and relevance of the monitoring and consider whether the approach is proportionate.",
+      },
+      {
+        type: "p",
+        text: "The CIPD's people analytics guidance specifically discusses the potential for monitoring to become intrusive and recommends transparency, relevance and attention to possible discriminatory effects.",
+      },
+      {
+        type: "p",
+        text: "Where AI is used to analyse or influence employment-related decisions, organisations should consider the risks of inaccurate outputs, bias and inadequate oversight.",
+      },
+      {
+        type: "p",
+        text: "The US National Institute of Standards and Technology's AI Risk Management Framework (AI RMF 1.0), published on 26 January 2023, offers a voluntary framework for identifying and managing AI-related risks. It is a technical reference, not an Indian statutory requirement.",
+      },
+      {
+        type: "p",
+        text: "Indian organisations must separately assess their obligations under applicable Indian data-protection and employment laws. In particular, employee data analytics should be reviewed in the context of the Digital Personal Data Protection Act, 2023 and the applicable Rules and commencement provisions. The subject of employee data privacy has been covered separately in the earlier NGriffinPay article.",
+      },
+      {
+        type: "h2",
+        text: "11. How an integrated HRMS supports HR analytics",
+      },
+      {
+        type: "p",
+        text: "One of the biggest barriers to effective HR analytics is fragmented information.",
+      },
+      {
+        type: "p",
+        text: "If attendance is maintained in one system, payroll in another and employee records in spreadsheets, HR teams may spend significant time consolidating information before preparing reports.",
+      },
+      {
+        type: "p",
+        text: "An integrated HRMS can help organise important workforce information across related functions.",
+      },
+      {
+        type: "table",
+        head: ["HRMS function", "Potential analytics use"],
+        rows: [
+          ["Core HR", "Headcount, employee movements and workforce structure"],
+          ["Recruitment", "Hiring pipeline, time to hire and offer outcomes"],
+          ["Attendance", "Absenteeism, working-day patterns and attendance trends"],
+          ["Leave", "Leave utilisation and leave-pattern analysis"],
+          ["Payroll", "Salary expenditure and payroll trends"],
+          ["Performance", "Appraisal progress and performance review information"],
+          ["Expenses", "Employee expense trends and claim patterns"],
+          ["Employee lifecycle", "Joining, transfers, role changes and separations"],
+        ],
+      },
+      {
+        type: "p",
+        text: "The usefulness of these reports depends on the platform's available reporting capabilities, data quality and configuration.",
+      },
+      {
+        type: "h3",
+        text: "How NGriffinPay fits into the HR analytics journey",
+      },
+      {
+        type: "p",
+        text: "NGriffinPay is an integrated, AI-enabled HRMS developed by NGriffin Technologies Pvt Ltd, supported by the HR, payroll and labour-compliance expertise of N Griffin Management Consulting.",
+      },
+      {
+        type: "p",
+        text: "Its broader HRMS ecosystem covers:",
+      },
+      {
+        type: "list",
+        items: [
+          "Core HR.",
+          "Attendance and leave.",
+          "Payroll and statutory workflows.",
+          "Employee Self-Service.",
+          "Performance and appraisal.",
+          "Expense management.",
+          "Employee lifecycle management.",
+        ],
+      },
+      {
+        type: "p",
+        text: "By bringing key HR processes into a connected environment, NGriffinPay can provide an organised foundation for workforce reporting and management visibility.",
+      },
+      {
+        type: "p",
+        text: "For organisations seeking to strengthen HR analytics, the first priority should be reliable employee data, consistent processes and clearly defined business metrics.",
+      },
+      {
+        type: "p",
+        text: "AI and advanced analytics can add value where appropriate, but they should not be presented as substitutes for verified data, sound methodology or responsible management decisions.",
+      },
+      {
+        type: "h2",
+        text: "12. A practical HR analytics dashboard checklist",
+      },
+      {
+        type: "p",
+        text: "Before implementing an HR analytics dashboard, HR and management teams can use the following checklist:",
+      },
+      {
+        type: "list",
+        items: [
+          "Define the business questions the dashboard should answer.",
+          "Identify the relevant data sources.",
+          "Standardise employee and department records.",
+          "Define metric formulas and reporting periods.",
+          "Separate voluntary and involuntary employee exits.",
+          "Define absenteeism categories consistently.",
+          "Reconcile payroll and attendance information.",
+          "Assign ownership for data quality.",
+          "Establish role-based dashboard access.",
+          "Document assumptions and limitations.",
+          "Review trends with business managers.",
+          "Convert relevant findings into measurable actions.",
+          "Evaluate the impact of actions taken.",
+        ],
+      },
+      {
+        type: "faq",
+        title: "Frequently Asked Questions",
+        items: [
+          {
+            q: "What is HR analytics in simple terms?",
+            a: "HR analytics is the process of analysing employee and workforce information to understand trends and support better decisions about recruitment, attendance, payroll, performance, retention and workforce planning.",
+          },
+          {
+            q: "What are the most important HR analytics metrics?",
+            a: "Useful starting metrics include headcount, attrition, absenteeism, time to hire, offer acceptance, overtime expenditure, training participation and workforce cost.",
+          },
+          {
+            q: "Is HR analytics suitable for small and medium businesses?",
+            a: "Yes. SMEs can begin with basic employee, attendance, recruitment and payroll reports. Advanced statistical models are not necessary for every business.",
+          },
+          {
+            q: "What is the difference between HR reporting and HR analytics?",
+            a: "HR reporting presents workforce information, while HR analytics examines that information to identify patterns, investigate business questions and support decisions.",
+          },
+          {
+            q: "Can HRMS software help with HR analytics?",
+            a: "An integrated HRMS can help organise employee information across HR functions and support workforce reporting, subject to the platform's reporting features and data quality.",
+          },
+          {
+            q: "Can HR analytics predict employee attrition?",
+            a: "Predictive methods can estimate potential workforce risks using historical information and defined assumptions. Such estimates are not certain predictions and should not be used as the sole basis for employment decisions.",
+          },
+          {
+            q: "Is employee data safe to use for HR analytics?",
+            a: "Employee data should be processed for defined and appropriate purposes with suitable access, security and privacy controls. Organisations must assess their obligations under applicable Indian data-protection laws.",
+          },
+          {
+            q: "How should a company start implementing HR analytics?",
+            a: "Start with one clearly defined business question, identify the relevant data, verify its quality, define the calculation method and prepare a simple report that supports a management decision.",
+          },
+        ],
+      },
+      {
+        type: "h2",
+        text: "Conclusion",
+      },
+      {
+        type: "p",
+        text: "HR analytics is not about generating more reports or building complicated dashboards. It is about using reliable workforce information to understand organisational challenges and make better decisions.",
+      },
+      {
+        type: "p",
+        text: "For Indian businesses, even basic analysis of employee turnover, attendance, recruitment, payroll costs and workforce requirements can provide valuable management insight.",
+      },
+      {
+        type: "p",
+        text: "The most effective approach is to begin with clear business questions, establish consistent data practices and gradually develop analytical capabilities.",
+      },
+      {
+        type: "p",
+        text: "An integrated HRMS can provide a more organised foundation by connecting employee information and core HR processes. Combined with responsible data practices and sound management judgement, HR analytics can help organisations move towards more informed workforce planning.",
+      },
+      {
+        type: "p",
+        text: "**Make workforce information more meaningful with NGriffinPay.** Bring employee records, attendance, leave, payroll, performance and other HR processes into an integrated HRMS environment. Visit NGriffinPay.in to explore how connected HR management can support better workforce visibility.",
+      },
+      {
+        type: "h2",
+        text: "Research sources and references",
+      },
+      {
+        type: "h3",
+        text: "CIPD – People Analytics Factsheet, 7 February 2025",
+      },
+      {
+        type: "p",
+        text: "Reference for people analytics definitions, data sources, analytical methods, process design and responsible workforce monitoring.",
+      },
+      {
+        type: "h3",
+        text: "CIPD – People Analytics Resources",
+      },
+      {
+        type: "p",
+        text: "Further guidance on evidence-based HR, people-data measurement, benchmarking and reporting.",
+      },
+      {
+        type: "h3",
+        text: "MoSPI / Press Information Bureau – Periodic Labour Force Survey Annual Report 2025, released 27 March 2026",
+      },
+      {
+        type: "p",
+        text: "Official Indian labour-market indicators and workforce trends.",
+      },
+      {
+        type: "h3",
+        text: "MoSPI – Periodic Labour Force Survey",
+      },
+      {
+        type: "p",
+        text: "Official statistical information and labour-market survey resources.",
+      },
+      {
+        type: "h3",
+        text: "Labour Bureau – Quarterly Employment Survey",
+      },
+      {
+        type: "p",
+        text: "Establishment-based employment information covering selected sectors.",
+      },
+      {
+        type: "h3",
+        text: "OECD – Data-Driven Human Resources Management",
+      },
+      {
+        type: "p",
+        text: "Reference on evidence-based HR management and connecting workforce data with organisational performance.",
+      },
+      {
+        type: "h3",
+        text: "NIST – Artificial Intelligence Risk Management Framework",
+      },
+      {
+        type: "p",
+        text: "Voluntary technical framework for identifying and managing risks associated with AI systems.",
+      },
+      {
+        type: "h3",
+        text: "Editorial disclaimer",
+      },
+      {
+        type: "p",
+        text: "This article is intended for general business and HR management information. The examples and formulas are illustrative; organisations should document their own definitions, calculation methods and reporting periods before using metrics for business decisions. External workforce statistics should not be treated as direct benchmarks for an individual employer. Employee data analytics and AI-assisted workforce decisions must be reviewed against applicable Indian data-protection, employment and other relevant laws. This article does not constitute legal, statistical or professional advice.",
+      },
+    ],
+  },
+  {
+    slug: "employee-performance-management-kpi-kra-appraisal",
+    title: "Employee Performance Management in India: A Practical Guide to KPIs, KRAs and Appraisals",
+    date: "2026-12-03",
+    category: "HR Operations",
+    author: "NGriffinPay Team",
+    image: I("employee-performance-management-kpi-kra-appraisal.jpg"),
+    excerpt: "Learn how to build an effective employee performance management system using KPIs, KRAs, regular feedback and structured appraisals for Indian businesses.",
+    content: [
+      {
+        type: "p",
+        text: "Employee performance is one of the most important drivers of organisational growth. Businesses invest in recruitment, training, technology and infrastructure, but these investments deliver results only when employees understand their responsibilities and have the resources and direction to perform effectively.",
+      },
+      {
+        type: "p",
+        text: "However, many organisations still approach performance management as an annual exercise. Employees receive appraisal forms once a year, managers assign ratings, and HR coordinates the process. In some cases, performance discussions happen only when an employee misses a target or when salary revisions are due.",
+      },
+      {
+        type: "p",
+        text: "This approach often overlooks the real purpose of performance management: helping employees understand expectations, improve their capabilities and contribute consistently to business objectives.",
+      },
+      {
+        type: "p",
+        text: "For Indian businesses, particularly growing SMEs and mid-sized organisations, a structured performance management system can create a more transparent connection between company goals, departmental responsibilities and individual contributions.",
+      },
+      {
+        type: "p",
+        text: "This guide explains how to design a practical employee performance management framework using Key Result Areas (KRAs), Key Performance Indicators (KPIs), regular feedback and structured appraisals.",
+      },
+      {
+        type: "h2",
+        text: "1. What is employee performance management?",
+      },
+      {
+        type: "p",
+        text: "Employee performance management is an ongoing process through which an organisation establishes expectations, monitors performance, provides feedback, identifies development needs and evaluates employee contributions.",
+      },
+      {
+        type: "p",
+        text: "It is not limited to an appraisal form or rating scale.",
+      },
+      {
+        type: "p",
+        text: "An effective framework generally includes:",
+      },
+      {
+        type: "list",
+        items: [
+          "Defining organisational and departmental objectives.",
+          "Establishing employee roles and responsibilities.",
+          "Setting measurable performance expectations.",
+          "Reviewing progress at appropriate intervals.",
+          "Providing constructive feedback and recognition.",
+          "Identifying skill and development requirements.",
+          "Conducting formal performance evaluations.",
+          "Connecting performance insights with future workforce decisions.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The Chartered Institute of Personnel and Development (CIPD), in its performance management factsheet updated on 29 January 2026, describes performance management as a broader and continuing process that connects objectives, feedback, reviews, learning and development with organisational goals.",
+      },
+      {
+        type: "p",
+        text: "The central idea is simple: employees should know what is expected of them, how their contribution will be evaluated and what support is available to help them improve.",
+      },
+      {
+        type: "h2",
+        text: "2. Why businesses need a structured performance management system",
+      },
+      {
+        type: "p",
+        text: "As an organisation grows, informal methods of reviewing employee performance become increasingly difficult to manage.",
+      },
+      {
+        type: "p",
+        text: "A business with 20 employees may rely on direct discussions between the founder and team members. When the workforce expands to 200 or 500 employees, the same approach may result in inconsistent expectations, undocumented feedback and subjective decisions.",
+      },
+      {
+        type: "p",
+        text: "A structured performance management system helps address these challenges.",
+      },
+      {
+        type: "h3",
+        text: "A. Aligns individual performance with business objectives",
+      },
+      {
+        type: "p",
+        text: "Employees should understand how their responsibilities contribute to the organisation's priorities.",
+      },
+      {
+        type: "p",
+        text: "For example, if a manufacturing company wants to improve production quality, the production manager's objectives should reflect quality outcomes, while individual operators should have relevant responsibilities relating to process adherence and defect prevention.",
+      },
+      {
+        type: "h3",
+        text: "B. Establishes measurable expectations",
+      },
+      {
+        type: "p",
+        text: "Without clearly defined expectations, employees and managers may have different interpretations of satisfactory performance.",
+      },
+      {
+        type: "p",
+        text: "KPIs and KRAs provide a common reference point for evaluating work.",
+      },
+      {
+        type: "h3",
+        text: "C. Identifies performance gaps early",
+      },
+      {
+        type: "p",
+        text: "Regular reviews help managers identify issues before they become significant.",
+      },
+      {
+        type: "p",
+        text: "For instance, if a sales executive is consistently missing qualified-lead conversion targets, a manager can examine lead quality, product knowledge, sales skills and customer follow-up practices before the annual appraisal.",
+      },
+      {
+        type: "h3",
+        text: "D. Supports employee development",
+      },
+      {
+        type: "p",
+        text: "Performance discussions can reveal training needs, capability gaps and opportunities for career progression.",
+      },
+      {
+        type: "h3",
+        text: "E. Improves consistency in management decisions",
+      },
+      {
+        type: "p",
+        text: "Documented objectives, review criteria and supporting evidence can help organisations make more consistent performance-related decisions.",
+      },
+      {
+        type: "p",
+        text: "However, a documented system alone does not guarantee fairness. Managers must apply the criteria consistently and consider the circumstances in which employees work.",
+      },
+      {
+        type: "h2",
+        text: "3. Understanding KRAs and KPIs",
+      },
+      {
+        type: "p",
+        text: "KRAs and KPIs are often used together, but they serve different purposes.",
+      },
+      {
+        type: "p",
+        text: "**Key Result Areas (KRAs)** describe the major areas of responsibility for a role.",
+      },
+      {
+        type: "p",
+        text: "**Key Performance Indicators (KPIs)** are the measurable indicators used to assess performance within those areas.",
+      },
+      {
+        type: "p",
+        text: "Consider a recruitment executive.",
+      },
+      {
+        type: "table",
+        head: ["Component", "Example"],
+        rows: [
+          ["KRA", "Recruitment delivery"],
+          ["KPI", "Number of positions successfully closed"],
+          ["KRA", "Recruitment turnaround time"],
+          ["KPI", "Average number of days from approved requisition to offer acceptance"],
+          ["KRA", "Candidate experience"],
+          ["KPI", "Candidate feedback or process completion measures"],
+          ["KRA", "Hiring coordination"],
+          ["KPI", "Interview scheduling and follow-up completion"],
+        ],
+      },
+      {
+        type: "p",
+        text: "The KRA explains what the employee is responsible for. The KPI provides a way to assess how effectively that responsibility is being fulfilled.",
+      },
+      {
+        type: "h3",
+        text: "How many KPIs should an employee have?",
+      },
+      {
+        type: "p",
+        text: "There is no universal statutory or scientific number of KPIs that applies to every role.",
+      },
+      {
+        type: "p",
+        text: "As a practical starting point, organisations can identify a small number of meaningful indicators for each major responsibility rather than measuring every activity.",
+      },
+      {
+        type: "p",
+        text: "Too many KPIs can create administrative complexity and encourage employees to focus on completing metrics rather than delivering meaningful outcomes.",
+      },
+      {
+        type: "p",
+        text: "The CIPD recommends that performance measures should be relevant, necessary and aligned with organisational priorities. It also cautions that targets can become counterproductive when they receive excessive emphasis.",
+      },
+      {
+        type: "h2",
+        text: "4. How to design effective KPIs for different departments",
+      },
+      {
+        type: "p",
+        text: "KPIs should reflect the actual work performed by an employee. Applying the same measurement framework to sales, finance, HR and production teams can produce misleading results.",
+      },
+      {
+        type: "p",
+        text: "The following examples illustrate how organisations can structure departmental KRAs and KPIs.",
+      },
+      {
+        type: "h3",
+        text: "Sales Department",
+      },
+      {
+        type: "table",
+        head: ["KRA", "Example KPI"],
+        rows: [
+          ["Revenue generation", "Revenue achieved against approved target"],
+          ["New business development", "Qualified opportunities generated"],
+          ["Customer acquisition", "New customers converted"],
+          ["Pipeline management", "Accuracy and completeness of pipeline updates"],
+          ["Customer relationships", "Follow-up quality and customer retention indicators"],
+        ],
+      },
+      {
+        type: "h3",
+        text: "Human Resources Department",
+      },
+      {
+        type: "table",
+        head: ["KRA", "Example KPI"],
+        rows: [
+          ["Recruitment", "Position closure against approved hiring plans"],
+          ["Onboarding", "Completion of defined onboarding activities"],
+          ["Employee engagement", "Completion and follow-up of engagement initiatives"],
+          ["HR operations", "Accuracy and timeliness of employee records"],
+          [
+            "HR compliance coordination",
+            "Completion of assigned compliance activities within defined timelines",
+          ],
+        ],
+      },
+      {
+        type: "h3",
+        text: "Finance and Accounts Department",
+      },
+      {
+        type: "table",
+        head: ["KRA", "Example KPI"],
+        rows: [
+          ["Financial reporting", "Timely completion of periodic reports"],
+          ["Accounts payable", "Invoice processing within agreed timelines"],
+          ["Reconciliation", "Completion and resolution of reconciliation items"],
+          ["Budget monitoring", "Variance reporting and follow-up"],
+          ["Internal controls", "Completion of assigned control checks"],
+        ],
+      },
+      {
+        type: "h3",
+        text: "Production Department",
+      },
+      {
+        type: "table",
+        head: ["KRA", "Example KPI"],
+        rows: [
+          ["Production output", "Actual output against approved production plan"],
+          ["Product quality", "Rejection or defect rate"],
+          ["Process adherence", "Compliance with defined operating procedures"],
+          ["Equipment utilisation", "Planned versus actual machine utilisation"],
+          ["Safety", "Completion of assigned safety activities and corrective actions"],
+        ],
+      },
+      {
+        type: "h3",
+        text: "Customer Support Department",
+      },
+      {
+        type: "table",
+        head: ["KRA", "Example KPI"],
+        rows: [
+          ["Query resolution", "Resolution within defined service timelines"],
+          ["Service quality", "Quality assessment of resolved cases"],
+          ["Customer satisfaction", "Customer feedback indicators"],
+          ["Escalation management", "Timely handling of escalated cases"],
+          ["Documentation", "Completeness of case records"],
+        ],
+      },
+      {
+        type: "p",
+        text: "These are illustrative measures, not universal benchmarks. Each organisation should define its own targets based on its operating model, job responsibilities, available data and business priorities.",
+      },
+      {
+        type: "h2",
+        text: "5. How to set SMART performance objectives",
+      },
+      {
+        type: "p",
+        text: "A KPI is useful only when the employee understands what is being measured and what constitutes successful performance.",
+      },
+      {
+        type: "p",
+        text: "One widely used approach is the SMART framework:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Specific:** Clearly describes the expected result.",
+          "**Measurable:** Identifies how performance will be evaluated.",
+          "**Achievable:** Considers available resources and realistic constraints.",
+          "**Relevant:** Supports the employee's role and business priorities.",
+          "**Time-bound:** Specifies the period within which the result is expected.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "Example: Improving a recruitment objective",
+      },
+      {
+        type: "p",
+        text: "A vague objective might be:",
+      },
+      {
+        type: "p",
+        text: "\"Improve recruitment performance.\"",
+      },
+      {
+        type: "p",
+        text: "A more structured objective could be:",
+      },
+      {
+        type: "p",
+        text: "\"Complete approved recruitment assignments within the agreed hiring timelines while maintaining the defined candidate evaluation and documentation process during the review period.\"",
+      },
+      {
+        type: "p",
+        text: "The organisation can then define measurable indicators, such as:",
+      },
+      {
+        type: "list",
+        items: [
+          "Average requisition-to-closure time.",
+          "Percentage of positions closed within the agreed timeline.",
+          "Interview-to-offer conversion.",
+          "Completion of required recruitment documentation.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The objective should also account for factors outside the recruiter's direct control, such as changes in hiring requirements, salary approvals and candidate availability.",
+      },
+      {
+        type: "p",
+        text: "For complex roles, learning and development objectives may be more appropriate than rigid numerical targets.",
+      },
+      {
+        type: "h2",
+        text: "6. Annual appraisal versus continuous performance management",
+      },
+      {
+        type: "p",
+        text: "One of the most important decisions organisations must make is how frequently they review employee performance.",
+      },
+      {
+        type: "p",
+        text: "An annual appraisal provides a formal opportunity to evaluate performance over a defined period. However, relying entirely on an annual review can delay feedback and make it difficult for employees to correct problems in time.",
+      },
+      {
+        type: "p",
+        text: "A continuous performance management approach combines periodic formal evaluations with regular performance discussions.",
+      },
+      {
+        type: "table",
+        head: ["Annual appraisal approach", "Continuous performance approach"],
+        rows: [
+          ["Primarily concentrated around an annual review", "Uses regular progress discussions"],
+          ["Feedback may be delayed", "Feedback can be provided closer to the event"],
+          [
+            "Often focuses on past performance",
+            "Considers current performance and future development",
+          ],
+          [
+            "May rely heavily on manager recollection",
+            "Can use documented progress throughout the year",
+          ],
+          [
+            "Development planning may happen once annually",
+            "Development needs can be reviewed periodically",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "This does not mean formal appraisals should be removed.",
+      },
+      {
+        type: "p",
+        text: "A practical system can retain an annual or half-yearly formal evaluation while introducing monthly or quarterly check-ins.",
+      },
+      {
+        type: "p",
+        text: "CIPD's 2026 guidance discusses the movement towards more frequent, flexible performance reviews and a greater emphasis on constructive conversations.",
+      },
+      {
+        type: "h3",
+        text: "Suggested review structure",
+      },
+      {
+        type: "table",
+        head: ["Review frequency", "Focus"],
+        rows: [
+          ["Weekly or fortnightly", "Immediate priorities, obstacles and support"],
+          ["Monthly", "Progress against key objectives"],
+          ["Quarterly", "KPI review and performance trends"],
+          ["Half-yearly", "Formal performance and development review"],
+          ["Annually", "Overall evaluation and future objectives"],
+        ],
+      },
+      {
+        type: "p",
+        text: "The appropriate frequency depends on the nature of the role, business cycle and managerial capacity.",
+      },
+      {
+        type: "h2",
+        text: "7. How managers should conduct effective performance discussions",
+      },
+      {
+        type: "p",
+        text: "Performance management succeeds or fails largely through the quality of conversations between employees and managers.",
+      },
+      {
+        type: "p",
+        text: "A manager should not wait until the end of the appraisal cycle to inform an employee that performance is below expectations.",
+      },
+      {
+        type: "p",
+        text: "A useful performance discussion should cover five areas:",
+      },
+      {
+        type: "p",
+        text: "**1. Progress:** What has the employee achieved against agreed objectives?",
+      },
+      {
+        type: "p",
+        text: "**2. Challenges:** What prevented expected results from being achieved?",
+      },
+      {
+        type: "p",
+        text: "**3. Strengths:** Which skills and behaviours contributed positively?",
+      },
+      {
+        type: "p",
+        text: "**4. Improvement:** What should the employee do differently?",
+      },
+      {
+        type: "p",
+        text: "**5. Support:** What resources, guidance or training are required?",
+      },
+      {
+        type: "p",
+        text: "Feedback should be specific and supported by examples.",
+      },
+      {
+        type: "p",
+        text: "For example, instead of saying:",
+      },
+      {
+        type: "p",
+        text: "\"You need to improve your communication.\"",
+      },
+      {
+        type: "p",
+        text: "A manager could say:",
+      },
+      {
+        type: "p",
+        text: "\"Project updates were not shared with the relevant stakeholders during the last two review cycles. Going forward, please circulate the weekly status update by the agreed deadline and flag delivery risks as soon as they arise.\"",
+      },
+      {
+        type: "p",
+        text: "This gives the employee a clear understanding of the issue and the expected improvement.",
+      },
+      {
+        type: "p",
+        text: "Gallup's workplace research highlights the value of meaningful feedback and regular manager-employee conversations. Its May 2024 research also identifies coaching, useful feedback and removal of performance barriers as important areas for manager development.",
+      },
+      {
+        type: "h2",
+        text: "8. Common performance appraisal methods",
+      },
+      {
+        type: "p",
+        text: "Different organisations use different approaches to evaluate employee performance. The method should suit the role, organisational culture and purpose of the evaluation.",
+      },
+      {
+        type: "h3",
+        text: "A. Management by Objectives (MBO)",
+      },
+      {
+        type: "p",
+        text: "Under MBO, managers and employees work with defined objectives and assess performance against agreed outcomes.",
+      },
+      {
+        type: "p",
+        text: "It is particularly useful when responsibilities and expected results can be clearly defined.",
+      },
+      {
+        type: "h3",
+        text: "B. KPI-based evaluation",
+      },
+      {
+        type: "p",
+        text: "Employees are assessed against predefined performance indicators.",
+      },
+      {
+        type: "p",
+        text: "This method works well where reliable measurements are available, such as production output, sales revenue or service response times.",
+      },
+      {
+        type: "h3",
+        text: "C. Behaviour-based assessment",
+      },
+      {
+        type: "p",
+        text: "This approach evaluates work-related behaviours such as collaboration, problem-solving, customer handling, communication and adherence to defined procedures.",
+      },
+      {
+        type: "p",
+        text: "It is useful where outcomes alone do not capture the full value of an employee's contribution.",
+      },
+      {
+        type: "h3",
+        text: "D. 360-degree feedback",
+      },
+      {
+        type: "p",
+        text: "Feedback is collected from multiple relevant sources, which may include managers, peers, direct reports and other stakeholders.",
+      },
+      {
+        type: "p",
+        text: "It can help provide a broader understanding of workplace behaviours, particularly for leadership and managerial roles.",
+      },
+      {
+        type: "p",
+        text: "However, feedback should be collected with clear objectives and appropriate confidentiality controls.",
+      },
+      {
+        type: "h3",
+        text: "E. Self-assessment",
+      },
+      {
+        type: "p",
+        text: "Employees review their own performance, achievements, challenges and development needs before the formal discussion.",
+      },
+      {
+        type: "p",
+        text: "Self-assessment can help make appraisal conversations more balanced, provided it is considered alongside relevant evidence and managerial assessment.",
+      },
+      {
+        type: "p",
+        text: "No single method is suitable for every position. A combination of outcome-based and behaviour-based evaluation is often more practical.",
+      },
+      {
+        type: "h2",
+        text: "9. Managing underperformance through structured improvement plans",
+      },
+      {
+        type: "p",
+        text: "Not every employee will meet performance expectations consistently.",
+      },
+      {
+        type: "p",
+        text: "When performance gaps arise, organisations should first identify the underlying reasons rather than immediately treating the issue as an employee-attitude problem.",
+      },
+      {
+        type: "p",
+        text: "Possible causes include:",
+      },
+      {
+        type: "list",
+        items: [
+          "Unclear job responsibilities.",
+          "Insufficient training.",
+          "Unrealistic or changing targets.",
+          "Inadequate tools or resources.",
+          "Weak managerial support.",
+          "Poorly defined processes.",
+          "Individual capability or performance concerns.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A Performance Improvement Plan (PIP) can provide a structured process for addressing identified performance gaps.",
+      },
+      {
+        type: "h3",
+        text: "Key elements of a PIP",
+      },
+      {
+        type: "table",
+        head: ["Element", "What it should contain"],
+        rows: [
+          ["Performance gap", "Clearly documented concern"],
+          ["Expected standard", "Defined performance requirement"],
+          ["Improvement objective", "Specific outcome to be achieved"],
+          ["Support", "Training, coaching or other assistance"],
+          ["Review timeline", "Agreed review dates"],
+          ["Progress record", "Evidence of improvement or continuing gaps"],
+          ["Final assessment", "Documented outcome and next steps"],
+        ],
+      },
+      {
+        type: "p",
+        text: "A PIP should not be treated merely as a formality before taking disciplinary or employment action. Its purpose, process and consequences should be communicated clearly.",
+      },
+      {
+        type: "p",
+        text: "Where performance concerns could lead to employment action, employers should review applicable contracts, policies and employment laws and obtain appropriate professional advice.",
+      },
+      {
+        type: "h2",
+        text: "10. Common mistakes in employee performance management",
+      },
+      {
+        type: "p",
+        text: "Even organisations with formal appraisal systems can make mistakes that undermine the credibility of the process.",
+      },
+      {
+        type: "h3",
+        text: "1. Setting unrealistic targets",
+      },
+      {
+        type: "p",
+        text: "Targets should reflect actual business conditions, employee responsibilities and available resources.",
+      },
+      {
+        type: "h3",
+        text: "2. Using identical KPIs for different roles",
+      },
+      {
+        type: "p",
+        text: "A finance executive and a sales manager should not be evaluated using the same performance indicators.",
+      },
+      {
+        type: "h3",
+        text: "3. Focusing only on numerical results",
+      },
+      {
+        type: "p",
+        text: "Quality, collaboration, customer experience, compliance and workplace behaviour may also be relevant.",
+      },
+      {
+        type: "h3",
+        text: "4. Allowing personal bias to influence ratings",
+      },
+      {
+        type: "p",
+        text: "Managers should use consistent criteria and documented examples rather than relying solely on personal impressions.",
+      },
+      {
+        type: "h3",
+        text: "5. Providing feedback only during annual appraisals",
+      },
+      {
+        type: "p",
+        text: "Delayed feedback limits opportunities for timely improvement.",
+      },
+      {
+        type: "h3",
+        text: "6. Treating appraisal as a salary revision exercise",
+      },
+      {
+        type: "p",
+        text: "Performance evaluation and compensation decisions are related but distinct processes. Organisations should define how appraisal outcomes are used in salary, promotion and development decisions.",
+      },
+      {
+        type: "h3",
+        text: "7. Failing to document performance discussions",
+      },
+      {
+        type: "p",
+        text: "Important objectives, feedback, employee responses and agreed actions should be recorded appropriately.",
+      },
+      {
+        type: "p",
+        text: "CIPD's evidence review recommends clarity about the purpose of appraisal and highlights the importance of perceived fairness and useful feedback. It also notes that developmental discussions and administrative decisions, such as pay or promotion, may be better handled as distinct conversations.",
+      },
+      {
+        type: "h2",
+        text: "11. How HRMS software can simplify performance management",
+      },
+      {
+        type: "p",
+        text: "Managing performance through spreadsheets, email reminders and individual appraisal documents can become difficult as an organisation grows.",
+      },
+      {
+        type: "p",
+        text: "An integrated HRMS can help bring performance-related activities into a more organised process.",
+      },
+      {
+        type: "p",
+        text: "Depending on the platform's functionality and configuration, useful capabilities may include:",
+      },
+      {
+        type: "list",
+        items: [
+          "Employee and manager performance records.",
+          "KRA and KPI assignment.",
+          "Defined appraisal cycles.",
+          "Performance review workflows.",
+          "Employee self-assessments.",
+          "Manager feedback and ratings.",
+          "Development objectives.",
+          "Historical review records.",
+          "Performance reports and dashboards.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The purpose of an HRMS is to improve the administration, visibility and consistency of performance processes. It does not replace a manager's responsibility to evaluate employees fairly and provide meaningful feedback.",
+      },
+      {
+        type: "h3",
+        text: "How NGriffinPay supports performance management",
+      },
+      {
+        type: "p",
+        text: "NGriffinPay is an integrated, AI-enabled HRMS developed by NGriffin Technologies Pvt Ltd, supported by the HR, payroll and labour-compliance expertise of N Griffin Management Consulting.",
+      },
+      {
+        type: "p",
+        text: "Its wider HRMS ecosystem brings together Core HR, attendance, leave, payroll, statutory workflows, employee self-service, performance, expenses and employee lifecycle management.",
+      },
+      {
+        type: "p",
+        text: "Its performance and appraisal capabilities can help organisations structure employee evaluation activities alongside other HR processes.",
+      },
+      {
+        type: "p",
+        text: "By connecting employee records and performance workflows within a broader HRMS environment, businesses can work towards more organised performance reviews and better visibility into employee development activities.",
+      },
+      {
+        type: "p",
+        text: "The objective is not simply to generate appraisal ratings. It is to help HR and management establish a more consistent process for setting expectations, reviewing progress and supporting employee growth.",
+      },
+      {
+        type: "h2",
+        text: "12. Practical performance management implementation checklist",
+      },
+      {
+        type: "p",
+        text: "Before introducing or upgrading a performance management system, HR teams can use the following checklist.",
+      },
+      {
+        type: "list",
+        items: [
+          "Define organisational performance priorities.",
+          "Establish departmental objectives.",
+          "Prepare role-specific KRAs.",
+          "Identify relevant KPIs.",
+          "Set measurable and realistic targets.",
+          "Communicate expectations to employees.",
+          "Train managers on feedback and evaluation.",
+          "Establish review frequency.",
+          "Define appraisal criteria and rating guidelines.",
+          "Create a process for documenting discussions.",
+          "Identify employee training and development needs.",
+          "Review performance trends periodically.",
+          "Check consistency and fairness across departments.",
+          "Maintain appropriate access and confidentiality controls.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Conclusion",
+      },
+      {
+        type: "p",
+        text: "An effective employee performance management system should do more than evaluate past performance. It should help employees understand their responsibilities, recognise achievements, identify improvement areas and connect their contributions with organisational objectives.",
+      },
+      {
+        type: "p",
+        text: "For Indian businesses, the right framework combines clear KRAs, meaningful KPIs, regular feedback, structured appraisals and practical development plans.",
+      },
+      {
+        type: "p",
+        text: "Technology can make these processes easier to administer, but the quality of performance management ultimately depends on leadership, managerial capability and a culture of constructive feedback.",
+      },
+      {
+        type: "p",
+        text: "**Build a more structured approach to employee performance with NGriffinPay.** Connect performance and appraisal workflows with employee information and other HR processes through an integrated HRMS platform. Visit NGriffinPay.in to learn more.",
+      },
+      {
+        type: "faq",
+        title: "Frequently Asked Questions",
+        items: [
+          {
+            q: "What is the difference between KPI and KRA?",
+            a: "A KRA identifies an employee's major responsibility area, while a KPI measures performance within that area. For example, recruitment delivery may be a KRA, while the percentage of approved vacancies closed within agreed timelines may be a KPI.",
+          },
+          {
+            q: "How often should employee performance be reviewed?",
+            a: "There is no single frequency suitable for every organisation. Businesses can combine regular check-ins with monthly or quarterly progress reviews and formal half-yearly or annual evaluations.",
+          },
+          {
+            q: "Is annual performance appraisal sufficient?",
+            a: "An annual appraisal can provide a formal evaluation, but regular feedback helps employees understand expectations and address issues earlier. A combination of formal reviews and ongoing discussions is often more useful.",
+          },
+          {
+            q: "What are the most important KPIs for employees?",
+            a: "KPIs depend on the employee's role. Sales employees may be measured on revenue and customer acquisition, while HR employees may be evaluated on recruitment delivery, onboarding and HR operations.",
+          },
+          {
+            q: "What is a Performance Improvement Plan?",
+            a: "A PIP is a structured plan that documents performance concerns, expected improvements, available support and review timelines. It helps establish clear expectations and assess progress.",
+          },
+          {
+            q: "Can HRMS software automate performance appraisals?",
+            a: "An HRMS can help administer appraisal cycles, employee records, objective setting, review workflows and performance reports, depending on its features. Managers and HR professionals remain responsible for meaningful evaluation and decisions.",
+          },
+          {
+            q: "Should performance ratings determine salary increments?",
+            a: "Organisations may use performance outcomes as one input in compensation decisions. However, they should define transparent criteria and consider role changes, market conditions, internal pay structures and other relevant factors rather than relying on a rating alone.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "creche-facility-requirements-factories-offices-india",
+    title: "Creche Facility Requirements in Factories and Offices: A Complete Employer Compliance Guide",
+    date: "2026-12-04",
+    category: "Compliance",
+    author: "NGriffinPay Team",
+    image: I("maternity-benefit-act-india-leave-eligibility-employer-compliance.jpg"),
+    excerpt: "Understand creche requirements for Indian factories and offices, the 50-employee threshold, common creche facilities, employer responsibilities and compliance considerations.",
+    content: [
+      {
+        type: "h2",
+        text: "Introduction",
+      },
+      {
+        type: "p",
+        text: "Employee welfare is an important part of responsible workplace management.",
+      },
+      {
+        type: "p",
+        text: "For employees with young children, access to suitable childcare facilities can make a significant difference in their ability to continue working.",
+      },
+      {
+        type: "p",
+        text: "Recognising this requirement, Indian labour legislation provides for creche facilities in specified establishments.",
+      },
+      {
+        type: "p",
+        text: "The requirement is particularly relevant for:",
+      },
+      {
+        type: "list",
+        items: [
+          "Manufacturing factories.",
+          "Corporate offices.",
+          "IT and IT-enabled service companies.",
+          "Commercial establishments.",
+          "Other covered workplaces.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Historically, creche-related provisions were contained in the Factories Act, 1948 and the Maternity Benefit Act, 1961.",
+      },
+      {
+        type: "p",
+        text: "Following the implementation of the Labour Codes on 21 November 2025, employers must consider the corresponding provisions under the Occupational Safety, Health and Working Conditions Code, 2020 and the Code on Social Security, 2020.",
+      },
+      {
+        type: "p",
+        text: "This article explains the creche requirements and the practical steps employers should take.",
+      },
+      {
+        type: "h2",
+        text: "1. What is a creche facility?",
+      },
+      {
+        type: "p",
+        text: "A creche is a childcare facility provided to support employees who have young children.",
+      },
+      {
+        type: "p",
+        text: "It generally provides a suitable place where children can be cared for while their parents are at work.",
+      },
+      {
+        type: "p",
+        text: "A properly planned workplace creche may include:",
+      },
+      {
+        type: "list",
+        items: [
+          "Safe and hygienic accommodation.",
+          "Child-friendly furniture.",
+          "Suitable sleeping arrangements.",
+          "Age-appropriate play facilities.",
+          "Drinking water.",
+          "Washing and toilet facilities.",
+          "Trained childcare personnel.",
+          "Appropriate supervision.",
+          "Emergency and safety arrangements.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The precise standards should be checked against the rules applicable to the establishment.",
+      },
+      {
+        type: "h2",
+        text: "2. Which law governs creche requirements?",
+      },
+      {
+        type: "p",
+        text: "Two important legal frameworks need to be considered.",
+      },
+      {
+        type: "h3",
+        text: "A. Occupational Safety, Health and Working Conditions Code, 2020",
+      },
+      {
+        type: "p",
+        text: "Section 24(3) of the OSH Code empowers the Central Government to make rules providing creche facilities for children below six years in establishments where more than fifty workers are ordinarily employed.",
+      },
+      {
+        type: "p",
+        text: "It also recognises the possibility of common creche facilities, including facilities arranged through governments, private entities, NGOs or groups of establishments pooling their resources.",
+      },
+      {
+        type: "h3",
+        text: "B. Code on Social Security, 2020",
+      },
+      {
+        type: "p",
+        text: "Section 67 of the Code on Social Security provides for creche facilities in establishments covered by the maternity benefit chapter where fifty employees or such other number as may be prescribed are employed.",
+      },
+      {
+        type: "p",
+        text: "It also provides for:",
+      },
+      {
+        type: "list",
+        items: [
+          "Creche facilities within the prescribed distance.",
+          "Four visits per day by the woman employee, including rest intervals.",
+          "Common creche facilities.",
+          "Written and electronic communication to women employees about the benefits available under the chapter at the time of initial appointment.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The two Codes contain related but distinct provisions. Employers should assess both the establishment's coverage and the applicable rules.",
+      },
+      {
+        type: "h2",
+        text: "3. Is a creche mandatory in factories?",
+      },
+      {
+        type: "p",
+        text: "Yes, a covered factory may be required to provide a creche facility.",
+      },
+      {
+        type: "p",
+        text: "Under the earlier Factories Act, 1948, Section 48 required creches in factories where more than thirty women workers were ordinarily employed.",
+      },
+      {
+        type: "p",
+        text: "However, the legal framework changed when the OSH Code came into force on 21 November 2025.",
+      },
+      {
+        type: "p",
+        text: "The OSH Code provides for creche facilities where more than fifty workers are ordinarily employed, subject to the applicable rules. Separately, the Social Security Code contains the 50-employee threshold for covered establishments under its maternity benefit chapter.",
+      },
+      {
+        type: "p",
+        text: "Therefore, factories should not continue relying solely on the earlier thirty-women threshold without reviewing the new statutory framework.",
+      },
+      {
+        type: "h2",
+        text: "4. Is a creche mandatory in offices?",
+      },
+      {
+        type: "p",
+        text: "The creche requirement is not limited to manufacturing factories.",
+      },
+      {
+        type: "p",
+        text: "The Code on Social Security extends maternity benefit provisions to covered establishments, including eligible shops and commercial establishments.",
+      },
+      {
+        type: "p",
+        text: "The relevant creche trigger under Section 67 is fifty employees.",
+      },
+      {
+        type: "p",
+        text: "For example:",
+      },
+      {
+        type: "table",
+        head: ["Establishment", "Employee strength", "Creche assessment"],
+        rows: [
+          ["Corporate office", "35", "Below the Section 67 threshold"],
+          ["IT office", "50", "Section 67 threshold reached, subject to coverage"],
+          ["Commercial establishment", "65", "Creche requirement should be assessed"],
+          [
+            "Manufacturing factory",
+            "80",
+            "Assess both applicable OSH and Social Security Code provisions",
+          ],
+          [
+            "Multi-location office group",
+            "120 overall",
+            "Assess the relevant establishment and applicable counting rules",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "The table is illustrative. Employee strength must be calculated under the relevant legal definition and establishment structure. An employer should not assume that employees can be excluded simply because they work at different locations or through contractors.",
+      },
+      {
+        type: "h2",
+        text: "5. What facilities should a workplace creche provide?",
+      },
+      {
+        type: "p",
+        text: "A creche should be designed around children's safety, hygiene, accessibility and care requirements.",
+      },
+      {
+        type: "p",
+        text: "The specific standards depend on the applicable rules.",
+      },
+      {
+        type: "p",
+        text: "For planning purposes, employers should consider the following.",
+      },
+      {
+        type: "h3",
+        text: "A. Location and accessibility",
+      },
+      {
+        type: "p",
+        text: "The creche should be located at a suitable distance so that eligible employees can access it.",
+      },
+      {
+        type: "p",
+        text: "The applicable statutory rules should be checked for prescribed distance requirements.",
+      },
+      {
+        type: "h3",
+        text: "B. Infrastructure",
+      },
+      {
+        type: "p",
+        text: "A suitable facility may require:",
+      },
+      {
+        type: "list",
+        items: [
+          "Adequate floor space.",
+          "Proper ventilation.",
+          "Safe flooring.",
+          "Adequate lighting.",
+          "Child-friendly furniture.",
+          "Sleeping arrangements.",
+          "Safe play areas.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "C. Hygiene and sanitation",
+      },
+      {
+        type: "p",
+        text: "The facility should have:",
+      },
+      {
+        type: "list",
+        items: [
+          "Clean drinking water.",
+          "Regular housekeeping.",
+          "Suitable washing facilities.",
+          "Child-friendly toilets.",
+          "Proper waste disposal.",
+          "Hygienic food-handling arrangements, where food is provided.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "D. Qualified childcare personnel",
+      },
+      {
+        type: "p",
+        text: "Appropriate staff should be appointed to supervise children and provide childcare.",
+      },
+      {
+        type: "p",
+        text: "The required staffing and qualifications must be verified against the applicable rules.",
+      },
+      {
+        type: "h3",
+        text: "E. Safety and emergency management",
+      },
+      {
+        type: "p",
+        text: "The employer should ensure:",
+      },
+      {
+        type: "list",
+        items: [
+          "Restricted and controlled access.",
+          "Emergency contact details.",
+          "Fire and electrical safety.",
+          "First-aid arrangements.",
+          "Emergency response procedures.",
+          "Secure child handover and collection procedures.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "6. Can employers use a common creche facility?",
+      },
+      {
+        type: "p",
+        text: "Yes.",
+      },
+      {
+        type: "p",
+        text: "The Code on Social Security recognises the use of common creche facilities.",
+      },
+      {
+        type: "p",
+        text: "An establishment may use a common facility provided by:",
+      },
+      {
+        type: "list",
+        items: [
+          "Central Government.",
+          "State Government.",
+          "Municipality.",
+          "Private entities.",
+          "Non-governmental organisations.",
+          "Other organisations.",
+          "Groups of establishments pooling their resources.",
+        ],
+      },
+      {
+        type: "p",
+        text: "This option can be particularly useful for businesses operating in commercial complexes, industrial parks and technology parks.",
+      },
+      {
+        type: "p",
+        text: "For example, five companies operating in the same business park may explore a shared childcare facility rather than independently constructing separate facilities.",
+      },
+      {
+        type: "p",
+        text: "However, the arrangement must satisfy the applicable statutory requirements. A commercial agreement with a childcare provider alone does not automatically establish legal compliance.",
+      },
+      {
+        type: "h2",
+        text: "7. What are the employer's responsibilities?",
+      },
+      {
+        type: "p",
+        text: "Employers should approach creche compliance as an ongoing welfare responsibility.",
+      },
+      {
+        type: "p",
+        text: "Key actions include:",
+      },
+      {
+        type: "steps",
+        items: [
+          "Assess whether the establishment is covered.",
+          "Calculate employee and worker strength correctly.",
+          "Identify the applicable legal threshold.",
+          "Assess whether an independent or common creche is appropriate.",
+          "Verify the location and infrastructure requirements.",
+          "Ensure suitable childcare personnel are available.",
+          "Maintain hygiene and safety arrangements.",
+          "Establish emergency procedures.",
+          "Communicate relevant maternity and creche benefits.",
+          "Maintain records and supporting documentation.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The employer should also consider contract workers and other covered personnel when assessing the applicable workforce provisions.",
+      },
+      {
+        type: "h2",
+        text: "8. Creche and maternity benefits: What employees should know",
+      },
+      {
+        type: "p",
+        text: "Creche facilities are only one part of the maternity-related welfare framework.",
+      },
+      {
+        type: "p",
+        text: "The Code on Social Security also provides maternity benefit provisions, including:",
+      },
+      {
+        type: "list",
+        items: [
+          "Maternity benefit subject to eligibility.",
+          "Nursing breaks.",
+          "Work-from-home arrangements where the nature of work permits and the parties mutually agree.",
+          "Benefits for eligible adopting and commissioning mothers.",
+          "Other maternity-related protections.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The employer should communicate the applicable benefits clearly to employees.",
+      },
+      {
+        type: "p",
+        text: "Section 67(2) of the Social Security Code specifically requires covered establishments to communicate the benefits available under the relevant chapter to every woman at the time of initial appointment.",
+      },
+      {
+        type: "h2",
+        text: "9. Karnataka-specific considerations",
+      },
+      {
+        type: "p",
+        text: "For Karnataka employers, the transition to the OSH Code is particularly important.",
+      },
+      {
+        type: "p",
+        text: "The Karnataka Government published the draft Occupational Safety, Health and Working Conditions (Karnataka) Rules, 2026 on 23 January 2026.",
+      },
+      {
+        type: "p",
+        text: "The draft includes detailed creche provisions for plantations, including requirements concerning accessibility, floor area, furniture, trained childcare personnel, washing facilities and refreshments. These plantation-specific provisions should not automatically be treated as the final requirements for every factory or office.",
+      },
+      {
+        type: "p",
+        text: "Since the notification was published as a draft, employers should verify the final applicable rules and the relevant Social Security Code rules before finalising their creche arrangements.",
+      },
+      {
+        type: "h2",
+        text: "10. Practical creche compliance checklist",
+      },
+      {
+        type: "list",
+        items: [
+          "Identify whether the establishment is covered by the relevant Code.",
+          "Calculate the applicable employee and worker strength.",
+          "Review both OSH Code and Social Security Code requirements.",
+          "Assess whether the threshold has been reached.",
+          "Identify an appropriate location.",
+          "Evaluate common creche options.",
+          "Verify infrastructure and childcare requirements.",
+          "Appoint suitable childcare personnel.",
+          "Establish safety and emergency procedures.",
+          "Communicate benefits to employees.",
+          "Maintain relevant records and agreements.",
+          "Review compliance periodically.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "11. How HRMS supports creche and employee welfare management",
+      },
+      {
+        type: "p",
+        text: "HR teams need accurate employee information to identify workforce changes and assess applicable welfare requirements.",
+      },
+      {
+        type: "p",
+        text: "An integrated HRMS can help maintain:",
+      },
+      {
+        type: "list",
+        items: [
+          "Employee master records.",
+          "Department-wise employee strength.",
+          "Location-wise workforce information.",
+          "Employee joining and separation records.",
+          "Maternity-related leave records.",
+          "Employee communication and lifecycle information.",
+        ],
+      },
+      {
+        type: "p",
+        text: "NGriffinPay offers Core HR, attendance, leave, payroll and employee lifecycle management capabilities that can support the underlying employee information and HR administration required for workforce welfare planning.",
+      },
+      {
+        type: "p",
+        text: "It does not replace the employer's responsibility to provide and maintain the required creche facility.",
+      },
+      {
+        type: "faq",
+        title: "Frequently Asked Questions",
+        items: [
+          {
+            q: "Is a creche mandatory in offices in India?",
+            a: "Yes, a creche requirement can apply to covered offices under Section 67 of the Code on Social Security when the prescribed threshold of fifty employees is reached.",
+          },
+          {
+            q: "Is a creche mandatory in factories?",
+            a: "Factories must assess the applicable provisions of both the OSH Code and the Social Security Code, including the relevant worker and employee thresholds.",
+          },
+          {
+            q: "What is the creche age limit?",
+            a: "The OSH Code refers to children below six years for its creche provision. The applicable rules should be consulted for operational requirements.",
+          },
+          {
+            q: "Can two companies share one creche facility?",
+            a: "Yes. The Social Security Code recognises common creche arrangements and pooling of resources by groups of establishments, subject to applicable requirements.",
+          },
+          {
+            q: "How many times can an employee visit the creche?",
+            a: "Section 67 of the Social Security Code provides for four visits per day by the woman employee, including rest intervals.",
+          },
+          {
+            q: "Does a creche need to be located inside the office?",
+            a: "The Social Security Code refers to a facility within the prescribed distance. A suitable common facility may also be used where the statutory conditions are satisfied.",
+          },
+          {
+            q: "Does the employer have to inform employees about creche benefits?",
+            a: "Yes. Section 67(2) requires covered establishments to communicate the benefits available under the maternity benefit chapter in writing and electronically at initial appointment.",
+          },
+        ],
+      },
+      {
+        type: "h2",
+        text: "Conclusion",
+      },
+      {
+        type: "p",
+        text: "Creche facilities are an important workplace welfare requirement and should be treated as part of a broader employee-support strategy.",
+      },
+      {
+        type: "p",
+        text: "Indian employers operating factories and offices should review the applicable provisions under the OSH Code and the Code on Social Security rather than relying exclusively on the earlier Factories Act and Maternity Benefit Act provisions.",
+      },
+      {
+        type: "p",
+        text: "A well-planned creche arrangement, whether independent or shared, can support employees and strengthen workplace welfare practices.",
+      },
+      {
+        type: "p",
+        text: "**Build a more structured employee welfare and HR administration framework with NGriffinPay.**",
+      },
+      {
+        type: "h2",
+        text: "Sources and references",
+      },
+      {
+        type: "steps",
+        items: ["OSH Code, 2020 – Section 24"],
+      },
+      {
+        type: "steps",
+        items: ["Code on Social Security, 2020 – Section 67"],
+      },
+      {
+        type: "steps",
+        items: ["Ministry of Labour and Employment – Maternity Benefit Clarifications"],
+      },
+      {
+        type: "steps",
+        items: ["Karnataka Gazette – Draft OSH Rules, 2026"],
+      },
+      {
+        type: "p",
+        text: "Disclaimer: Creche applicability depends on establishment coverage, workforce definitions, statutory thresholds and applicable rules. Employers should obtain a legal compliance assessment before deciding that a facility is not required.",
+      },
+    ],
+  },
+  {
+    slug: "karnataka-form-u-annual-return-shops-establishments",
+    title: "Karnataka Form U: A Complete Guide to the Annual Return under the Shops and Commercial Establishments Rules",
+    date: "2026-12-04",
+    category: "State Compliance",
+    author: "NGriffinPay Team",
+    image: I("karnataka-form-u-annual-return-shops-establishments.jpg"),
+    excerpt: "Understand Karnataka Form U annual return requirements, applicable establishments, information to prepare, filing deadline and HR compliance responsibilities.",
+    content: [
+      {
+        type: "h2",
+        text: "Introduction",
+      },
+      {
+        type: "p",
+        text: "Annual statutory returns are an important part of employment and labour compliance for businesses operating in Karnataka.",
+      },
+      {
+        type: "p",
+        text: "Organisations are required to maintain employment-related information, including employee particulars, working conditions, wage records and other prescribed details.",
+      },
+      {
+        type: "p",
+        text: "One of the important annual filings under the Karnataka Shops and Commercial Establishments Rules, 1963 is **Form U – Combined Annual Return**.",
+      },
+      {
+        type: "p",
+        text: "Form U is particularly relevant for establishments governed by the Karnataka Shops and Commercial Establishments Act, 1961.",
+      },
+      {
+        type: "p",
+        text: "It helps consolidate prescribed employment and labour-related information into a single annual return instead of requiring multiple separate returns containing the same information.",
+      },
+      {
+        type: "p",
+        text: "This article explains the purpose of Form U, its applicability, filing timeline and the information employers should prepare.",
+      },
+      {
+        type: "h2",
+        text: "1. What is Form U?",
+      },
+      {
+        type: "p",
+        text: "Form U is the Combined Annual Return prescribed under Rule 3A(9-C) of the Karnataka Shops and Commercial Establishments Rules, 1963.",
+      },
+      {
+        type: "p",
+        text: "The rule requires the employer to submit the combined annual return to the concerned Inspector.",
+      },
+      {
+        type: "p",
+        text: "The prescribed deadline is:",
+      },
+      {
+        type: "callout",
+        title: "Karnataka Form U Deadline",
+        text: "31 January – Annual return for the preceding calendar year",
+      },
+      {
+        type: "p",
+        text: "The rule prescribes submission on or before 31 January of every year.",
+      },
+      {
+        type: "p",
+        text: "The rule also provides that where an employer submits Form U, the employer need not submit another annual return containing the same information.",
+      },
+      {
+        type: "h2",
+        text: "2. Which establishments need to consider Form U?",
+      },
+      {
+        type: "p",
+        text: "Form U is relevant to employers covered by the Karnataka Shops and Commercial Establishments Act, 1961 and the applicable Rules.",
+      },
+      {
+        type: "p",
+        text: "Examples may include:",
+      },
+      {
+        type: "list",
+        items: [
+          "Corporate offices.",
+          "IT and IT-enabled service establishments.",
+          "Commercial establishments.",
+          "Retail establishments.",
+          "Shops and business premises.",
+          "Other establishments falling within the Act's scope.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Applicability should be assessed against the statutory definition of an establishment and any applicable exclusions.",
+      },
+      {
+        type: "callout",
+        title: "Important distinction",
+        text: "Form U under the Shops and Commercial Establishments Rules should not be confused with the earlier Form 20 annual return under the Karnataka Factories Rules.",
+      },
+      {
+        type: "p",
+        text: "The applicable statutory regime should be identified based on the nature and legal classification of the establishment.",
+      },
+      {
+        type: "h2",
+        text: "3. What information is covered under Form U?",
+      },
+      {
+        type: "p",
+        text: "Form U is designed to consolidate prescribed annual employment and labour-related information.",
+      },
+      {
+        type: "p",
+        text: "Depending on the applicable format and reporting requirements, employers should be prepared with information relating to:",
+      },
+      {
+        type: "table",
+        head: ["Information category", "Details to organise"],
+        rows: [
+          ["Establishment details", "Name, address and registration particulars"],
+          ["Employee information", "Employee strength and employment particulars"],
+          ["Employee movements", "Employees joined and separated"],
+          ["Working information", "Working days and employment particulars"],
+          ["Wage information", "Relevant wage and payment details"],
+          ["Leave information", "Leave with wages and related particulars"],
+          ["Maternity benefits", "Applicable maternity-related information"],
+          ["Welfare measures", "Prescribed welfare particulars"],
+          ["Contract labour", "Relevant contractor and contract-labour information"],
+        ],
+      },
+      {
+        type: "p",
+        text: "The exact fields should be checked against the prescribed Form U and the current filing portal.",
+      },
+      {
+        type: "h2",
+        text: "4. Documents and information HR should prepare",
+      },
+      {
+        type: "p",
+        text: "A common reason for delays in annual return preparation is the lack of consolidated HR and payroll information.",
+      },
+      {
+        type: "p",
+        text: "Organisations should maintain the following records throughout the year:",
+      },
+      {
+        type: "h3",
+        text: "Employee master records",
+      },
+      {
+        type: "list",
+        items: [
+          "Employee name and identification particulars.",
+          "Date of joining.",
+          "Designation and department.",
+          "Employment status.",
+          "Date of separation, where applicable.",
+          "Relevant employee category.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "Attendance and leave information",
+      },
+      {
+        type: "list",
+        items: [
+          "Monthly attendance records.",
+          "Working days.",
+          "Leave records.",
+          "Leave with wages information.",
+          "Relevant holiday information.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "Payroll records",
+      },
+      {
+        type: "list",
+        items: [
+          "Monthly wage and salary records.",
+          "Wage payment information.",
+          "Overtime particulars, where applicable.",
+          "Applicable deductions and statutory records.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "Other compliance information",
+      },
+      {
+        type: "list",
+        items: [
+          "Maternity benefit records.",
+          "Contractor particulars, where applicable.",
+          "Welfare-related information.",
+          "Establishment registration details.",
+          "Other information specifically requested in the applicable form.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The records should be reconciled before annual return preparation.",
+      },
+      {
+        type: "h2",
+        text: "5. Form U and other annual labour returns: Why consolidation matters",
+      },
+      {
+        type: "p",
+        text: "Historically, employers often faced multiple annual filing requirements under different labour legislations.",
+      },
+      {
+        type: "p",
+        text: "The Karnataka Shops and Commercial Establishments Rules introduced Form U as a combined annual return.",
+      },
+      {
+        type: "p",
+        text: "The relevant rule states that where Form U is submitted, the employer need not submit another annual return containing the same information.",
+      },
+      {
+        type: "p",
+        text: "This consolidation provision should not be interpreted as a blanket exemption from every statutory filing.",
+      },
+      {
+        type: "p",
+        text: "For example, separate returns or registrations may still be required where they:",
+      },
+      {
+        type: "list",
+        items: [
+          "Contain information not covered by Form U.",
+          "Are required under a different applicable law.",
+          "Are specifically required by the relevant authority.",
+          "Relate to a different establishment or licence.",
+          "Fall outside the scope of the consolidation provision.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Employers should prepare a compliance applicability matrix instead of assuming that Form U replaces all labour returns.",
+      },
+      {
+        type: "h2",
+        text: "6. How to prepare for Form U filing",
+      },
+      {
+        type: "p",
+        text: "A systematic approach makes annual return preparation easier.",
+      },
+      {
+        type: "h3",
+        text: "Step 1: Confirm establishment applicability",
+      },
+      {
+        type: "p",
+        text: "Verify whether the establishment is governed by the Karnataka Shops and Commercial Establishments Act.",
+      },
+      {
+        type: "h3",
+        text: "Step 2: Verify establishment registration",
+      },
+      {
+        type: "p",
+        text: "Check registration particulars, address, business activity and other establishment details.",
+      },
+      {
+        type: "h3",
+        text: "Step 3: Consolidate employee information",
+      },
+      {
+        type: "p",
+        text: "Prepare employee strength, joining, separation and other relevant details for the reporting year.",
+      },
+      {
+        type: "h3",
+        text: "Step 4: Reconcile HR and payroll data",
+      },
+      {
+        type: "p",
+        text: "Compare attendance, leave, wage and other information to identify discrepancies.",
+      },
+      {
+        type: "h3",
+        text: "Step 5: Verify maternity and welfare information",
+      },
+      {
+        type: "p",
+        text: "Ensure relevant employee benefit and welfare records are available.",
+      },
+      {
+        type: "h3",
+        text: "Step 6: Complete the prescribed return",
+      },
+      {
+        type: "p",
+        text: "Use the current Form U format and filing instructions.",
+      },
+      {
+        type: "h3",
+        text: "Step 7: Submit and preserve acknowledgement",
+      },
+      {
+        type: "p",
+        text: "Retain the filing acknowledgement and supporting records for future reference or inspection.",
+      },
+      {
+        type: "h2",
+        text: "7. Common mistakes employers should avoid",
+      },
+      {
+        type: "list",
+        items: [
+          "Filing Form U with incorrect employee strength.",
+          "Reporting joining and separation details inconsistently.",
+          "Using payroll information that does not reconcile with attendance records.",
+          "Missing relevant leave and maternity benefit information.",
+          "Treating Form U as applicable to every type of establishment without checking coverage.",
+          "Assuming Form U replaces every other statutory filing.",
+          "Failing to preserve submission acknowledgement.",
+          "Waiting until January to begin collecting the required information.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "8. Form U compliance checklist",
+      },
+      {
+        type: "list",
+        items: [
+          "Verify applicability under the Karnataka Shops and Commercial Establishments Act.",
+          "Confirm establishment registration particulars.",
+          "Prepare employee master data.",
+          "Reconcile joining and separation records.",
+          "Review attendance and leave information.",
+          "Verify wage and payroll particulars.",
+          "Review maternity benefit information.",
+          "Compile applicable welfare and contractor information.",
+          "Check the prescribed Form U fields.",
+          "Submit by the applicable deadline.",
+          "Retain acknowledgement and supporting records.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "9. How HRMS software supports annual return preparation",
+      },
+      {
+        type: "p",
+        text: "For organisations with multiple employees, manually collecting information from spreadsheets and separate departments can create inconsistencies.",
+      },
+      {
+        type: "p",
+        text: "An integrated HRMS can help organise information relating to:",
+      },
+      {
+        type: "list",
+        items: [
+          "Employee master data.",
+          "Attendance.",
+          "Leave.",
+          "Payroll.",
+          "Employee joining and separation.",
+          "Employee lifecycle records.",
+        ],
+      },
+      {
+        type: "p",
+        text: "NGriffinPay provides an integrated HRMS environment covering Core HR, attendance, leave, payroll, statutory workflows and employee lifecycle management.",
+      },
+      {
+        type: "p",
+        text: "These capabilities can help HR teams maintain more organised underlying workforce records and prepare information for statutory review.",
+      },
+      {
+        type: "p",
+        text: "The employer remains responsible for verifying the applicable Form U requirements and completing the required filing.",
+      },
+      {
+        type: "faq",
+        title: "Frequently Asked Questions",
+        items: [
+          {
+            q: "What is Form U in Karnataka?",
+            a: "Form U is the Combined Annual Return under the Karnataka Shops and Commercial Establishments Rules, 1963.",
+          },
+          {
+            q: "What is the due date for Form U?",
+            a: "Rule 3A(9-C) prescribes submission on or before 31 January every year.",
+          },
+          {
+            q: "Is Form U applicable to factories?",
+            a: "Form U is associated with the Shops and Commercial Establishments framework. Factory establishments should first verify their legal classification and applicable statutory return requirements rather than automatically using Form U.",
+          },
+          {
+            q: "Does Form U replace other labour returns?",
+            a: "The rule provides that another annual return containing the same information need not be submitted where Form U is furnished. It does not automatically exempt employers from unrelated or separately prescribed statutory filings.",
+          },
+          {
+            q: "What information should HR maintain for Form U?",
+            a: "HR should organise employee particulars, joining and separation records, attendance, leave, wage information, maternity benefit details and other information required by the prescribed format.",
+          },
+          {
+            q: "Can HRMS software help prepare Form U information?",
+            a: "An HRMS can help maintain the underlying employee, attendance, leave and payroll information. The final statutory format and submission requirements must still be verified.",
+          },
+        ],
+      },
+      {
+        type: "h2",
+        text: "Conclusion",
+      },
+      {
+        type: "p",
+        text: "Form U is an important annual compliance requirement for eligible establishments under the Karnataka Shops and Commercial Establishments Rules, 1963.",
+      },
+      {
+        type: "p",
+        text: "By consolidating relevant employment and labour information, it provides a structured approach to annual reporting.",
+      },
+      {
+        type: "p",
+        text: "Employers should avoid last-minute preparation and maintain accurate HR, attendance and payroll records throughout the year.",
+      },
+      {
+        type: "p",
+        text: "A well-organised HRMS environment can support better data accuracy and make statutory review more systematic.",
+      },
+      {
+        type: "p",
+        text: "**Simplify your HR and payroll record management with NGriffinPay.**",
+      },
+      {
+        type: "h2",
+        text: "Sources and references",
+      },
+      {
+        type: "steps",
+        items: ["Karnataka Shops and Commercial Establishments Rules, 1963 – Rule 3A"],
+      },
+      {
+        type: "steps",
+        items: ["Karnataka Shops and Commercial Establishments Rules – Form U reference"],
+      },
+      {
+        type: "steps",
+        items: ["Karnataka Labour Department"],
+      },
+      {
+        type: "p",
+        text: "Disclaimer: This article provides general compliance information. Employers should verify the current Form U format, portal instructions, establishment coverage and applicable exemptions before submission.",
+      },
+    ],
+  },
+  {
+    slug: "karnataka-factory-form-21-half-yearly-return",
+    title: "Karnataka Factory Compliance: Understanding Form 21 – Half-Yearly Return under the Factories Rules",
+    date: "2026-12-04",
+    category: "State Compliance",
+    author: "NGriffinPay Team",
+    image: I("karnataka-factory-form-21-half-yearly-return.jpg"),
+    excerpt: "Understand Form 21 under the Karnataka Factories Rules, its purpose, filing requirements, historical deadline and the transition to the OSH Code, 2020.",
+    content: [
+      {
+        type: "h2",
+        text: "Introduction",
+      },
+      {
+        type: "p",
+        text: "Maintaining statutory records and submitting prescribed returns are important responsibilities for factory management.",
+      },
+      {
+        type: "p",
+        text: "In Karnataka, factories were historically governed by the Factories Act, 1948, read with the Karnataka Factories Rules, 1969. These rules prescribed different registers, records and periodic returns to be maintained or submitted by the factory occupier and manager.",
+      },
+      {
+        type: "p",
+        text: "One such requirement was **Form No. 21 – the Half-Yearly Return**.",
+      },
+      {
+        type: "p",
+        text: "Form 21 is often confused with the annual return submitted by factories. However, under the earlier Karnataka Factories Rules, the two were separate filings.",
+      },
+      {
+        type: "p",
+        text: "With the introduction of the Occupational Safety, Health and Working Conditions Code, 2020 (OSH Code), employers must also understand how the earlier filing framework has transitioned into the new legislation.",
+      },
+      {
+        type: "p",
+        text: "This article explains the historical Form 21 requirement and the compliance position employers should consider today.",
+      },
+      {
+        type: "h2",
+        text: "1. What is Form 21 under the Karnataka Factories Rules?",
+      },
+      {
+        type: "p",
+        text: "Form No. 21 was prescribed under the Karnataka Factories Rules, 1969 as a half-yearly return.",
+      },
+      {
+        type: "p",
+        text: "Under the earlier Rule 134(3), the manager of every factory was required to submit the half-yearly return to the jurisdictional Inspector.",
+      },
+      {
+        type: "p",
+        text: "The prescribed historical deadline was:",
+      },
+      {
+        type: "callout",
+        title: "Historical Form 21 Deadline",
+        text: "15 July – Half-yearly return under Rule 134(3)",
+      },
+      {
+        type: "p",
+        text: "The earlier rule specified submission in duplicate to the Inspector. This should not be assumed to be the current filing deadline under the OSH Code.",
+      },
+      {
+        type: "p",
+        text: "The requirement is documented in the earlier Karnataka Factories Rules, 1969.",
+      },
+      {
+        type: "h2",
+        text: "2. Difference between Form 20 and Form 21",
+      },
+      {
+        type: "p",
+        text: "An important distinction under the earlier Karnataka factory framework was the purpose of the two returns.",
+      },
+      {
+        type: "table",
+        head: ["Particulars", "Form 20", "Form 21"],
+        rows: [
+          ["Return type", "Combined annual return", "Half-yearly return"],
+          ["Earlier legal reference", "Rule 134(1)", "Rule 134(3)"],
+          ["Historical submission deadline", "On or before 1 February", "On or before 15 July"],
+          ["Submission frequency", "Annual", "Half-yearly"],
+          [
+            "Purpose",
+            "Consolidated annual factory information",
+            "Periodic half-yearly factory information",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "The earlier rules also referred to Form 20 for annual information relating to leave with wages, compensatory holidays, creche facilities, canteens, rest rooms and accident returns, subject to the applicable provisions.",
+      },
+      {
+        type: "h2",
+        text: "3. Who was responsible for submitting Form 21?",
+      },
+      {
+        type: "p",
+        text: "Under the earlier framework, the manager of the factory was responsible for submitting the prescribed return to the Inspector having jurisdiction over the factory.",
+      },
+      {
+        type: "p",
+        text: "The occupier and management also had responsibilities for ensuring that statutory records and factory operations complied with applicable requirements.",
+      },
+      {
+        type: "p",
+        text: "A practical responsibility matrix could be:",
+      },
+      {
+        type: "table",
+        head: ["Responsibility", "Department / Person"],
+        rows: [
+          ["Preparation of employee and workforce information", "HR"],
+          ["Attendance and working-hours information", "HR / Operations"],
+          ["Wage and overtime information", "Payroll"],
+          ["Factory operational information", "Production / Operations"],
+          ["Verification of statutory records", "Compliance Team"],
+          ["Review and authorisation", "Factory Manager / Authorised Management Representative"],
+        ],
+      },
+      {
+        type: "p",
+        text: "The actual responsibility must be assigned in accordance with the applicable law and formal appointments.",
+      },
+      {
+        type: "h2",
+        text: "4. Records to organise before preparing factory returns",
+      },
+      {
+        type: "p",
+        text: "Even where the prescribed filing format changes, factories should maintain reliable underlying employment and operational records.",
+      },
+      {
+        type: "p",
+        text: "A practical preparation list includes:",
+      },
+      {
+        type: "list",
+        items: [
+          "Employee and worker master records.",
+          "Daily attendance and shift information.",
+          "Working-hours and overtime records.",
+          "Wage and salary records.",
+          "Leave and holiday information.",
+          "Contractor and contract-labour details.",
+          "Accident and dangerous-occurrence records.",
+          "Applicable safety and welfare records.",
+          "Factory licence and registration information.",
+          "Relevant inspection records and statutory correspondence.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The information should be reconciled across HR, payroll and factory operations before any return is submitted.",
+      },
+      {
+        type: "h2",
+        text: "5. Important update: Transition from the Factories Act to the OSH Code",
+      },
+      {
+        type: "p",
+        text: "The Occupational Safety, Health and Working Conditions Code, 2020 came into force on 21 November 2025.",
+      },
+      {
+        type: "p",
+        text: "The Code consolidates the earlier factory legislation and provides a revised framework for occupational safety, health and working conditions.",
+      },
+      {
+        type: "p",
+        text: "This is particularly important for Karnataka factories because the earlier Form 21 filing should not automatically be treated as the current standalone statutory return.",
+      },
+      {
+        type: "h3",
+        text: "Karnataka OSH Rules, 2026",
+      },
+      {
+        type: "p",
+        text: "The Karnataka Government published the draft Occupational Safety, Health and Working Conditions (Karnataka) Rules, 2026 in the Karnataka Gazette dated 23 January 2026.",
+      },
+      {
+        type: "p",
+        text: "The draft proposed a new electronic annual return framework. Its Rule 37 refers to an annual return in Form XIII, with submission by 1 February following the end of the calendar year.",
+      },
+      {
+        type: "p",
+        text: "However, the January 2026 notification expressly identified these as draft rules and invited objections and suggestions. The draft must not be presented as a final notified rule. I could not verify a subsequent final Karnataka notification for these rules in the official material reviewed for this article.",
+      },
+      {
+        type: "p",
+        text: "Consequently, employers should verify the currently operative notification, applicable transitional directions and the filing facility specified by the Karnataka Labour Department before relying on any form number or due date.",
+      },
+      {
+        type: "h2",
+        text: "6. Practical compliance checklist for Karnataka factories",
+      },
+      {
+        type: "p",
+        text: "Before preparing or submitting any applicable factory return, management should review:",
+      },
+      {
+        type: "list",
+        items: [
+          "Current factory registration and licence particulars.",
+          "Correct details of the occupier and manager.",
+          "Employee and worker strength.",
+          "Direct and contract-labour information.",
+          "Attendance and shift records.",
+          "Wage and overtime reconciliation.",
+          "Leave and holiday records.",
+          "Accident and dangerous-occurrence information.",
+          "Welfare and safety records.",
+          "Applicable current return format and due date.",
+          "Acknowledgement of electronic submission or departmental receipt.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "7. How HRMS and compliance systems support factory reporting",
+      },
+      {
+        type: "p",
+        text: "Factory returns require coordination between HR, payroll, administration and operations.",
+      },
+      {
+        type: "p",
+        text: "An integrated HRMS can help maintain organised information relating to:",
+      },
+      {
+        type: "list",
+        items: [
+          "Employee master data.",
+          "Attendance and working hours.",
+          "Shift allocation.",
+          "Leave records.",
+          "Payroll information.",
+          "Employee lifecycle changes.",
+          "Department-wise workforce information.",
+        ],
+      },
+      {
+        type: "p",
+        text: "NGriffinPay, developed by NGriffin Technologies Pvt Ltd, brings together key HRMS functions, including Core HR, attendance, leave, payroll and employee lifecycle management.",
+      },
+      {
+        type: "p",
+        text: "This can support more organised workforce data management. However, the employer must verify statutory applicability, prescribed formats and filing obligations independently.",
+      },
+      {
+        type: "faq",
+        title: "Frequently Asked Questions",
+        items: [
+          {
+            q: "What is Form 21 under the Karnataka Factories Rules?",
+            a: "Form 21 was the half-yearly return prescribed under Rule 134(3) of the Karnataka Factories Rules, 1969.",
+          },
+          {
+            q: "What was the due date for Form 21?",
+            a: "Under the earlier rule, it was to be submitted on or before 15 July each year.",
+          },
+          {
+            q: "Is Form 21 the annual return for factories?",
+            a: "No. Under the earlier framework, Form 20 was the combined annual return, while Form 21 was the half-yearly return.",
+          },
+          {
+            q: "Is Form 21 still the current statutory return after the OSH Code?",
+            a: "The OSH Code came into force on 21 November 2025. Employers should not automatically rely on the historical Form 21 requirement as the current filing framework. They must verify applicable transitional directions and current Karnataka notifications.",
+          },
+          {
+            q: "What was proposed under the Karnataka OSH Rules, 2026?",
+            a: "The January 2026 draft proposed an electronic annual return under Rule 37, referring to Form XIII and a 1 February deadline. Since it was published as a draft, its provisions should not be treated as final without a subsequent notification.",
+          },
+        ],
+      },
+      {
+        type: "h2",
+        text: "Conclusion",
+      },
+      {
+        type: "p",
+        text: "Form 21 was an important historical factory compliance return under the Karnataka Factories Rules, 1969. It should be distinguished from Form 20, which was the annual return.",
+      },
+      {
+        type: "p",
+        text: "However, the transition to the OSH Code has changed the statutory framework. Karnataka factories must now pay particular attention to the latest applicable rules, forms and departmental directions instead of relying solely on earlier filing practices.",
+      },
+      {
+        type: "p",
+        text: "**Organise your factory workforce information with NGriffinPay and strengthen your HR and payroll data management processes.**",
+      },
+    ],
+  },
+  {
+    slug: "contract-labour-compliance-principal-employer-india",
+    title: "Contract Labour Compliance in India: What Principal Employers and Contractors Must Know",
+    date: "2026-12-05",
+    category: "Compliance",
+    author: "NGriffinPay Team",
+    image: I("contract-labour-compliance-principal-employer-india.jpg"),
+    excerpt: "Understand contract labour compliance in India, including the OSH Code, contractor licensing, principal employer responsibilities, wage payments, welfare facilities and essential documentation.",
+    content: [
+      {
+        type: "h2",
+        text: "Introduction",
+      },
+      {
+        type: "p",
+        text: "Many Indian businesses rely on contract labour to manage operational requirements, specialised services and fluctuating workforce demand.",
+      },
+      {
+        type: "p",
+        text: "Manufacturing units may engage contract workers for material handling, housekeeping, security, maintenance and production support. Offices, warehouses, logistics companies and commercial establishments may also engage workers through manpower supply contractors.",
+      },
+      {
+        type: "p",
+        text: "Although outsourcing manpower can provide operational flexibility, it does not remove the organisation's responsibility to ensure that applicable labour and workplace requirements are followed.",
+      },
+      {
+        type: "p",
+        text: "Contract labour compliance involves more than signing an agreement with a manpower agency. Businesses must assess the applicable legal framework, verify contractor credentials, monitor wage payments, review statutory records and ensure that workers receive their applicable employment and welfare entitlements.",
+      },
+      {
+        type: "p",
+        text: "With India's four Labour Codes brought into effect from 21 November 2025, businesses should also review their existing contract labour arrangements against the Occupational Safety, Health and Working Conditions Code, 2020 (OSH Code).",
+      },
+      {
+        type: "p",
+        text: "This article explains the important responsibilities of principal employers and contractors, with a practical focus on Indian businesses.",
+      },
+      {
+        type: "h2",
+        text: "1. What is contract labour?",
+      },
+      {
+        type: "p",
+        text: "Contract labour generally refers to workers engaged in or through a contractor to perform work for an establishment.",
+      },
+      {
+        type: "p",
+        text: "The arrangement commonly involves three parties:",
+      },
+      {
+        type: "steps",
+        items: [
+          "**Principal employer:** The organisation or establishment for whose business or operations the contract workers are engaged.",
+          "**Contractor:** The person or agency undertaking to supply or engage contract labour, or execute work through contract labour.",
+          "**Contract worker:** The individual engaged through the contractor for the relevant work.",
+        ],
+      },
+      {
+        type: "p",
+        text: "For example, a manufacturing company may appoint a manpower agency to provide 40 housekeeping and material-handling workers.",
+      },
+      {
+        type: "p",
+        text: "In this arrangement:",
+      },
+      {
+        type: "list",
+        items: [
+          "The manufacturing company is the principal employer.",
+          "The manpower agency is the contractor.",
+          "The deployed individuals are contract workers.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The contractual relationship between the principal employer and contractor should clearly establish the scope of work, workforce requirements, payment terms, statutory responsibilities, supervision arrangements and compliance documentation.",
+      },
+      {
+        type: "callout",
+        title: "Important",
+        text: "The legal character of an employment relationship depends on the actual facts and applicable law, not merely the title used in a contract or appointment document.",
+      },
+      {
+        type: "h2",
+        text: "2. Legal framework governing contract labour in India",
+      },
+      {
+        type: "p",
+        text: "The principal legislation now governing contract labour under the central labour-code framework is the **Occupational Safety, Health and Working Conditions Code, 2020**.",
+      },
+      {
+        type: "p",
+        text: "The Code contains specific provisions relating to contract labour in Chapter XI, Part I.",
+      },
+      {
+        type: "p",
+        text: "The relevant provisions include:",
+      },
+      {
+        type: "table",
+        head: ["Section", "Subject", "Compliance relevance"],
+        rows: [
+          [
+            "Section 45",
+            "Applicability of contract labour provisions",
+            "Identifies establishments and contractors covered by this Part",
+          ],
+          [
+            "Section 47",
+            "Licensing of contractors",
+            "Establishes contractor licensing requirements",
+          ],
+          [
+            "Section 48",
+            "Procedure for issue or renewal of licence",
+            "Provides for licensing procedures",
+          ],
+          [
+            "Section 49",
+            "No fees or commission from workers",
+            "Prohibits contractors from charging workers",
+          ],
+          [
+            "Section 50",
+            "Information regarding work orders",
+            "Addresses reporting of contract work orders",
+          ],
+          [
+            "Section 53",
+            "Welfare facilities",
+            "Places specified welfare-facility responsibility on the principal employer",
+          ],
+          [
+            "Section 55",
+            "Responsibility for payment of wages",
+            "Establishes contractor responsibility and principal employer's fallback liability",
+          ],
+          [
+            "Section 56",
+            "Experience certificate",
+            "Provides for an experience certificate on worker demand",
+          ],
+          [
+            "Section 57",
+            "Prohibition of contract labour in core activities",
+            "Restricts contract labour in specified core activities, subject to exceptions",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "The four Labour Codes came into effect on **21 November 2025**. The Central Government notified the Central Rules under the Codes on **8 May 2026**. However, labour is a concurrent subject, and State governments also have rule-making responsibilities. The Ministry of Labour and Employment has clarified that existing rules, notifications, standards and schemes continue during the transition to the extent that they are not inconsistent with the Codes.",
+      },
+      {
+        type: "p",
+        text: "For employers operating across States, this means compliance should be reviewed against the relevant Central and State framework rather than assuming identical procedures everywhere.",
+      },
+      {
+        type: "h2",
+        text: "3. Applicability and contractor licensing",
+      },
+      {
+        type: "p",
+        text: "One of the most important changes under the OSH Code concerns the threshold for the application of its contract labour provisions.",
+      },
+      {
+        type: "h3",
+        text: "3.1 The 50-contract-worker threshold",
+      },
+      {
+        type: "p",
+        text: "Section 45 provides that the contract labour provisions in this Part apply to:",
+      },
+      {
+        type: "list",
+        items: [
+          "Every establishment in which **50 or more contract labour** are employed, or were employed on any day during the preceding 12 months through a contract.",
+          "Every manpower supply contractor who employed **50 or more contract labour** on any day during the preceding 12 months.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The section also contains an exclusion for establishments where work is only of an intermittent or casual nature, subject to its statutory conditions.",
+      },
+      {
+        type: "h3",
+        text: "Illustrative threshold examples",
+      },
+      {
+        type: "table",
+        head: ["Contract workers", "Position under Section 45", "Result"],
+        rows: [
+          ["35", "Below the Section 45 numerical threshold", "Threshold not met"],
+          ["50", "Section 45 threshold reached", "Threshold met"],
+          ["75", "Section 45 threshold exceeded", "Threshold met"],
+        ],
+      },
+      {
+        type: "p",
+        text: "The assessment must include the preceding 12-month lookback, the relevant statutory definitions and the applicable intermittent or casual work provisions.",
+      },
+      {
+        type: "callout",
+        title: "Important distinction",
+        text: "The 50-worker threshold relates to the application of this Part on contract labour. It should not be treated as a blanket exemption from every other labour, wage, social-security, safety or welfare obligation below 50 contract workers.",
+      },
+      {
+        type: "h3",
+        text: "3.2 Contractor licensing",
+      },
+      {
+        type: "p",
+        text: "Section 47 requires a contractor to obtain the applicable licence where the contract labour provisions apply to that contractor.",
+      },
+      {
+        type: "p",
+        text: "The licensing framework addresses matters such as:",
+      },
+      {
+        type: "list",
+        items: [
+          "The number of contract workers authorised.",
+          "The nature of the work.",
+          "Prescribed eligibility and qualification criteria.",
+          "Applicable licence conditions.",
+          "Security deposits and other prescribed requirements.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A principal employer should verify whether the contractor is required to hold a licence and, where applicable, obtain and verify the relevant licence before deployment.",
+      },
+      {
+        type: "p",
+        text: "A contractor should not assume that a licence for one workforce strength or work order automatically covers a different deployment or additional workers. The licence conditions and amendment requirements must be checked.",
+      },
+      {
+        type: "h2",
+        text: "4. Principal employer responsibilities",
+      },
+      {
+        type: "p",
+        text: "The principal employer has important statutory responsibilities even when workers are engaged through an external contractor.",
+      },
+      {
+        type: "p",
+        text: "A business should not assume that outsourcing manpower transfers every compliance obligation to the agency.",
+      },
+      {
+        type: "h3",
+        text: "4.1 Verify contractor credentials",
+      },
+      {
+        type: "p",
+        text: "Before awarding a manpower contract, the principal employer should review:",
+      },
+      {
+        type: "list",
+        items: [
+          "Contractor identity and business registration details.",
+          "PAN and relevant tax details.",
+          "Applicable contractor licence.",
+          "Nature and scope of the proposed work.",
+          "Workforce strength and deployment locations.",
+          "Past compliance performance.",
+          "Ability to meet wage and statutory obligations.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The review should be repeated when the contract is renewed, the workforce strength changes or the scope of work is materially modified.",
+      },
+      {
+        type: "h3",
+        text: "4.2 Ensure applicable welfare facilities",
+      },
+      {
+        type: "p",
+        text: "Section 53 of the OSH Code places responsibility on the principal employer to provide the welfare facilities specified under Sections 23 and 24 to contract labour employed in the establishment.",
+      },
+      {
+        type: "p",
+        text: "The relevant facilities depend on statutory applicability and the nature of the establishment. They may include facilities relating to drinking water, sanitation, washing, first aid, canteen and other prescribed welfare requirements.",
+      },
+      {
+        type: "p",
+        text: "Businesses should review the facilities required for their establishment rather than assuming that the contractor alone is responsible for all workplace amenities.",
+      },
+      {
+        type: "h3",
+        text: "4.3 Monitor wage payments",
+      },
+      {
+        type: "p",
+        text: "Under Section 55, the contractor is responsible for payment of wages to contract labour.",
+      },
+      {
+        type: "p",
+        text: "The Code also provides for payment through bank transfer or electronic mode, with information about the payment communicated to the principal employer electronically.",
+      },
+      {
+        type: "p",
+        text: "If the contractor fails to pay wages within the prescribed period or makes a short payment, the principal employer becomes liable to pay the full amount or unpaid balance to the affected contract workers and may recover the amount from the contractor.",
+      },
+      {
+        type: "p",
+        text: "This makes wage verification an important part of principal employer compliance.",
+      },
+      {
+        type: "h3",
+        text: "4.4 Monitor statutory compliance",
+      },
+      {
+        type: "p",
+        text: "Depending on the establishment, contractor and workers concerned, relevant obligations may include:",
+      },
+      {
+        type: "list",
+        items: [
+          "EPF contributions and member-related records.",
+          "ESI contributions and coverage requirements.",
+          "Applicable minimum wages.",
+          "Timely wage payment.",
+          "Bonus and gratuity obligations, where applicable.",
+          "Professional Tax and Labour Welfare Fund requirements under relevant State laws.",
+          "Working hours, weekly rest and overtime requirements.",
+          "Occupational safety and health requirements.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The precise allocation of responsibilities must be assessed under the relevant law and actual employment arrangement.",
+      },
+      {
+        type: "h3",
+        text: "4.5 Maintain deployment and attendance records",
+      },
+      {
+        type: "p",
+        text: "The principal employer should maintain reliable information about the contract workforce deployed at its premises.",
+      },
+      {
+        type: "p",
+        text: "Useful records include:",
+      },
+      {
+        type: "list",
+        items: [
+          "Contractor-wise employee lists.",
+          "Entry and exit records.",
+          "Deployment location and department.",
+          "Attendance and shift details.",
+          "Approved overtime records.",
+          "Work-order details.",
+          "Records of workers joining and leaving.",
+        ],
+      },
+      {
+        type: "p",
+        text: "These records help reconcile the workforce deployed with the contractor's wage and statutory submissions.",
+      },
+      {
+        type: "h2",
+        text: "5. Contractor responsibilities",
+      },
+      {
+        type: "p",
+        text: "The contractor is responsible for managing the contract workers engaged by it and meeting the obligations applicable to its role.",
+      },
+      {
+        type: "p",
+        text: "Important responsibilities include:",
+      },
+      {
+        type: "h3",
+        text: "A. Wage payment",
+      },
+      {
+        type: "p",
+        text: "The contractor must pay wages within the applicable period and follow the prescribed payment method.",
+      },
+      {
+        type: "p",
+        text: "Wages should be reconciled with attendance, approved working hours and applicable wage rates.",
+      },
+      {
+        type: "h3",
+        text: "B. Statutory contributions",
+      },
+      {
+        type: "p",
+        text: "The contractor should assess and discharge the statutory responsibilities applicable to its establishment and workers, including relevant EPF and ESI obligations.",
+      },
+      {
+        type: "p",
+        text: "Where applicable, the principal employer should periodically verify supporting records.",
+      },
+      {
+        type: "h3",
+        text: "C. Employment documentation",
+      },
+      {
+        type: "p",
+        text: "The contractor should maintain appropriate records relating to worker identity, engagement, wage details, attendance, leave and separation.",
+      },
+      {
+        type: "p",
+        text: "Employment terms should be communicated clearly to workers.",
+      },
+      {
+        type: "h3",
+        text: "D. Licence compliance",
+      },
+      {
+        type: "p",
+        text: "Where licensing is applicable, the contractor should maintain a valid licence and ensure that actual workforce strength and work arrangements remain within its permitted conditions.",
+      },
+      {
+        type: "h3",
+        text: "E. Worker welfare and communication",
+      },
+      {
+        type: "p",
+        text: "The contractor should ensure that workers understand the relevant employment terms, wage arrangements, grievance process and other applicable entitlements.",
+      },
+      {
+        type: "p",
+        text: "Section 49 also prohibits a contractor from charging contract labour directly or indirectly any fee or commission.",
+      },
+      {
+        type: "h2",
+        text: "6. Restrictions on contract labour in core activities",
+      },
+      {
+        type: "p",
+        text: "Section 57 of the OSH Code prohibits the employment of contract labour in the core activities of an establishment, subject to specified exceptions.",
+      },
+      {
+        type: "p",
+        text: "However, the provision allows engagement through a contractor in a core activity in certain circumstances, including:",
+      },
+      {
+        type: "steps",
+        items: [
+          "Where the normal functioning of the establishment is such that the activity is ordinarily done through a contractor.",
+          "Where the activity does not require full-time workers for the major portion of working hours in a day or for longer periods.",
+          "Where there is a sudden increase in the volume of work in a core activity that must be completed within a specified time.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "What is a core activity?",
+      },
+      {
+        type: "p",
+        text: "The Code defines core activity by reference to the activity for which the establishment is set up, including activities essential or necessary to that activity.",
+      },
+      {
+        type: "p",
+        text: "It also identifies certain activities that are not considered essential or necessary for this purpose where the establishment is not set up for them. These include:",
+      },
+      {
+        type: "list",
+        items: [
+          "Sanitation, sweeping and cleaning.",
+          "Security services.",
+          "Canteen and catering services.",
+          "Loading and unloading.",
+          "Certain support-service activities.",
+          "Gardening and lawn maintenance.",
+          "Housekeeping and laundry services.",
+          "Transport services, including ambulance services.",
+          "Intermittent activities.",
+        ],
+      },
+      {
+        type: "p",
+        text: "**Practical example:** A manufacturing establishment may engage an external agency for housekeeping and security services, which are among the listed support activities. However, engaging contract workers for the establishment's principal manufacturing activity requires a separate assessment under Section 57 and its exceptions.",
+      },
+      {
+        type: "p",
+        text: "Businesses should not classify every outsourced activity as non-core merely because it is supplied by an external vendor.",
+      },
+      {
+        type: "h2",
+        text: "7. Documents and records to maintain",
+      },
+      {
+        type: "p",
+        text: "Proper documentation is essential for demonstrating that contract labour arrangements are structured and monitored.",
+      },
+      {
+        type: "p",
+        text: "The following table provides a practical recordkeeping framework.",
+      },
+      {
+        type: "table",
+        head: ["Document or record", "Primary purpose"],
+        rows: [
+          [
+            "Principal employer and contractor agreement",
+            "Defines scope, commercial terms and responsibilities",
+          ],
+          ["Work order", "Records authorised work and deployment requirements"],
+          ["Contractor licence, where applicable", "Demonstrates licensing compliance"],
+          ["Worker master list", "Identifies deployed contract workers"],
+          [
+            "Identity and employment records",
+            "Supports worker identification and engagement documentation",
+          ],
+          ["Attendance and shift records", "Supports wage reconciliation and working-hours review"],
+          ["Wage register and paysheets", "Records wages paid"],
+          ["Bank payment evidence", "Supports verification of wage disbursement"],
+          [
+            "EPF records and ECR/challan, where applicable",
+            "Supports provident-fund compliance review",
+          ],
+          ["ESI records and challans, where applicable", "Supports insurance contribution review"],
+          ["Overtime records", "Supports verification of additional working hours"],
+          ["Leave and holiday records", "Supports applicable entitlement review"],
+          ["Safety training and PPE records", "Supports workplace safety administration"],
+          [
+            "Incident and accident records",
+            "Supports investigation and statutory reporting where required",
+          ],
+          ["Separation records", "Documents worker exit and final settlement processes"],
+        ],
+      },
+      {
+        type: "p",
+        text: "The exact registers, returns, forms and retention periods must be verified against the applicable Central and State rules and any transitional directions. The table is a practical control list, not a claim that every item is a prescribed statutory form for every establishment.",
+      },
+      {
+        type: "h2",
+        text: "8. Practical contract labour compliance checklist",
+      },
+      {
+        type: "p",
+        text: "A principal employer can use the following checklist when onboarding or reviewing a manpower contractor.",
+      },
+      {
+        type: "h3",
+        text: "Contractor compliance review",
+      },
+      {
+        type: "list",
+        items: [
+          "Identify the applicable legal framework and establishment coverage.",
+          "Assess the Section 45 contract labour threshold using the preceding 12-month period.",
+          "Verify contractor licence applicability and validity.",
+          "Review the contract and work order before deployment.",
+          "Assess whether the outsourced activity is core or non-core under Section 57.",
+          "Collect and validate the deployed worker list.",
+          "Reconcile attendance and approved overtime with wage records.",
+          "Verify wage disbursement evidence.",
+          "Review applicable EPF and ESI compliance documents.",
+          "Check welfare facilities and workplace safety arrangements.",
+          "Review applicable State-specific labour requirements.",
+          "Track contractor performance, workforce changes and contract renewals.",
+        ],
+      },
+      {
+        type: "p",
+        text: "This is an operational review aid, not a substitute for a legal applicability assessment.",
+      },
+      {
+        type: "h2",
+        text: "9. Common contract labour compliance risks",
+      },
+      {
+        type: "p",
+        text: "Businesses often encounter compliance gaps because contractor management is treated as a procurement activity rather than an ongoing workforce responsibility.",
+      },
+      {
+        type: "table",
+        head: ["Common issue", "Recommended control"],
+        rows: [
+          [
+            "Contractor licence not verified",
+            "Check applicability and obtain the valid licence where required",
+          ],
+          [
+            "Deployed workers missing from records",
+            "Reconcile site entry records with contractor master data",
+          ],
+          ["Wage payments not verified", "Review wage statements and bank-payment evidence"],
+          [
+            "EPF or ESI records incomplete",
+            "Perform periodic document and employee-level reconciliation",
+          ],
+          ["Overtime not approved or recorded", "Establish an authorised overtime process"],
+          ["Core activity not assessed", "Review outsourced work against Section 57"],
+          [
+            "Welfare responsibilities unclear",
+            "Define facility ownership in the contract and verify actual provision",
+          ],
+          ["Worker exits not updated", "Obtain monthly joiner and separation statements"],
+          [
+            "Contract renewal overlooked",
+            "Maintain a centralised renewal and licence-validity calendar",
+          ],
+        ],
+      },
+      {
+        type: "h2",
+        text: "10. Special considerations for businesses operating in Karnataka",
+      },
+      {
+        type: "p",
+        text: "Organisations employing contract labour in Karnataka should monitor State-level implementation of the OSH Code in addition to the Central framework.",
+      },
+      {
+        type: "p",
+        text: "The Government of Karnataka published the draft Occupational Safety, Health and Working Conditions (Karnataka) Rules, 2026 in the Karnataka Gazette dated **23 January 2026**. The notification invited objections and suggestions and stated that the draft would be considered after the prescribed period.",
+      },
+      {
+        type: "p",
+        text: "The draft contains proposed provisions on contractor qualifications, licence conditions, applications and related procedures. However, a draft rule is not a final rule and should not be treated as an operative requirement merely because it has been published for consultation.",
+      },
+      {
+        type: "p",
+        text: "As of this article's research date, businesses should verify the latest final Karnataka Gazette notifications and Labour Department directions before relying on any particular State procedure or form.",
+      },
+      {
+        type: "p",
+        text: "For organisations operating in multiple States, contractor onboarding and compliance monitoring should account for the relevant State rules and regulatory authorities at each location.",
+      },
+      {
+        type: "faq",
+        title: "Frequently Asked Questions",
+        items: [
+          {
+            q: "What is the minimum number of contract workers for applicability of the OSH Code's contract labour provisions?",
+            a: "Section 45 applies this Part to an establishment where 50 or more contract labour are employed, or were employed on any day during the preceding 12 months through a contract. It also applies to manpower supply contractors that employed 50 or more contract labour on any day during that period, subject to the statutory provisions and exclusions.",
+          },
+          {
+            q: "Is a contractor licence mandatory for every manpower agency?",
+            a: "No. The licensing requirement under Section 47 is linked to the applicability of the contract labour provisions. Contractors should assess their workforce strength, relevant 12-month history and the applicable rules before determining their licensing obligations.",
+          },
+          {
+            q: "Who is responsible for paying contract workers' wages?",
+            a: "Under Section 55, the contractor is primarily responsible for paying wages. If the contractor fails to pay within the prescribed period or makes a short payment, the principal employer is liable to pay the full amount or unpaid balance to the affected workers and may recover it from the contractor.",
+          },
+          {
+            q: "Is the principal employer responsible for welfare facilities?",
+            a: "Yes. Section 53 places responsibility on the principal employer to provide the welfare facilities specified under Sections 23 and 24 to contract labour employed in the establishment.",
+          },
+          {
+            q: "Can contract labour be engaged in the core activity of a factory?",
+            a: "Section 57 generally prohibits contract labour in core activities, but provides specific exceptions. The facts of the activity and the statutory conditions must be assessed before engagement.",
+          },
+          {
+            q: "Is the principal employer responsible for checking EPF and ESI compliance?",
+            a: "Businesses should verify applicable social-security compliance relating to contract workers and their contractors. The precise statutory responsibility depends on the relevant social-security provisions, establishment coverage, employment facts and applicable rules. Reviewing contribution records and employee-level evidence is a prudent compliance control.",
+          },
+          {
+            q: "Does the 50-worker threshold exempt smaller contractors from all labour laws?",
+            a: "No. The threshold in Section 45 concerns the contract labour provisions in that Part. Other wage, social-security, safety, employment and State-specific obligations may still apply depending on the establishment and workers.",
+          },
+          {
+            q: "Does a contract labour agreement alone establish compliance?",
+            a: "No. A written agreement is important, but actual compliance must also be demonstrated through valid permissions where required, wage payments, worker records, statutory contributions, welfare facilities and applicable workplace safeguards.",
+          },
+        ],
+      },
+      {
+        type: "h2",
+        text: "Conclusion",
+      },
+      {
+        type: "p",
+        text: "Contract labour can provide businesses with workforce flexibility, but it must be managed through a structured compliance framework.",
+      },
+      {
+        type: "p",
+        text: "Principal employers should not rely exclusively on assurances from manpower agencies. They should verify contractor credentials, assess licensing requirements, monitor wage payments, review applicable statutory records and ensure that required workplace facilities are available.",
+      },
+      {
+        type: "p",
+        text: "Contractors, in turn, must maintain accurate worker records, pay wages on time, meet their applicable statutory obligations and comply with licensing conditions.",
+      },
+      {
+        type: "p",
+        text: "With the OSH Code now in effect and State-level rules continuing to shape implementation, businesses should review their existing manpower arrangements and update their compliance procedures accordingly.",
+      },
+      {
+        type: "h3",
+        text: "How N Griffin and NGriffinPay support workforce administration",
+      },
+      {
+        type: "p",
+        text: "N Griffin Management Consulting brings HR, payroll and labour-compliance experience to organisations seeking more structured workforce administration.",
+      },
+      {
+        type: "p",
+        text: "NGriffinPay, developed by NGriffin Technologies, is an integrated HRMS covering Core HR, attendance, leave, payroll, employee self-service, performance, expenses and employee lifecycle management.",
+      },
+      {
+        type: "p",
+        text: "Organisations can use structured employee and attendance information to support workforce administration and payroll processes. Contract labour compliance itself still requires the appropriate contractual controls, statutory assessments and verification of contractor records.",
+      },
+      {
+        type: "p",
+        text: "**Looking to streamline employee administration, attendance and payroll operations? Explore NGriffinPay at www.ngriffinpay.in.**",
+      },
+      {
+        type: "h2",
+        text: "Editorial and legal reference notes",
+      },
+      {
+        type: "h3",
+        text: "Primary references:",
+      },
+      {
+        type: "steps",
+        items: [
+          "Occupational Safety, Health and Working Conditions Code, 2020 – Government of India PDF.",
+        ],
+      },
+      {
+        type: "steps",
+        items: ["Ministry of Labour and Employment – Implementation of the Four Labour Codes."],
+      },
+      {
+        type: "steps",
+        items: ["Rajya Sabha reply dated 6 August 2026 – Labour Code implementation and Central Rules."],
+      },
+      {
+        type: "steps",
+        items: [
+          "Karnataka Gazette – Draft OSH Rules, 2026, dated 23 January 2026. The draft notification is also indexed in the Gazette archive.",
+        ],
+      },
+      {
+        type: "p",
+        text: "**Legal disclaimer:** This article is intended for general business and HR compliance awareness. The applicability of contract labour provisions depends on statutory definitions, workforce strength, the preceding 12-month period, the nature of the activity and applicable Central and State rules. Businesses should obtain a location- and activity-specific legal compliance assessment before making decisions about contractor licensing or workforce deployment.",
+      },
+    ],
+  },
+  {
+    slug: "manpower-budgeting-headcount-planning-india",
+    title: "Manpower Budgeting in India: How Businesses Can Plan Headcount and Control Employee Costs",
+    date: "2026-12-07",
+    category: "HR Operations",
+    author: "NGriffinPay Team",
+    image: I("manpower-budgeting-headcount-planning-india.jpg"),
+    excerpt: "Learn how Indian businesses can prepare an effective manpower budget, forecast employee costs, plan hiring, account for statutory liabilities and control workforce expenditure.",
+    content: [
+      {
+        type: "h2",
+        text: "Introduction",
+      },
+      {
+        type: "p",
+        text: "For most organisations, employees are among the most important contributors to business performance. They are also a significant component of operating expenditure.",
+      },
+      {
+        type: "p",
+        text: "As businesses expand, workforce costs can increase through new hiring, salary revisions, statutory contributions, employee benefits, overtime, contract staffing and changes in workforce requirements. Without proper planning, these expenses can exceed the approved budget and affect profitability.",
+      },
+      {
+        type: "p",
+        text: "This is why manpower budgeting should be an integral part of annual business planning.",
+      },
+      {
+        type: "p",
+        text: "Manpower budgeting is not simply deciding how many employees an organisation can afford to hire. It involves understanding the workforce required to achieve business objectives, estimating the total cost of employment and ensuring that hiring decisions are aligned with operational and financial priorities.",
+      },
+      {
+        type: "p",
+        text: "For Indian business owners, founders, HR managers and finance teams, a structured manpower budget can improve hiring discipline, payroll planning and workforce cost visibility.",
+      },
+      {
+        type: "h2",
+        text: "1. What is manpower budgeting?",
+      },
+      {
+        type: "p",
+        text: "Manpower budgeting is the process of estimating the number of employees an organisation needs and calculating the associated workforce expenditure for a defined period, usually a financial year.",
+      },
+      {
+        type: "p",
+        text: "It connects three important business considerations:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Business requirements:** What workforce is needed to achieve operational and growth targets?",
+          "**HR requirements:** Which roles, skills and employee capacities are required?",
+          "**Financial capacity:** What is the total cost of employing and retaining that workforce?",
+        ],
+      },
+      {
+        type: "p",
+        text: "A well-prepared manpower budget should cover both existing employees and anticipated workforce changes.",
+      },
+      {
+        type: "p",
+        text: "For example, a manufacturing business planning to increase production may need additional operators, supervisors, quality-control personnel and maintenance staff. Its manpower budget should reflect the expected hiring dates, salary costs, shift requirements and applicable employment-related expenses.",
+      },
+      {
+        type: "h2",
+        text: "2. Why is manpower budgeting important?",
+      },
+      {
+        type: "h3",
+        text: "A. Prevents unplanned hiring expenditure",
+      },
+      {
+        type: "p",
+        text: "Hiring decisions made without financial planning can create additional recurring costs. A manpower budget establishes approved headcount and compensation limits before recruitment begins.",
+      },
+      {
+        type: "h3",
+        text: "B. Aligns HR and finance",
+      },
+      {
+        type: "p",
+        text: "HR teams understand the organisation's hiring and workforce requirements, while finance teams evaluate affordability and budget impact.",
+      },
+      {
+        type: "p",
+        text: "Manpower budgeting creates a common planning framework so both departments can assess recruitment proposals using consistent assumptions.",
+      },
+      {
+        type: "h3",
+        text: "C. Improves payroll forecasting",
+      },
+      {
+        type: "p",
+        text: "Employee costs are recurring expenses. Forecasting salary revisions, new joiners, exits, incentives and other payroll components helps finance teams estimate future expenditure more accurately.",
+      },
+      {
+        type: "h3",
+        text: "D. Identifies workforce gaps",
+      },
+      {
+        type: "p",
+        text: "Budget planning can reveal departments that are understaffed, overstaffed or dependent on excessive overtime.",
+      },
+      {
+        type: "p",
+        text: "It also encourages management to evaluate whether additional hiring is necessary or whether existing employees can be redeployed more effectively.",
+      },
+      {
+        type: "h3",
+        text: "E. Supports business expansion",
+      },
+      {
+        type: "p",
+        text: "Opening a new branch, starting a production line or entering a new market requires workforce planning before operations begin.",
+      },
+      {
+        type: "p",
+        text: "A manpower budget helps estimate the cost and timing of the required workforce.",
+      },
+      {
+        type: "h2",
+        text: "3. Key components of an employee cost budget",
+      },
+      {
+        type: "p",
+        text: "One of the most common budgeting errors is considering only monthly gross salary. The actual cost of employing an individual may include several additional components.",
+      },
+      {
+        type: "p",
+        text: "A comprehensive manpower budget should consider the following.",
+      },
+      {
+        type: "h3",
+        text: "3.1 Fixed salary expenditure",
+      },
+      {
+        type: "p",
+        text: "This includes the recurring salary components payable to employees according to their employment terms and applicable payroll structure.",
+      },
+      {
+        type: "p",
+        text: "Examples include:",
+      },
+      {
+        type: "list",
+        items: [
+          "Basic salary.",
+          "House Rent Allowance (HRA), where applicable.",
+          "Other fixed allowances.",
+          "Special allowances.",
+          "Fixed contractual payments.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The organisation should use its approved salary structure and employment terms when preparing these estimates.",
+      },
+      {
+        type: "h3",
+        text: "3.2 Employer statutory contributions",
+      },
+      {
+        type: "p",
+        text: "The budget should account for employer liabilities under applicable employment legislation.",
+      },
+      {
+        type: "p",
+        text: "Depending on employee eligibility, establishment coverage and applicable rules, these may include:",
+      },
+      {
+        type: "list",
+        items: [
+          "Employees' Provident Fund (EPF) employer contributions.",
+          "Employees' State Insurance (ESI) employer contributions.",
+          "Gratuity provisions or estimated liabilities.",
+          "Professional Tax, where applicable under the relevant State law.",
+          "Labour Welfare Fund contributions, where applicable.",
+          "Other statutory employment-related costs.",
+        ],
+      },
+      {
+        type: "p",
+        text: "These items should not be applied uniformly to every employee. Their applicability and calculation must be verified against current law, wage definitions, eligibility criteria and State-specific requirements.",
+      },
+      {
+        type: "h3",
+        text: "3.3 Variable compensation",
+      },
+      {
+        type: "p",
+        text: "Businesses should also estimate performance-linked and variable payments, including:",
+      },
+      {
+        type: "list",
+        items: [
+          "Performance incentives.",
+          "Sales commissions.",
+          "Production incentives.",
+          "Attendance-linked incentives, where provided.",
+          "Annual bonuses and other applicable bonus liabilities.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Variable compensation should be forecast using realistic assumptions rather than automatically treating the maximum possible payout as guaranteed expenditure.",
+      },
+      {
+        type: "h3",
+        text: "3.4 Employee benefits and welfare expenses",
+      },
+      {
+        type: "p",
+        text: "Depending on company policy and employment arrangements, the budget may include:",
+      },
+      {
+        type: "list",
+        items: [
+          "Group medical insurance.",
+          "Employee training and development.",
+          "Recruitment and onboarding expenses.",
+          "Employee engagement activities.",
+          "Uniforms and protective equipment.",
+          "Food, transport or accommodation benefits.",
+          "Employee recognition programmes.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "3.5 Recruitment and replacement costs",
+      },
+      {
+        type: "p",
+        text: "Employee cost planning should account for the cost of filling vacancies and replacing employees who leave.",
+      },
+      {
+        type: "p",
+        text: "Potential expenses include recruitment agency fees, job advertisements, background verification, onboarding activities and initial training.",
+      },
+      {
+        type: "h3",
+        text: "3.6 Overtime and contract workforce costs",
+      },
+      {
+        type: "p",
+        text: "For manufacturing, logistics and other operational businesses, overtime and contract staffing can represent meaningful expenditure.",
+      },
+      {
+        type: "p",
+        text: "These costs should be forecast separately so that management can understand whether the organisation is meeting its workforce requirements through planned staffing or repeated additional deployment.",
+      },
+      {
+        type: "h2",
+        text: "4. How to prepare a manpower budget",
+      },
+      {
+        type: "p",
+        text: "A practical manpower budgeting exercise should involve HR, finance, department heads and senior management.",
+      },
+      {
+        type: "p",
+        text: "The following steps provide a structured approach.",
+      },
+      {
+        type: "h3",
+        text: "Step 1: Review the existing workforce",
+      },
+      {
+        type: "p",
+        text: "Begin with an employee headcount report.",
+      },
+      {
+        type: "p",
+        text: "Capture relevant information such as:",
+      },
+      {
+        type: "list",
+        items: [
+          "Employee ID and department.",
+          "Designation and job category.",
+          "Location and reporting manager.",
+          "Date of joining.",
+          "Current salary structure.",
+          "Employment category.",
+          "Current employment status.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The data should be checked for accuracy, particularly where an organisation operates multiple locations or maintains records across different systems.",
+      },
+      {
+        type: "h3",
+        text: "Step 2: Identify future workforce requirements",
+      },
+      {
+        type: "p",
+        text: "Ask each department to identify its expected staffing needs for the budget period.",
+      },
+      {
+        type: "p",
+        text: "Consider:",
+      },
+      {
+        type: "list",
+        items: [
+          "New business requirements.",
+          "Production or service expansion.",
+          "Additional shifts.",
+          "New projects and contracts.",
+          "Planned replacements.",
+          "Critical skill gaps.",
+          "Positions that may no longer be required.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Each proposed position should have a business justification and an expected joining period.",
+      },
+      {
+        type: "h3",
+        text: "Step 3: Estimate employee movement",
+      },
+      {
+        type: "p",
+        text: "Workforce numbers change throughout the year.",
+      },
+      {
+        type: "p",
+        text: "The budget should consider expected resignations, retirements, internal transfers, promotions, planned exits and replacement hiring.",
+      },
+      {
+        type: "p",
+        text: "For example, if an organisation expects an employee to leave in September and plans to hire a replacement in October, the budget should reflect the actual expected salary expenditure for the relevant months rather than assuming a full-year cost for both employees.",
+      },
+      {
+        type: "h3",
+        text: "Step 4: Calculate the total employment cost",
+      },
+      {
+        type: "p",
+        text: "For each position, calculate the estimated annual employment cost.",
+      },
+      {
+        type: "p",
+        text: "A useful structure is:",
+      },
+      {
+        type: "h3",
+        text: "Annual employee cost = Fixed salary + Employer statutory contributions + Variable compensation + Benefits + Other employment-related expenses",
+      },
+      {
+        type: "p",
+        text: "The exact calculation should follow the organisation's compensation structure and applicable statutory requirements.",
+      },
+      {
+        type: "h3",
+        text: "Step 5: Consider salary revisions and promotions",
+      },
+      {
+        type: "p",
+        text: "Annual salary increments, promotions and compensation adjustments should be included in the budget.",
+      },
+      {
+        type: "p",
+        text: "Instead of applying one uniform percentage to the entire workforce, organisations should consider department-level recommendations, employee performance, market conditions and internal compensation policies.",
+      },
+      {
+        type: "h3",
+        text: "Step 6: Prepare department-wise budgets",
+      },
+      {
+        type: "p",
+        text: "Separate the manpower budget by business function.",
+      },
+      {
+        type: "p",
+        text: "For example:",
+      },
+      {
+        type: "list",
+        items: [
+          "Human Resources.",
+          "Finance and Accounts.",
+          "Sales and Marketing.",
+          "Operations.",
+          "Production.",
+          "Quality.",
+          "Administration.",
+          "Information Technology.",
+        ],
+      },
+      {
+        type: "p",
+        text: "This allows management to compare proposed headcount and costs across departments.",
+      },
+      {
+        type: "h3",
+        text: "Step 7: Obtain management approval",
+      },
+      {
+        type: "p",
+        text: "The final budget should be reviewed against the organisation's revenue forecast, operational plans and financial capacity.",
+      },
+      {
+        type: "p",
+        text: "Management should approve the proposed headcount, compensation assumptions and hiring priorities.",
+      },
+      {
+        type: "h3",
+        text: "Step 8: Monitor actual expenditure against the budget",
+      },
+      {
+        type: "p",
+        text: "Manpower budgeting is not a one-time annual activity.",
+      },
+      {
+        type: "p",
+        text: "HR and finance teams should periodically compare approved budgets with actual workforce expenditure and investigate significant variations.",
+      },
+      {
+        type: "h2",
+        text: "5. Statutory and payroll costs to consider in India",
+      },
+      {
+        type: "p",
+        text: "Indian businesses must consider applicable statutory employment costs while preparing their manpower budgets.",
+      },
+      {
+        type: "p",
+        text: "A budget based only on salary figures may underestimate the actual cost of employment.",
+      },
+      {
+        type: "p",
+        text: "The following areas deserve particular attention.",
+      },
+      {
+        type: "table",
+        head: ["Cost or liability", "Budgeting consideration"],
+        rows: [
+          [
+            "EPF",
+            "Assess establishment coverage, employee eligibility, applicable wages and contribution requirements",
+          ],
+          [
+            "ESI",
+            "Assess establishment coverage, employee eligibility and prevailing contribution rules",
+          ],
+          [
+            "Gratuity",
+            "Estimate liability based on applicable eligibility, wage definitions and service conditions",
+          ],
+          [
+            "Bonus",
+            "Assess coverage, eligibility, statutory calculations and applicable payment requirements",
+          ],
+          [
+            "Professional Tax",
+            "Consider the relevant State's law, employee applicability and prescribed rates",
+          ],
+          ["Labour Welfare Fund", "Consider applicable State provisions and contribution periods"],
+          [
+            "Overtime",
+            "Estimate based on applicable working-hours rules, employee category and operational requirements",
+          ],
+          [
+            "Leave liabilities",
+            "Consider applicable law, company policy and any relevant encashment obligations",
+          ],
+        ],
+      },
+      {
+        type: "callout",
+        title: "Regulatory note",
+        text: "The labour codes came into force on 21 November 2025. Businesses should assess the applicable provisions, rules, notifications and transitional arrangements when determining statutory employment costs. The operational details and applicability of specific obligations should be verified rather than relying on outdated calculations or assumptions. The Ministry of Labour and Employment provides official information on the labour codes and related notifications. Ministry of Labour and Employment.",
+      },
+      {
+        type: "p",
+        text: "For payroll budgeting, organisations should maintain a clear distinction between:",
+      },
+      {
+        type: "list",
+        items: [
+          "Employee deductions.",
+          "Employer contributions.",
+          "Direct employer expenses.",
+          "Provisions for future or contingent liabilities.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Employee deductions should not be incorrectly treated as additional employer expenditure.",
+      },
+      {
+        type: "h2",
+        text: "6. Practical example: Annual manpower budgeting",
+      },
+      {
+        type: "p",
+        text: "Consider a growing organisation with an approved workforce of 50 employees.",
+      },
+      {
+        type: "p",
+        text: "The following simplified example illustrates how management can estimate workforce expenditure.",
+      },
+      {
+        type: "p",
+        text: "Illustrative figures only; not statutory rates or a recommended salary structure.",
+      },
+      {
+        type: "table",
+        head: ["Budget component", "Estimated annual amount"],
+        rows: [
+          ["Fixed salary expenditure", "₹2,40,00,000"],
+          ["Employer statutory contributions", "₹24,00,000"],
+          ["Variable compensation", "₹12,00,000"],
+          ["Employee benefits and welfare", "₹6,00,000"],
+          ["Recruitment and training", "₹4,00,000"],
+          ["Total estimated annual cost", "₹2,86,00,000"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Total estimated annual cost: ₹286 lakh (₹2.86 crore).",
+      },
+      {
+        type: "p",
+        text: "The organisation can use this estimate as its baseline and then prepare scenarios for additional hiring, salary revisions, employee exits or business expansion.",
+      },
+      {
+        type: "p",
+        text: "For instance, if management plans to add five employees during the year, the budget should include their expected joining dates, compensation and associated employment costs.",
+      },
+      {
+        type: "p",
+        text: "This approach provides a more realistic view than simply multiplying the current monthly payroll by twelve.",
+      },
+      {
+        type: "h2",
+        text: "7. Common manpower budgeting mistakes",
+      },
+      {
+        type: "p",
+        text: "Even organisations with established finance processes can make errors when forecasting employee expenditure.",
+      },
+      {
+        type: "table",
+        head: ["Common mistake", "Better approach"],
+        rows: [
+          ["Budgeting only gross salaries", "Include relevant employer costs and benefits"],
+          [
+            "Using outdated employee records",
+            "Validate employee master data before preparing the budget",
+          ],
+          [
+            "Approving positions without justification",
+            "Link each proposed role to a business requirement",
+          ],
+          ["Ignoring employee exits", "Forecast vacancies and replacement costs"],
+          [
+            "Applying the same increment to everyone",
+            "Use approved compensation assumptions by employee or role category",
+          ],
+          ["Ignoring overtime and contract labour", "Track these costs separately"],
+          ["Not considering statutory changes", "Review current laws and applicable notifications"],
+          [
+            "Preparing a budget but not reviewing it",
+            "Compare actual costs with the approved budget periodically",
+          ],
+        ],
+      },
+      {
+        type: "h2",
+        text: "8. How HRMS supports manpower budgeting",
+      },
+      {
+        type: "p",
+        text: "A structured HRMS can help HR and finance teams access the employee information required for workforce planning.",
+      },
+      {
+        type: "p",
+        text: "When employee records, attendance, leave and payroll information are maintained in an integrated system, organisations can work with more consistent workforce data.",
+      },
+      {
+        type: "p",
+        text: "An HRMS can support manpower budgeting through the following areas.",
+      },
+      {
+        type: "h3",
+        text: "A. Centralised employee records",
+      },
+      {
+        type: "p",
+        text: "Core HR provides a structured source of employee information, including department, designation, location and employment details.",
+      },
+      {
+        type: "p",
+        text: "This helps HR prepare headcount reports and identify the existing workforce.",
+      },
+      {
+        type: "h3",
+        text: "B. Payroll visibility",
+      },
+      {
+        type: "p",
+        text: "Payroll records help HR and finance review salary expenditure and relevant payroll components.",
+      },
+      {
+        type: "p",
+        text: "This information can be used as an input for estimating future workforce costs, subject to separate review of assumptions and statutory liabilities.",
+      },
+      {
+        type: "h3",
+        text: "C. Attendance and leave information",
+      },
+      {
+        type: "p",
+        text: "Attendance and leave records can help management understand workforce deployment, absence patterns and operational staffing requirements.",
+      },
+      {
+        type: "p",
+        text: "They may also help identify departments where overtime or additional staffing needs closer review.",
+      },
+      {
+        type: "h3",
+        text: "D. Employee lifecycle management",
+      },
+      {
+        type: "p",
+        text: "Recruitment, onboarding, internal changes and separation records help organisations track workforce movement.",
+      },
+      {
+        type: "p",
+        text: "This supports better forecasting of hiring requirements and employee-related expenditure.",
+      },
+      {
+        type: "h3",
+        text: "E. Performance and compensation planning",
+      },
+      {
+        type: "p",
+        text: "Where supported by the organisation's configured processes, performance and appraisal information can contribute to compensation reviews and workforce planning discussions.",
+      },
+      {
+        type: "p",
+        text: "An HRMS provides useful workforce information, but it does not replace finance approvals, management decisions or a properly designed budgeting process.",
+      },
+      {
+        type: "faq",
+        title: "Frequently Asked Questions",
+        items: [
+          {
+            q: "What is manpower budgeting in HR?",
+            a: "Manpower budgeting is the process of estimating the workforce an organisation requires and forecasting the associated employment expenditure for a defined period.",
+          },
+          {
+            q: "What should be included in an employee cost budget?",
+            a: "It should consider fixed salary, applicable employer statutory contributions, variable compensation, employee benefits, recruitment, training, overtime and other relevant employment-related expenses.",
+          },
+          {
+            q: "Is manpower budgeting the responsibility of HR or finance?",
+            a: "It is a shared responsibility. HR identifies workforce requirements and compensation assumptions, while finance evaluates affordability and financial impact. Department heads and management provide operational inputs and approvals.",
+          },
+          {
+            q: "How often should a manpower budget be reviewed?",
+            a: "Many organisations prepare an annual budget and review actual expenditure monthly or quarterly. The appropriate frequency depends on business size, workforce volatility and management requirements.",
+          },
+          {
+            q: "Does manpower budgeting include contract employees?",
+            a: "Yes. Organisations should account for relevant contract workforce expenditure, including applicable contractual payments and statutory or compliance-related responsibilities, depending on the arrangement and law.",
+          },
+          {
+            q: "How is manpower budgeting different from workforce planning?",
+            a: "Workforce planning focuses on identifying the number of employees, skills and capabilities needed to meet business objectives. Manpower budgeting translates those requirements into estimated financial expenditure.",
+          },
+          {
+            q: "Can an HRMS automatically prepare a manpower budget?",
+            a: "An HRMS can provide employee, attendance and payroll information that supports budgeting. Whether it can generate a complete manpower budget depends on its reporting and budgeting functionality. Financial assumptions, approvals and statutory calculations still require appropriate review.",
+          },
+        ],
+      },
+      {
+        type: "h2",
+        text: "Conclusion",
+      },
+      {
+        type: "p",
+        text: "Manpower budgeting is an important management tool for organisations seeking to balance workforce requirements with financial discipline.",
+      },
+      {
+        type: "p",
+        text: "By reviewing existing headcount, forecasting hiring needs, calculating total employment costs and monitoring actual expenditure, businesses can make more informed workforce decisions.",
+      },
+      {
+        type: "p",
+        text: "The most effective approach is to treat manpower budgeting as a continuous collaboration between HR, finance, department heads and management—not simply as an annual spreadsheet exercise.",
+      },
+      {
+        type: "h3",
+        text: "Manage workforce information more effectively with NGriffinPay",
+      },
+      {
+        type: "p",
+        text: "NGriffinPay, developed by NGriffin Technologies, brings together Core HR, attendance, leave, payroll, employee self-service, performance, expenses and employee lifecycle management in an integrated HRMS environment.",
+      },
+      {
+        type: "p",
+        text: "With the HR and payroll experience of N Griffin Management Consulting behind the broader N Griffin Group, the platform is designed to help businesses organise employee information and streamline day-to-day workforce administration.",
+      },
+      {
+        type: "p",
+        text: "**Looking to bring greater structure to your HR and payroll operations? Explore NGriffinPay at www.ngriffinpay.in.**",
+      },
+      {
+        type: "list",
+        items: [
+          "**Legal disclaimer:** This article is for general business and HR planning information. Statutory costs and employment obligations depend on applicable legislation, establishment coverage, employee eligibility, State-specific provisions and current notifications. The illustrative budget figures are not statutory rates or legal guidance. Organisations should verify applicable requirements before finalising their budgets.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Authoritative reference points",
+      },
+      {
+        type: "list",
+        items: [
+          "Ministry of Labour and Employment, Government of India — labour codes, notifications and employment-related regulatory updates.",
+          "Employees' Provident Fund Organisation — EPF coverage, contribution and employer compliance information.",
+          "Employees' State Insurance Corporation — ESI coverage, contribution and employer information.",
+          "Income Tax Department — salary taxation and employer tax-deduction information.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "employee-leave-management-india-rules-policy-hrms",
+    title: "Employee Leave Management in India: Leave Policies, Accrual, Approval and Statutory Compliance",
+    date: "2026-12-08",
+    category: "HR Operations",
+    author: "NGriffinPay Team",
+    image: I("employee-leave-management-india-rules-policy-hrms.jpg"),
+    excerpt: "Understand employee leave management in India, including annual leave, sick leave, casual leave, leave accrual, carry-forward, encashment and statutory compliance for employers.",
+    content: [
+      {
+        type: "p",
+        text: "Employee leave management is an essential part of human resource administration. Every organisation must manage employee time off while maintaining operational continuity, accurate payroll records and compliance with applicable employment requirements.",
+      },
+      {
+        type: "p",
+        text: "However, leave administration is not always straightforward.",
+      },
+      {
+        type: "p",
+        text: "An employee may have annual leave, sick leave, casual leave, maternity leave, compensatory holidays and other forms of time off. Different employee categories and establishments may also be governed by different statutory provisions.",
+      },
+      {
+        type: "p",
+        text: "For HR and payroll teams, the challenge is to maintain accurate leave balances, process applications consistently, calculate payable days correctly and ensure that employees receive the leave benefits applicable to them.",
+      },
+      {
+        type: "p",
+        text: "A structured **employee leave management system** helps organisations manage these responsibilities through clearly defined policies, approval workflows and reliable records.",
+      },
+      {
+        type: "p",
+        text: "For Indian employers, leave policies must be designed with particular care because statutory entitlements can differ according to the applicable Labour Code, State legislation, establishment type, employee category and employment terms.",
+      },
+      {
+        type: "p",
+        text: "This article explains the key principles of employee leave management in India, the relevant legal framework as of December 2026 and how HRMS technology can simplify leave administration.",
+      },
+      {
+        type: "h2",
+        text: "1. What Is Employee Leave Management?",
+      },
+      {
+        type: "p",
+        text: "Employee leave management is the process of administering employee time off, including leave eligibility, accrual, applications, approvals, balances and payroll treatment.",
+      },
+      {
+        type: "p",
+        text: "It generally involves:",
+      },
+      {
+        type: "list",
+        items: [
+          "Establishing leave categories and eligibility.",
+          "Defining leave entitlement and accrual rules.",
+          "Maintaining employee leave balances.",
+          "Processing leave applications.",
+          "Managing approvals and rejections.",
+          "Recording holidays and weekly offs.",
+          "Tracking leave utilisation and carry-forward.",
+          "Calculating eligible leave encashment.",
+          "Coordinating leave information with payroll.",
+          "Maintaining relevant statutory and employment records.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A leave management system should provide employees with clarity about their available leave and help managers plan workforce availability.",
+      },
+      {
+        type: "p",
+        text: "For example, if several employees from the same production department apply for leave during a peak production period, managers may need to coordinate the applications while respecting applicable statutory entitlements and organisational policies.",
+      },
+      {
+        type: "h2",
+        text: "2. Why Businesses Need a Structured Leave Policy",
+      },
+      {
+        type: "p",
+        text: "An informal approach to leave administration may work when an organisation has a small workforce. As the business expands, however, manual leave management can create inconsistencies and payroll disputes.",
+      },
+      {
+        type: "p",
+        text: "A structured leave policy offers several benefits.",
+      },
+      {
+        type: "h3",
+        text: "2.1 Consistent treatment of employees",
+      },
+      {
+        type: "p",
+        text: "A written policy helps managers apply common rules across departments, subject to different employee categories and applicable statutory requirements.",
+      },
+      {
+        type: "h3",
+        text: "2.2 Better workforce planning",
+      },
+      {
+        type: "p",
+        text: "HR and department heads can review planned employee absences and arrange suitable staffing.",
+      },
+      {
+        type: "p",
+        text: "This is especially important for manufacturing, logistics, customer support and other operations requiring continuous workforce coverage.",
+      },
+      {
+        type: "h3",
+        text: "2.3 Accurate payroll processing",
+      },
+      {
+        type: "p",
+        text: "Leave records can affect payable days, unpaid leave deductions, leave encashment and final settlement calculations.",
+      },
+      {
+        type: "p",
+        text: "Accurate records help payroll teams avoid unnecessary corrections.",
+      },
+      {
+        type: "h3",
+        text: "2.4 Employee transparency",
+      },
+      {
+        type: "p",
+        text: "Employees should be able to understand:",
+      },
+      {
+        type: "list",
+        items: [
+          "Which leave categories are available.",
+          "How leave is earned.",
+          "How to apply for leave.",
+          "Who approves the application.",
+          "What happens to unused leave.",
+          "How leave is treated during separation.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "2.5 Better statutory compliance",
+      },
+      {
+        type: "p",
+        text: "A structured policy helps organisations identify statutory leave requirements and distinguish them from additional benefits offered under company policy.",
+      },
+      {
+        type: "h2",
+        text: "3. Types of Employee Leave in India",
+      },
+      {
+        type: "p",
+        text: "There is no single uniform list of leave categories that applies identically to every private-sector employee throughout India.",
+      },
+      {
+        type: "p",
+        text: "The applicable statutory requirements depend on the establishment, employee category and relevant Central or State legislation.",
+      },
+      {
+        type: "p",
+        text: "Employers commonly administer the following leave categories.",
+      },
+      {
+        type: "h3",
+        text: "3.1 Earned Leave or Annual Leave",
+      },
+      {
+        type: "p",
+        text: "Earned leave, often referred to as privilege leave, is time off accumulated based on qualifying work or service under the applicable law or company policy.",
+      },
+      {
+        type: "p",
+        text: "It may be subject to rules relating to:",
+      },
+      {
+        type: "list",
+        items: [
+          "Eligibility.",
+          "Accrual rate.",
+          "Leave application.",
+          "Carry-forward.",
+          "Maximum accumulation.",
+          "Encashment.",
+          "Treatment at separation.",
+        ],
+      },
+      {
+        type: "p",
+        text: "For workers covered by Section 32 of the Occupational Safety, Health and Working Conditions Code, 2020, annual leave with wages is governed by specific statutory conditions discussed below.",
+      },
+      {
+        type: "h3",
+        text: "3.2 Casual Leave",
+      },
+      {
+        type: "p",
+        text: "Casual leave is generally provided to enable employees to attend to personal matters or unforeseen short-term requirements.",
+      },
+      {
+        type: "p",
+        text: "Its availability, entitlement and treatment depend on the applicable State law, establishment rules, service conditions or company policy.",
+      },
+      {
+        type: "p",
+        text: "Employers should not assume that the same casual leave entitlement applies across all Indian States.",
+      },
+      {
+        type: "h3",
+        text: "3.3 Sick Leave",
+      },
+      {
+        type: "p",
+        text: "Sick leave is intended to support employees who cannot attend work due to illness or medical circumstances.",
+      },
+      {
+        type: "p",
+        text: "Applicable provisions may prescribe entitlement and supporting-document requirements. Where the law does not prescribe a particular entitlement for the employee category, the employer's policy or employment terms may provide additional benefits.",
+      },
+      {
+        type: "h3",
+        text: "3.4 Maternity Leave",
+      },
+      {
+        type: "p",
+        text: "Maternity benefits are governed by the maternity provisions of the Code on Social Security, 2020, which replaced the Maternity Benefit Act, 1961 when the relevant provisions came into force on 21 November 2025.",
+      },
+      {
+        type: "p",
+        text: "The entitlement generally includes:",
+      },
+      {
+        type: "list",
+        items: [
+          "Up to 26 weeks for an eligible woman with fewer than two surviving children.",
+          "Up to 12 weeks for an eligible woman with two or more surviving children.",
+          "Specified benefits for eligible adopting and commissioning mothers.",
+          "Nursing breaks after returning to work, subject to the statutory conditions.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The eligibility requirements and other conditions must be checked under the Code.",
+      },
+      {
+        type: "p",
+        text: "Employers should maintain maternity-related leave separately from ordinary annual leave and administer the applicable benefits correctly.",
+      },
+      {
+        type: "h3",
+        text: "3.5 Paternity Leave",
+      },
+      {
+        type: "p",
+        text: "There is no universal statutory paternity leave entitlement for all private-sector employees under a single Central private-sector provision.",
+      },
+      {
+        type: "p",
+        text: "Organisations may introduce paternity leave through internal HR policies, employment contracts or other applicable service rules.",
+      },
+      {
+        type: "h3",
+        text: "3.6 Compensatory Off",
+      },
+      {
+        type: "p",
+        text: "Compensatory off, often called comp-off, is an organisational mechanism for granting time off in recognition of qualifying additional work or work performed on specified holidays, where permitted by the applicable framework.",
+      },
+      {
+        type: "p",
+        text: "It should not automatically be treated as interchangeable with statutory overtime wages or compensatory holidays.",
+      },
+      {
+        type: "p",
+        text: "Employers must distinguish between:",
+      },
+      {
+        type: "list",
+        items: [
+          "Statutory compensatory holidays.",
+          "Overtime wages.",
+          "Company-provided compensatory off.",
+          "Weekly-off adjustments.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The legal treatment depends on the circumstances and applicable law.",
+      },
+      {
+        type: "h3",
+        text: "3.7 Bereavement and Special Leave",
+      },
+      {
+        type: "p",
+        text: "Many employers introduce additional leave categories for personal emergencies, bereavement, marriage or other special circumstances.",
+      },
+      {
+        type: "p",
+        text: "These are generally policy-based benefits unless a specific legal provision applies.",
+      },
+      {
+        type: "h2",
+        text: "4. Annual Leave Under the Occupational Safety, Health and Working Conditions Code, 2020",
+      },
+      {
+        type: "p",
+        text: "One of the important developments for Indian employers is the introduction of the Occupational Safety, Health and Working Conditions Code, 2020 (OSH Code).",
+      },
+      {
+        type: "p",
+        text: "The four Labour Codes came into effect on **21 November 2025**. The OSH Code contains provisions governing annual leave with wages.",
+      },
+      {
+        type: "h3",
+        text: "4.1 Eligibility for annual leave",
+      },
+      {
+        type: "p",
+        text: "Under Section 32(1)(i), a worker employed in an establishment becomes eligible for annual leave with wages after working for at least **180 days in the relevant calendar year**, subject to the statutory provisions.",
+      },
+      {
+        type: "p",
+        text: "This is an important distinction from older annual-leave calculations that employers may have used under the former Factories Act.",
+      },
+      {
+        type: "h3",
+        text: "4.2 Annual leave accrual rate",
+      },
+      {
+        type: "p",
+        text: "Section 32(1)(ii) provides:",
+      },
+      {
+        type: "table",
+        head: ["Category", "Annual leave accrual"],
+        rows: [
+          ["Adult worker", "1 day for every 20 days of work"],
+          ["Adolescent worker", "1 day for every 15 days of work"],
+          ["Worker employed below ground in a mine", "1 day for every 15 days of work"],
+        ],
+      },
+      {
+        type: "p",
+        text: "These rates are specified in the statutory provision.",
+      },
+      {
+        type: "h3",
+        text: "4.3 Treatment of certain periods for eligibility",
+      },
+      {
+        type: "p",
+        text: "For determining the 180-day eligibility requirement, Section 32 includes certain periods such as:",
+      },
+      {
+        type: "list",
+        items: ["Lay-off.", "Maternity leave.", "Annual leave availed."],
+      },
+      {
+        type: "p",
+        text: "However, the provision specifies that leave is not earned for those counted periods themselves.",
+      },
+      {
+        type: "p",
+        text: "This distinction is important when HR teams calculate eligibility and leave accrual separately.",
+      },
+      {
+        type: "h3",
+        text: "4.4 Employees joining during the calendar year",
+      },
+      {
+        type: "p",
+        text: "Where a worker's service begins after 1 January, Section 32 provides entitlement at the specified rate if the worker has worked for one-fourth of the total number of days in the remainder of that calendar year.",
+      },
+      {
+        type: "p",
+        text: "HR teams should apply the relevant calculation to the employee's actual joining date and qualifying workdays.",
+      },
+      {
+        type: "h3",
+        text: "4.5 Carry-forward of annual leave",
+      },
+      {
+        type: "p",
+        text: "Under Section 32(1)(vii):",
+      },
+      {
+        type: "list",
+        items: [
+          "Unused annual leave can generally be carried forward up to 30 days.",
+          "Leave applied for but refused in accordance with the statutory provision and applicable rules can be carried forward without that limit.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "4.6 Leave encashment",
+      },
+      {
+        type: "p",
+        text: "Section 32 provides for encashment in specified circumstances:",
+      },
+      {
+        type: "list",
+        items: [
+          "A worker may demand encashment of leave at the end of the calendar year.",
+          "Leave exceeding the 30-day carry-forward limit may be encashed.",
+          "Certain separation events require payment of wages in lieu of eligible unused leave.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The applicable payment timelines for discharge, dismissal, resignation, superannuation and death are specified in the section.",
+      },
+      {
+        type: "callout",
+        title: "Important applicability note",
+        text: "Section 32 is framed in terms of a worker employed in an establishment covered by the Code. It should not be automatically applied as a universal annual-leave formula to every employee in every office or commercial establishment. The Code also provides for extension to other establishments through notification. Employers must determine the applicable establishment coverage and employee category before applying the provision.",
+      },
+      {
+        type: "h2",
+        text: "5. Karnataka Leave Requirements for Shops and Commercial Establishments",
+      },
+      {
+        type: "p",
+        text: "Businesses operating in Karnataka should also examine the Karnataka Shops and Commercial Establishments Act, 1961 and its applicable provisions.",
+      },
+      {
+        type: "p",
+        text: "Section 15 of the Act addresses annual leave with wages and provides leave entitlement for covered employees.",
+      },
+      {
+        type: "p",
+        text: "The statutory provisions include:",
+      },
+      {
+        type: "list",
+        items: [
+          "Adult employees: one day of annual leave for every 20 days of work.",
+          "Young persons: one day for every 15 days of work.",
+          "A separate entitlement under Section 15(3) for leave on account of sickness, accident or other reasonable cause, up to 12 days during the first and subsequent 12-month periods of continuous service.",
+          "Carry-forward of unavailed leave, subject to the applicable limit.",
+          "Payment for eligible unused leave upon specified forms of separation.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The Karnataka amendment published in February 2021 increased the general annual-leave carry-forward limit under Section 15(7) to **45 days**.",
+      },
+      {
+        type: "p",
+        text: "The Act also contains provisions concerning leave applications, regulation of leave arrangements and payment of wages during leave.",
+      },
+      {
+        type: "h3",
+        text: "Important: Do not combine State and Central leave calculations indiscriminately",
+      },
+      {
+        type: "p",
+        text: "An organisation operating in Karnataka may have employees working in different establishment categories.",
+      },
+      {
+        type: "p",
+        text: "The applicable leave framework must be assessed by considering:",
+      },
+      {
+        type: "steps",
+        items: [
+          "Whether the establishment is covered by the OSH Code or the State Shops and Commercial Establishments framework.",
+          "Whether the employee falls within the relevant statutory definition.",
+          "Whether a Central or State notification changes the applicable coverage.",
+          "Whether the employment contract or company policy provides more favourable benefits.",
+          "Whether any specific State amendments or rules affect the calculation.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The Karnataka provisions should not be treated as a universal leave policy for businesses operating in other States.",
+      },
+      {
+        type: "h2",
+        text: "6. How Leave Accrual and Carry-Forward Work",
+      },
+      {
+        type: "p",
+        text: "Leave accrual is the process through which employees earn leave over a specified period.",
+      },
+      {
+        type: "p",
+        text: "Organisations should distinguish between statutory accrual, policy-based entitlement and leave granted as an additional employee benefit.",
+      },
+      {
+        type: "h3",
+        text: "Example: Annual leave calculation under the OSH Code",
+      },
+      {
+        type: "p",
+        text: "Assume an adult worker:",
+      },
+      {
+        type: "list",
+        items: [
+          "Is covered by Section 32.",
+          "Has completed the required 180 days of work in the calendar year.",
+          "Has worked 240 qualifying days for the purpose of annual-leave accrual.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The basic annual-leave calculation is:",
+      },
+      {
+        type: "callout",
+        title: "Calculation",
+        text: "Annual Leave=(240 ÷ 20)=12 days",
+      },
+      {
+        type: "p",
+        text: "The worker earns 12 days of annual leave under this illustration.",
+      },
+      {
+        type: "p",
+        text: "This example assumes that all 240 days qualify for the statutory accrual calculation. Actual calculations should follow the applicable statutory definitions and rules.",
+      },
+      {
+        type: "h3",
+        text: "Example: Carry-forward under the Karnataka Shops Act",
+      },
+      {
+        type: "p",
+        text: "Suppose a covered employee has 52 days of eligible annual leave available at the end of the relevant period.",
+      },
+      {
+        type: "p",
+        text: "If the general 45-day carry-forward limit under Section 15(7) applies, the organisation must examine the treatment of the excess leave and any applicable exception, including leave that was applied for but not granted under the statutory scheme.",
+      },
+      {
+        type: "p",
+        text: "The employee's entitlement should not be reduced merely by applying a simplified software cap without checking the legal circumstances.",
+      },
+      {
+        type: "h3",
+        text: "Why accurate leave balances matter",
+      },
+      {
+        type: "p",
+        text: "A leave balance should reflect:",
+      },
+      {
+        type: "list",
+        items: [
+          "Opening balance.",
+          "Leave accrued.",
+          "Leave availed.",
+          "Approved adjustments.",
+          "Carry-forward.",
+          "Encashment.",
+          "Closing balance.",
+        ],
+      },
+      {
+        type: "p",
+        text: "HR should reconcile these components periodically to avoid discrepancies between employee records, leave reports and payroll.",
+      },
+      {
+        type: "h2",
+        text: "7. Leave Encashment and Final Settlement",
+      },
+      {
+        type: "p",
+        text: "Leave encashment refers to the payment of wages for eligible unused leave rather than the employee taking that leave as time off.",
+      },
+      {
+        type: "p",
+        text: "It can arise in different circumstances, depending on the applicable law and policy.",
+      },
+      {
+        type: "h3",
+        text: "7.1 Encashment during employment",
+      },
+      {
+        type: "p",
+        text: "Some statutory frameworks permit encashment at specified intervals or in particular circumstances.",
+      },
+      {
+        type: "p",
+        text: "For example, Section 32 of the OSH Code provides for encashment on a worker's demand at the end of the calendar year, subject to the statutory provision.",
+      },
+      {
+        type: "p",
+        text: "Company policies may also provide additional encashment benefits.",
+      },
+      {
+        type: "h3",
+        text: "7.2 Encashment upon separation",
+      },
+      {
+        type: "p",
+        text: "Eligible unused leave may become payable when an employee resigns, retires or is otherwise separated, depending on the applicable statutory provision.",
+      },
+      {
+        type: "p",
+        text: "For workers covered by Section 32, the Code specifies the payment of wages in lieu of eligible leave in cases including discharge, dismissal, resignation, superannuation and death.",
+      },
+      {
+        type: "p",
+        text: "The prescribed payment timelines differ according to the separation circumstances.",
+      },
+      {
+        type: "h3",
+        text: "7.3 Leave encashment calculation",
+      },
+      {
+        type: "p",
+        text: "The applicable wage components and calculation method must be identified from the relevant statute, rules and employment terms.",
+      },
+      {
+        type: "p",
+        text: "A business should not assume that the employee's entire gross salary is automatically the applicable calculation base.",
+      },
+      {
+        type: "h3",
+        text: "Illustrative example only:",
+      },
+      {
+        type: "p",
+        text: "Assume the applicable daily wage for the encashment calculation is ₹1,000 and the employee has 10 days of eligible leave for encashment.",
+      },
+      {
+        type: "callout",
+        title: "Calculation",
+        text: "Leave Encashment=₹1,000×10 =₹10,000",
+      },
+      {
+        type: "p",
+        text: "The actual calculation must use the applicable statutory or contractual wage definition.",
+      },
+      {
+        type: "h3",
+        text: "7.4 Payroll coordination",
+      },
+      {
+        type: "p",
+        text: "Leave encashment should be coordinated with payroll and final settlement to ensure:",
+      },
+      {
+        type: "list",
+        items: [
+          "Eligible leave days are verified.",
+          "The correct wage basis is used.",
+          "Applicable deductions and tax treatment are reviewed.",
+          "Payment is made within the relevant statutory or contractual timeline.",
+          "The transaction is properly documented.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "8. How to Create an Effective Employee Leave Policy",
+      },
+      {
+        type: "p",
+        text: "A leave policy should be easy to understand, legally reviewed and consistently administered.",
+      },
+      {
+        type: "p",
+        text: "The following steps provide a practical approach.",
+      },
+      {
+        type: "h3",
+        text: "Step 1: Identify applicable laws",
+      },
+      {
+        type: "p",
+        text: "Determine which Central and State provisions apply to the organisation and its employee categories.",
+      },
+      {
+        type: "p",
+        text: "For example, an establishment in Karnataka may need to assess the Shops and Commercial Establishments framework, while a covered industrial establishment may need to apply the OSH Code's annual-leave provisions.",
+      },
+      {
+        type: "h3",
+        text: "Step 2: Define leave categories",
+      },
+      {
+        type: "p",
+        text: "List each leave category separately.",
+      },
+      {
+        type: "p",
+        text: "Common categories include:",
+      },
+      {
+        type: "list",
+        items: [
+          "Annual or earned leave.",
+          "Sick leave.",
+          "Casual leave.",
+          "Maternity leave.",
+          "Compensatory holidays or company comp-off.",
+          "Special leave.",
+          "Any additional company-provided leave.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "Step 3: Define eligibility",
+      },
+      {
+        type: "p",
+        text: "For each category, specify:",
+      },
+      {
+        type: "list",
+        items: [
+          "Employee coverage.",
+          "Eligibility requirements.",
+          "Accrual or entitlement.",
+          "Applicable service period.",
+          "Supporting documents, where appropriate.",
+          "Relevant statutory references.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "Step 4: Establish application procedures",
+      },
+      {
+        type: "p",
+        text: "The policy should explain:",
+      },
+      {
+        type: "list",
+        items: [
+          "How employees apply for leave.",
+          "How much advance notice is expected.",
+          "How emergency leave is handled.",
+          "Who approves the application.",
+          "How employees receive approval or rejection information.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "Step 5: Define carry-forward and encashment",
+      },
+      {
+        type: "p",
+        text: "The organisation should distinguish between statutory entitlements and additional policy benefits.",
+      },
+      {
+        type: "p",
+        text: "Carry-forward limits must not override a statutory exception.",
+      },
+      {
+        type: "h3",
+        text: "Step 6: Coordinate with payroll",
+      },
+      {
+        type: "p",
+        text: "Define how paid leave, unpaid leave, holidays and leave encashment affect salary processing.",
+      },
+      {
+        type: "h3",
+        text: "Step 7: Communicate the policy",
+      },
+      {
+        type: "p",
+        text: "Employees and managers should receive the current leave policy and understand how it is administered.",
+      },
+      {
+        type: "h3",
+        text: "Step 8: Review the policy periodically",
+      },
+      {
+        type: "p",
+        text: "Leave policies should be reviewed when legislation changes, new locations are opened or employment categories are modified.",
+      },
+      {
+        type: "h2",
+        text: "9. Common Leave Management Challenges",
+      },
+      {
+        type: "p",
+        text: "Even organisations with written leave policies can experience problems when administration is inconsistent.",
+      },
+      {
+        type: "table",
+        head: ["Challenge", "Possible consequence", "Recommended control"],
+        rows: [
+          [
+            "Incorrect leave eligibility",
+            "Employee disputes and compliance risk",
+            "Verify employee category and applicable law",
+          ],
+          [
+            "Manual leave balance calculation",
+            "Incorrect balances",
+            "Maintain a validated leave ledger",
+          ],
+          ["Delayed approvals", "Employee dissatisfaction", "Establish approval timelines"],
+          [
+            "Unclear carry-forward rules",
+            "Year-end disputes",
+            "Document statutory and policy limits separately",
+          ],
+          [
+            "Incorrect unpaid leave treatment",
+            "Payroll discrepancies",
+            "Reconcile approved leave with attendance",
+          ],
+          [
+            "Inadequate separation records",
+            "Incorrect final settlement",
+            "Verify eligible leave at separation",
+          ],
+          [
+            "Different State policies",
+            "Inconsistent administration",
+            "Maintain location-specific policy rules",
+          ],
+          ["Outdated leave policy", "Risk of non-compliance", "Conduct periodic legal reviews"],
+        ],
+      },
+      {
+        type: "p",
+        text: "The most important control is to avoid applying a single leave formula to all employees without checking the applicable legal framework.",
+      },
+      {
+        type: "h2",
+        text: "10. How HRMS Software Simplifies Leave Administration",
+      },
+      {
+        type: "p",
+        text: "As an organisation grows, leave management through spreadsheets, emails and paper applications becomes increasingly difficult.",
+      },
+      {
+        type: "p",
+        text: "An integrated HRMS can help streamline leave administration through configured leave rules and structured workflows.",
+      },
+      {
+        type: "p",
+        text: "NGriffinPay is an integrated, AI-enabled HRMS developed by NGriffin Technologies. Its broader functional coverage includes Core HR, attendance, leave, payroll, employee self-service, performance, expenses and employee lifecycle management.",
+      },
+      {
+        type: "p",
+        text: "Its leave management functionality can support:",
+      },
+      {
+        type: "list",
+        items: [
+          "Employee leave applications.",
+          "Leave approval workflows.",
+          "Leave balance administration.",
+          "Leave records and visibility.",
+          "Coordination with attendance information.",
+          "Payroll-related leave inputs.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "10.1 Centralised leave information",
+      },
+      {
+        type: "p",
+        text: "HR teams can maintain employee leave information in a more structured system instead of relying on multiple spreadsheets.",
+      },
+      {
+        type: "h3",
+        text: "10.2 Employee self-service",
+      },
+      {
+        type: "p",
+        text: "Employees can access available leave information and submit applications through configured workflows.",
+      },
+      {
+        type: "h3",
+        text: "10.3 Manager approvals",
+      },
+      {
+        type: "p",
+        text: "Managers can review leave requests and coordinate team availability.",
+      },
+      {
+        type: "h3",
+        text: "10.4 Attendance integration",
+      },
+      {
+        type: "p",
+        text: "Approved leave can be considered alongside attendance information to support more accurate records.",
+      },
+      {
+        type: "h3",
+        text: "10.5 Payroll coordination",
+      },
+      {
+        type: "p",
+        text: "Validated leave information can support payroll processing, including the identification of payable and unpaid leave where applicable.",
+      },
+      {
+        type: "h3",
+        text: "10.6 Better leave visibility",
+      },
+      {
+        type: "p",
+        text: "HR and managers can review employee leave information to assist workforce planning.",
+      },
+      {
+        type: "p",
+        text: "**A critical compliance point:** HRMS software can apply configured leave rules and maintain records, but it cannot independently determine every legal entitlement. Organisations must configure the correct rules for each location and employee category and periodically review them against current legislation.",
+      },
+      {
+        type: "p",
+        text: "N Griffin Management Consulting brings HR, payroll and labour-compliance experience to the broader N Griffin Group, while NGriffin Technologies develops the NGriffinPay platform. This combination reflects the importance of connecting technology with practical HR administration.",
+      },
+      {
+        type: "h2",
+        text: "11. Practical Leave Management Checklist for HR Teams",
+      },
+      {
+        type: "p",
+        text: "Use the following checklist to review whether the organisation's leave administration process is properly structured.",
+      },
+      {
+        type: "h3",
+        text: "HR leave compliance checklist",
+      },
+      {
+        type: "list",
+        items: [
+          "Applicable Central and State leave laws identified",
+          "Employee categories and establishment coverage reviewed",
+          "Leave categories documented separately",
+          "Annual leave eligibility and accrual rules verified",
+          "Sick and casual leave entitlements reviewed",
+          "Maternity leave provisions incorporated",
+          "Carry-forward and encashment rules documented",
+          "Leave application and approval process defined",
+          "Attendance and leave records reconciled",
+          "Payroll and final settlement processes coordinated",
+          "Location-specific policy variations documented",
+          "Leave policy communicated to employees",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Conclusion: Make Leave Management Accurate, Transparent and Consistent",
+      },
+      {
+        type: "p",
+        text: "Employee leave management is more than approving time off. It involves statutory entitlements, employee benefits, workforce planning, attendance reconciliation, payroll accuracy and proper documentation.",
+      },
+      {
+        type: "p",
+        text: "For Indian businesses, the most important step is to understand which leave provisions apply to each establishment and employee category.",
+      },
+      {
+        type: "p",
+        text: "A well-drafted leave policy, clear approval procedures and regular reconciliation of leave records can help organisations reduce disputes and manage employee time off more effectively.",
+      },
+      {
+        type: "p",
+        text: "As businesses grow, an integrated HRMS can bring leave, attendance and payroll processes together, helping HR teams manage employee information more systematically.",
+      },
+      {
+        type: "p",
+        text: "**Simplify employee leave administration with NGriffinPay.**",
+      },
+      {
+        type: "p",
+        text: "NGriffinPay brings leave, attendance, Core HR, payroll, employee self-service, performance, expenses and employee lifecycle management together in an integrated HRMS platform.",
+      },
+      {
+        type: "p",
+        text: "Explore NGriffinPay at www.ngriffinpay.in.",
+      },
+      {
+        type: "faq",
+        title: "Frequently Asked Questions",
+        items: [
+          {
+            q: "What is employee leave management?",
+            a: "Employee leave management is the process of administering leave entitlements, accrual, applications, approvals, balances, carry-forward, encashment and payroll-related adjustments.",
+          },
+          {
+            q: "How much annual leave is provided under the OSH Code, 2020?",
+            a: "Under Section 32, an eligible adult worker is entitled to one day of annual leave for every 20 days of work, subject to the statutory eligibility conditions, including working at least 180 days in the relevant calendar year.",
+          },
+          {
+            q: "Is the 180-day annual leave eligibility applicable to every private-sector employee?",
+            a: "No. Section 32 is framed in terms of a worker employed in an establishment covered by the OSH Code. Its applicability must be assessed using the statutory definitions, establishment coverage and relevant notifications. Other establishments may be governed by different State legislation or applicable employment terms.",
+          },
+          {
+            q: "What is the annual leave carry-forward limit under the OSH Code?",
+            a: "Section 32 generally permits up to 30 days of carry-forward. However, leave applied for but refused in accordance with the statutory provision and applicable rules can be carried forward without that limit.",
+          },
+          {
+            q: "What is the annual leave carry-forward limit in Karnataka?",
+            a: "Under Section 15(7) of the Karnataka Shops and Commercial Establishments Act, the general carry-forward limit is 45 days following the 2021 amendment, subject to the statutory exception for leave applied for but not granted under the applicable scheme.",
+          },
+          {
+            q: "Is sick leave compulsory for all private companies in India?",
+            a: "There is no single uniform sick-leave entitlement that applies identically to every private-sector employee across India. The applicable State legislation, employee category, establishment type and employment terms must be reviewed.",
+          },
+          {
+            q: "Can unused annual leave be encashed?",
+            a: "Yes, in circumstances specified by the applicable law or employment policy. Section 32 of the OSH Code includes provisions for encashment at the end of the calendar year on demand, excess carry-forward leave and specified separation events for covered workers.",
+          },
+          {
+            q: "Can an employer reject an employee's leave application?",
+            a: "Leave approval must be handled according to applicable statutory provisions and the organisation's lawful leave policy. Employers should not refuse statutory leave arbitrarily. Some laws specifically regulate when applications may be refused.",
+          },
+          {
+            q: "How does an HRMS help with leave management?",
+            a: "An HRMS can help maintain leave balances, receive applications, coordinate approvals, integrate attendance records and provide payroll-related leave inputs, depending on the platform's configured features.",
+          },
+          {
+            q: "Should earned leave and sick leave be maintained separately?",
+            a: "Where they are separate statutory or policy entitlements, they should be maintained as distinct leave categories. This improves transparency and prevents one type of leave from being incorrectly adjusted against another.",
+          },
+        ],
+      },
+      {
+        type: "h2",
+        text: "Research sources and statutory references",
+      },
+      {
+        type: "p",
+        text: "The following sources were used to verify the statutory framework discussed in this article.",
+      },
+      {
+        type: "steps",
+        items: [
+          "**Government of India – Occupational Safety, Health and Working Conditions Code, 2020:** Official Code text. Section 32 covers annual leave with wages, eligibility, accrual, carry-forward and encashment.",
+        ],
+      },
+      {
+        type: "steps",
+        items: [
+          "**Ministry of Labour and Employment:** Labour Codes – official legislation, rules and notifications. Provides access to the four Labour Codes and Central Rules.",
+        ],
+      },
+      {
+        type: "steps",
+        items: [
+          "**Government of India – Code on Social Security, 2020:** Official implementation information and maternity benefit provisions. Explains maternity benefit entitlements under the new framework.",
+        ],
+      },
+      {
+        type: "steps",
+        items: [
+          "**Karnataka Shops and Commercial Establishments Act, 1961:** Official Karnataka legislation PDF. Section 15 covers annual leave with wages and related entitlements.",
+        ],
+      },
+      {
+        type: "steps",
+        items: [
+          "**Karnataka Shops and Commercial Establishments (Second Amendment) Act, 2020:** Karnataka Act No. 08 of 2021. Amends the carry-forward provision in Section 15(7) to 45 days.",
+        ],
+      },
+      {
+        type: "steps",
+        items: [
+          "**Press Information Bureau, Government of India:** Four Labour Codes effective from 21 November 2025. Confirms the commencement of the Labour Codes.",
+        ],
+      },
+      {
+        type: "p",
+        text: "**Editorial and legal disclaimer:** This article is intended for general HR management and business information. Leave entitlements and procedures vary according to the applicable Central or State legislation, establishment coverage, employee category, notifications, employment contracts and organisational policies. The statutory provisions discussed should be read with the applicable rules and current government notifications. Employers should obtain a case-specific legal and compliance review before changing leave entitlements, carry-forward limits, encashment calculations or payroll treatment. This article does not constitute legal advice.",
+      },
+    ],
+  },
+  {
+    slug: "payroll-processing-india-salary-calculation-statutory-deductions",
+    title: "Payroll Processing in India: A Step-by-Step Guide to Salary Calculation, Statutory Deductions and Payroll Controls",
+    date: "2026-12-09",
+    category: "Payroll",
+    author: "NGriffinPay Team",
+    image: I("payroll-processing-india-salary-calculation-statutory-deductions.jpg"),
+    excerpt: "Learn how payroll processing works in India, including salary structures, gross and net pay, PF, ESI, professional tax, TDS, payslips, statutory filings and payroll controls.",
+    content: [
+      {
+        type: "p",
+        text: "Payroll is one of the most important financial and administrative functions within an organisation. Employees expect their salaries to be paid accurately and on time, while employers must ensure that payroll calculations, statutory deductions and reporting obligations are handled correctly.",
+      },
+      {
+        type: "p",
+        text: "However, payroll processing involves much more than transferring salaries to employee bank accounts.",
+      },
+      {
+        type: "p",
+        text: "It requires coordination between HR, Finance, attendance administration and statutory compliance teams. Employee salary structures, attendance, leave, reimbursements, tax declarations, statutory contributions and employee changes must all be reviewed before payroll is finalised.",
+      },
+      {
+        type: "p",
+        text: "For Indian businesses, payroll administration also requires attention to changing statutory provisions. The four Labour Codes became effective on 21 November 2025, and the Income-tax Act, 2025 applies to salary payments made from 1 April 2026 onwards.",
+      },
+      {
+        type: "p",
+        text: "This makes it important for employers to review their existing payroll structures, calculation methods and compliance processes.",
+      },
+      {
+        type: "p",
+        text: "This guide explains how monthly payroll processing works in India, the main salary components, statutory deductions, reconciliation procedures and how integrated HRMS software can improve payroll administration.",
+      },
+      {
+        type: "h2",
+        text: "1. What Is Payroll Processing?",
+      },
+      {
+        type: "p",
+        text: "Payroll processing is the systematic calculation, verification and payment of employee salaries for a specified wage period.",
+      },
+      {
+        type: "p",
+        text: "It involves collecting employee and attendance information, calculating earnings, applying authorised deductions, determining net salary and completing the relevant payment and statutory reporting activities.",
+      },
+      {
+        type: "p",
+        text: "A typical payroll cycle includes:",
+      },
+      {
+        type: "steps",
+        items: [
+          "Maintaining employee salary and employment records.",
+          "Updating new joiners, resignations and salary revisions.",
+          "Collecting attendance and leave information.",
+          "Calculating payable working days.",
+          "Processing earnings and allowances.",
+          "Calculating statutory deductions.",
+          "Computing salary-related income tax deduction.",
+          "Reviewing reimbursements and other adjustments.",
+          "Generating payslips.",
+          "Processing salary payments.",
+          "Completing applicable statutory deposits, returns and reconciliations.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Payroll should operate as a controlled monthly process rather than an isolated Finance activity.",
+      },
+      {
+        type: "p",
+        text: "For example, when an employee resigns during a month, HR must communicate the last working day, payroll must calculate the relevant payable salary, and the responsible team must review applicable leave encashment, recoveries and final settlement items.",
+      },
+      {
+        type: "p",
+        text: "If employee information is not updated on time, payroll discrepancies can arise.",
+      },
+      {
+        type: "h2",
+        text: "2. Why Accurate Payroll Processing Matters",
+      },
+      {
+        type: "p",
+        text: "Payroll accuracy directly affects employee trust, financial reporting and statutory compliance.",
+      },
+      {
+        type: "h3",
+        text: "2.1 Timely salary payment",
+      },
+      {
+        type: "p",
+        text: "Employees depend on their monthly salary for personal financial commitments. Delayed or inconsistent payments can affect employee satisfaction and organisational credibility.",
+      },
+      {
+        type: "h3",
+        text: "2.2 Statutory compliance",
+      },
+      {
+        type: "p",
+        text: "Employers must calculate and deposit applicable contributions and deductions in accordance with the relevant legislation, rules and notifications.",
+      },
+      {
+        type: "h3",
+        text: "2.3 Financial control",
+      },
+      {
+        type: "p",
+        text: "Payroll is a significant recurring business expense. Accurate calculations help Finance teams reconcile employee costs and prepare reliable financial information.",
+      },
+      {
+        type: "h3",
+        text: "2.4 Employee transparency",
+      },
+      {
+        type: "p",
+        text: "Employees should be able to understand their salary components, deductions, reimbursements and net pay through clear payslips.",
+      },
+      {
+        type: "h3",
+        text: "2.5 Reduced administrative errors",
+      },
+      {
+        type: "p",
+        text: "A defined payroll workflow reduces manual calculations, duplicate data entry and repeated corrections.",
+      },
+      {
+        type: "h3",
+        text: "2.6 Better management decisions",
+      },
+      {
+        type: "p",
+        text: "Reliable payroll information helps management review workforce costs, salary trends and employee-related expenditure.",
+      },
+      {
+        type: "h2",
+        text: "3. Understanding the Components of an Indian Salary Structure",
+      },
+      {
+        type: "p",
+        text: "An employee's compensation package may contain several earnings and deduction components.",
+      },
+      {
+        type: "p",
+        text: "Understanding the difference between Cost to Company (CTC), gross salary and net salary is essential for accurate payroll processing.",
+      },
+      {
+        type: "h3",
+        text: "3.1 Cost to Company (CTC)",
+      },
+      {
+        type: "p",
+        text: "CTC represents the total annual cost an organisation incurs for employing an individual, as defined by the organisation's compensation structure.",
+      },
+      {
+        type: "p",
+        text: "Depending on the employment arrangement, CTC may include:",
+      },
+      {
+        type: "list",
+        items: [
+          "Basic salary.",
+          "Dearness allowance, where applicable.",
+          "House rent allowance.",
+          "Other allowances.",
+          "Employer provident fund contribution.",
+          "Employer ESI contribution, where applicable.",
+          "Gratuity cost or provision.",
+          "Other employer-funded benefits.",
+        ],
+      },
+      {
+        type: "p",
+        text: "CTC should not automatically be treated as the amount payable to the employee.",
+      },
+      {
+        type: "h3",
+        text: "3.2 Basic Salary",
+      },
+      {
+        type: "p",
+        text: "Basic salary is a principal component of the employee's compensation structure.",
+      },
+      {
+        type: "p",
+        text: "It is relevant to several statutory and employment calculations, although the applicable statutory definition of wages may include additional components.",
+      },
+      {
+        type: "p",
+        text: "Employers should avoid assuming that the contractual basic salary alone determines every statutory contribution or benefit.",
+      },
+      {
+        type: "h3",
+        text: "3.3 Dearness Allowance",
+      },
+      {
+        type: "p",
+        text: "Dearness Allowance (DA) is generally intended to offset changes in the cost of living.",
+      },
+      {
+        type: "p",
+        text: "It is particularly relevant in certain industrial, public-sector and wage structures.",
+      },
+      {
+        type: "p",
+        text: "Where applicable, DA is also expressly included in the wage definition under the Code on Wages, 2019.",
+      },
+      {
+        type: "h3",
+        text: "3.4 House Rent Allowance",
+      },
+      {
+        type: "p",
+        text: "House Rent Allowance (HRA) is a salary component commonly provided to employees to support accommodation expenses.",
+      },
+      {
+        type: "p",
+        text: "Its tax treatment depends on the applicable tax provisions, employee circumstances and selected tax regime.",
+      },
+      {
+        type: "h3",
+        text: "3.5 Special and Other Allowances",
+      },
+      {
+        type: "p",
+        text: "Organisations may provide special allowances, conveyance-related payments, meal allowances and other compensation components.",
+      },
+      {
+        type: "p",
+        text: "The tax and statutory treatment of each component should be assessed separately. A component's name in the salary structure does not, by itself, determine its legal treatment.",
+      },
+      {
+        type: "h3",
+        text: "3.6 Employee and Employer Contributions",
+      },
+      {
+        type: "p",
+        text: "Some statutory contributions involve both employee and employer payments.",
+      },
+      {
+        type: "p",
+        text: "Examples include:",
+      },
+      {
+        type: "list",
+        items: ["Employees' Provident Fund.", "Employees' State Insurance, where applicable."],
+      },
+      {
+        type: "p",
+        text: "The employer's contribution is not the same as the employee's salary deduction. Payroll should display and account for these amounts correctly.",
+      },
+      {
+        type: "h3",
+        text: "3.7 Gross Salary and Net Salary",
+      },
+      {
+        type: "p",
+        text: "**Gross salary** generally represents the employee's earnings before applicable employee-side deductions.",
+      },
+      {
+        type: "p",
+        text: "**Net salary**, often referred to as take-home salary, is the amount payable after relevant deductions and adjustments.",
+      },
+      {
+        type: "p",
+        text: "A simplified formula is:",
+      },
+      {
+        type: "callout",
+        title: "Calculation",
+        text: "Net Pay=Gross Earnings-Employee Deductions",
+      },
+      {
+        type: "p",
+        text: "The exact calculation depends on the employee's compensation structure, attendance, statutory applicability and tax position.",
+      },
+      {
+        type: "h2",
+        text: "4. Step-by-Step Monthly Payroll Processing",
+      },
+      {
+        type: "p",
+        text: "A consistent payroll cycle helps ensure that all relevant employee information is considered before salary disbursement.",
+      },
+      {
+        type: "h3",
+        text: "Step 1: Update employee master data",
+      },
+      {
+        type: "p",
+        text: "Verify employee information such as:",
+      },
+      {
+        type: "list",
+        items: [
+          "Employee ID and name.",
+          "Date of joining.",
+          "Designation and department.",
+          "Salary structure.",
+          "Bank account information.",
+          "PAN and other applicable tax details.",
+          "UAN and ESI information, where relevant.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Any change in employee information should be supported by the appropriate approval and documentation.",
+      },
+      {
+        type: "h3",
+        text: "Step 2: Update new joiners and exits",
+      },
+      {
+        type: "p",
+        text: "Identify employees who joined or separated during the wage period.",
+      },
+      {
+        type: "p",
+        text: "For new employees, ensure salary details and statutory applicability are recorded correctly.",
+      },
+      {
+        type: "p",
+        text: "For employees leaving the organisation, verify the last working day and identify final settlement items.",
+      },
+      {
+        type: "h3",
+        text: "Step 3: Close attendance and leave",
+      },
+      {
+        type: "p",
+        text: "Collect approved attendance information, leave records, unpaid absence and overtime inputs where applicable.",
+      },
+      {
+        type: "p",
+        text: "Reconcile exceptions before payroll calculations begin.",
+      },
+      {
+        type: "h3",
+        text: "Step 4: Calculate payable salary",
+      },
+      {
+        type: "p",
+        text: "Determine payable salary based on the employee's salary structure and the applicable attendance and employment records.",
+      },
+      {
+        type: "p",
+        text: "For employees joining or leaving during a month, apply the organisation's lawful and consistently administered proration method, subject to applicable wage requirements.",
+      },
+      {
+        type: "h3",
+        text: "Step 5: Calculate earnings and adjustments",
+      },
+      {
+        type: "p",
+        text: "Process fixed earnings, variable pay, incentives, reimbursements and other approved salary adjustments.",
+      },
+      {
+        type: "p",
+        text: "Confirm that each component is classified correctly for tax and statutory purposes.",
+      },
+      {
+        type: "h3",
+        text: "Step 6: Calculate statutory deductions",
+      },
+      {
+        type: "p",
+        text: "Determine applicable PF, ESI, professional tax, Labour Welfare Fund and other statutory items.",
+      },
+      {
+        type: "p",
+        text: "Applicability must be checked against current law, wage ceilings, establishment coverage and State-specific requirements.",
+      },
+      {
+        type: "h3",
+        text: "Step 7: Calculate salary-related income tax",
+      },
+      {
+        type: "p",
+        text: "Calculate the applicable tax deduction based on projected taxable salary, employee declarations, the selected tax regime and relevant provisions.",
+      },
+      {
+        type: "h3",
+        text: "Step 8: Review and reconcile payroll",
+      },
+      {
+        type: "p",
+        text: "Check salary variations, negative net pay, unusual deductions, missing bank information and discrepancies between attendance and payroll.",
+      },
+      {
+        type: "h3",
+        text: "Step 9: Approve and disburse salary",
+      },
+      {
+        type: "p",
+        text: "Obtain the designated payroll approval and process salary payments through the organisation's authorised banking arrangements.",
+      },
+      {
+        type: "h3",
+        text: "Step 10: Complete statutory and employee documentation",
+      },
+      {
+        type: "p",
+        text: "Generate payslips, maintain payroll records and complete applicable challans, returns, certificates and reconciliations within the relevant timelines.",
+      },
+      {
+        type: "h2",
+        text: "5. Statutory Deductions and Employer Contributions",
+      },
+      {
+        type: "p",
+        text: "Statutory payroll compliance in India involves several laws and contribution systems.",
+      },
+      {
+        type: "p",
+        text: "The correct applicability depends on the nature of the establishment, employee category, wage levels, State requirements and relevant notifications.",
+      },
+      {
+        type: "h3",
+        text: "5.1 Employees' Provident Fund (EPF)",
+      },
+      {
+        type: "p",
+        text: "The Employees' Provident Fund framework provides retirement-related social security benefits to eligible employees.",
+      },
+      {
+        type: "p",
+        text: "Payroll teams should verify:",
+      },
+      {
+        type: "list",
+        items: [
+          "Establishment coverage.",
+          "Employee membership eligibility.",
+          "Applicable wage definition.",
+          "Contribution rates and limits.",
+          "Employer and employee contributions.",
+          "EPS and EDLI treatment, where applicable.",
+          "Monthly electronic challan-cum-return requirements.",
+        ],
+      },
+      {
+        type: "callout",
+        title: "Important development in 2026",
+        text: "The Government announced an increase in the wage ceiling for mandatory EPFO coverage from ₹15,000 to ₹25,000 per month, effective 17 September 2026. The Government's announcement and subsequent EPFO communication describe the expansion of coverage and related scheme treatment. Employers should use the applicable Gazette notification and EPFO instructions when implementing the revised ceiling, rather than relying on older payroll configurations.",
+      },
+      {
+        type: "p",
+        text: "The revised ceiling should not be interpreted as a universal instruction to calculate every employee's contribution on ₹25,000. Existing membership, applicable scheme provisions, actual wages and contribution rules must still be considered.",
+      },
+      {
+        type: "h3",
+        text: "5.2 Employees' State Insurance (ESI)",
+      },
+      {
+        type: "p",
+        text: "The Employees' State Insurance framework provides social security and medical benefits to eligible employees.",
+      },
+      {
+        type: "p",
+        text: "For payroll purposes, employers should examine:",
+      },
+      {
+        type: "list",
+        items: [
+          "Establishment coverage.",
+          "Employee wage eligibility.",
+          "Applicable contribution rates.",
+          "Contribution-period rules.",
+          "Treatment of employees whose wages change.",
+          "Relevant electronic filings and payments.",
+        ],
+      },
+      {
+        type: "p",
+        text: "**Update effective 21 November 2026:** A Gazette notification dated 20 November 2026 specified an ESI wage ceiling of ₹21,000 per month for membership under Chapter IV of the Code on Social Security, effective 21 November 2026. A separate ₹25,000 ceiling is specified for persons with disabilities covered by the notification.",
+      },
+      {
+        type: "p",
+        text: "Payroll teams should incorporate the notification into their eligibility reviews and retain the supporting records.",
+      },
+      {
+        type: "h3",
+        text: "5.3 Professional Tax (PT)",
+      },
+      {
+        type: "p",
+        text: "Professional Tax is a State-level levy.",
+      },
+      {
+        type: "p",
+        text: "Its applicability, salary slabs, exemptions, registration requirements and payment procedures differ by State.",
+      },
+      {
+        type: "p",
+        text: "For example, businesses operating in Karnataka, Maharashtra, Telangana and Tamil Nadu should not assume that a single Professional Tax configuration is suitable for every location.",
+      },
+      {
+        type: "p",
+        text: "Employers should maintain State-specific payroll rules and verify current notifications before making deductions.",
+      },
+      {
+        type: "h3",
+        text: "5.4 Labour Welfare Fund (LWF)",
+      },
+      {
+        type: "p",
+        text: "Labour Welfare Fund contributions are governed by applicable State legislation and rules.",
+      },
+      {
+        type: "p",
+        text: "Depending on the State, the employer and employee may have contribution obligations at specified intervals.",
+      },
+      {
+        type: "p",
+        text: "Payroll teams should maintain a State-wise compliance calendar and ensure that eligible employees are included in the relevant calculations.",
+      },
+      {
+        type: "h3",
+        text: "5.5 Tax Deducted at Source (TDS) on Salary",
+      },
+      {
+        type: "p",
+        text: "Employers must evaluate taxable salary and deduct tax in accordance with the applicable income-tax legislation.",
+      },
+      {
+        type: "p",
+        text: "The calculation may require consideration of:",
+      },
+      {
+        type: "list",
+        items: [
+          "Salary and taxable allowances.",
+          "Perquisites.",
+          "Eligible exemptions and deductions.",
+          "Employee tax-regime selection.",
+          "Previous employer income, where applicable.",
+          "Tax declarations and supporting evidence.",
+          "Tax already deducted during the year.",
+        ],
+      },
+      {
+        type: "p",
+        text: "TDS is not simply a fixed percentage of gross salary. It is generally calculated using the applicable tax provisions and the estimated taxable income for the relevant tax year.",
+      },
+      {
+        type: "h3",
+        text: "5.6 Other Payroll Deductions",
+      },
+      {
+        type: "p",
+        text: "Other deductions may include:",
+      },
+      {
+        type: "list",
+        items: [
+          "Approved salary advances.",
+          "Loan recoveries.",
+          "Employee-authorised contributions.",
+          "Lawful absence-related deductions.",
+          "Other deductions expressly permitted under applicable law.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Under Section 18 of the Code on Wages, 2019, deductions from wages must fall within the categories authorised by the Code. The provision also generally limits total deductions in a wage period to 50% of wages, subject to its terms.",
+      },
+      {
+        type: "p",
+        text: "Employers should not introduce arbitrary deductions merely because they appear in an internal payroll spreadsheet.",
+      },
+      {
+        type: "h2",
+        text: "6. Understanding the New Wage Definition Under the Code on Wages",
+      },
+      {
+        type: "p",
+        text: "One of the most important considerations for payroll teams is the definition of wages under Section 2(y) of the Code on Wages, 2019.",
+      },
+      {
+        type: "p",
+        text: "The definition includes:",
+      },
+      {
+        type: "list",
+        items: ["Basic pay.", "Dearness allowance.", "Retaining allowance, if any."],
+      },
+      {
+        type: "p",
+        text: "It excludes specified components, including certain allowances and benefits, subject to the statutory proviso.",
+      },
+      {
+        type: "p",
+        text: "The proviso states that where payments under the specified exclusion categories exceed 50% of the total remuneration, or another percentage notified by the Central Government, the excess is added back to wages.",
+      },
+      {
+        type: "h3",
+        text: "What does the 50% rule mean for employers?",
+      },
+      {
+        type: "p",
+        text: "A salary structure should not be designed simply by keeping basic pay low and shifting a large proportion of compensation into allowances without considering the statutory wage definition.",
+      },
+      {
+        type: "p",
+        text: "The applicable calculation requires examination of:",
+      },
+      {
+        type: "steps",
+        items: [
+          "Total remuneration under the statutory definition.",
+          "Components included in wages.",
+          "Components excluded under the relevant clauses.",
+          "The 50% threshold or any applicable notified alternative.",
+          "The amount that must be added back to wages.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The Ministry of Labour and Employment's additional FAQs dated 16 March 2026 clarify aspects of the calculation, including the treatment of overtime allowance and specified statutory contributions for the 50% computation.",
+      },
+      {
+        type: "h3",
+        text: "Illustrative example",
+      },
+      {
+        type: "p",
+        text: "Assume an employee has monthly remuneration of ₹60,000.",
+      },
+      {
+        type: "p",
+        text: "For a simplified illustration, suppose ₹24,000 consists of basic pay, DA and retaining allowance, and ₹36,000 consists of components that fall within the relevant exclusion categories.",
+      },
+      {
+        type: "p",
+        text: "The excluded components exceed 50% of remuneration:",
+      },
+      {
+        type: "callout",
+        title: "Calculation",
+        text: "50×₹60,000=₹30,000",
+      },
+      {
+        type: "p",
+        text: "The excess excluded amount is:",
+      },
+      {
+        type: "callout",
+        title: "Calculation",
+        text: "₹36,000-₹30,000=₹6,000",
+      },
+      {
+        type: "p",
+        text: "The ₹6,000 excess is added back to the statutory wage calculation.",
+      },
+      {
+        type: "p",
+        text: "Thus, for this simplified example:",
+      },
+      {
+        type: "callout",
+        title: "Calculation",
+        text: "Statutory Wages=₹24,000+₹6,000=₹30,000",
+      },
+      {
+        type: "p",
+        text: "Illustrative arithmetic only. The actual calculation requires correct classification of every remuneration component under Section 2(y), the applicable rules and Ministry clarifications. This example is not a substitute for a component-wise wage review.",
+      },
+      {
+        type: "callout",
+        title: "Practical recommendation",
+        text: "Employers should review salary structures before changing PF, ESI, gratuity or other payroll calculations. The wage definition is relevant across multiple statutory frameworks, but each benefit must still be calculated under its own applicable provisions.",
+      },
+      {
+        type: "h2",
+        text: "7. Income Tax Deduction from Salary in Tax Year 2026–27",
+      },
+      {
+        type: "p",
+        text: "Another important payroll development is the commencement of the Income-tax Act, 2025 from 1 April 2026.",
+      },
+      {
+        type: "p",
+        text: "For salary payments made from April 2026 onwards, employers must use the applicable provisions of the new Act.",
+      },
+      {
+        type: "p",
+        text: "The Income Tax Department confirms that salary TDS for Tax Year 2026–27 is governed by **Section 392(1) of the Income-tax Act, 2025**. Salary paid up to March 2026 remained governed by the corresponding provisions of the Income-tax Act, 1961.",
+      },
+      {
+        type: "h3",
+        text: "7.1 Tax regime selection",
+      },
+      {
+        type: "p",
+        text: "Employers should obtain and record the employee's relevant tax-regime information in accordance with the applicable rules.",
+      },
+      {
+        type: "p",
+        text: "Payroll calculations must reflect the provisions available under the selected regime.",
+      },
+      {
+        type: "h3",
+        text: "7.2 Salary projection",
+      },
+      {
+        type: "p",
+        text: "At the beginning of the tax year, payroll should estimate the employee's annual taxable salary based on:",
+      },
+      {
+        type: "list",
+        items: [
+          "Monthly fixed salary.",
+          "Expected variable compensation.",
+          "Taxable allowances.",
+          "Perquisites.",
+          "Eligible exemptions and deductions.",
+          "Other relevant income information where required.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "7.3 Employee declarations",
+      },
+      {
+        type: "p",
+        text: "Employees may submit information and evidence relevant to the tax treatment of salary.",
+      },
+      {
+        type: "p",
+        text: "The payroll team should maintain an organised process to receive, review and incorporate eligible information.",
+      },
+      {
+        type: "h3",
+        text: "7.4 Monthly TDS reconciliation",
+      },
+      {
+        type: "p",
+        text: "Tax should be recalculated periodically based on projected annual income and tax already deducted.",
+      },
+      {
+        type: "p",
+        text: "This helps distribute the tax deduction more accurately across the remaining months of the tax year.",
+      },
+      {
+        type: "h3",
+        text: "7.5 Year-end tax reconciliation",
+      },
+      {
+        type: "p",
+        text: "Before issuing the annual tax documentation, employers should reconcile:",
+      },
+      {
+        type: "list",
+        items: [
+          "Taxable salary.",
+          "Eligible exemptions and deductions.",
+          "Tax already deducted.",
+          "Any relevant employee declarations.",
+          "Final TDS liability.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The Income Tax Department's current TDS rate information for Tax Year 2026–27 identifies salary TDS under Section 392 as being based on normal slab rates.",
+      },
+      {
+        type: "h2",
+        text: "8. Payroll Reconciliation and Payslip Generation",
+      },
+      {
+        type: "p",
+        text: "Payroll reconciliation is the process of checking whether all earnings, deductions and employee records are correctly reflected before salary payment.",
+      },
+      {
+        type: "p",
+        text: "A reliable reconciliation process should include the following checks.",
+      },
+      {
+        type: "h3",
+        text: "8.1 Employee count reconciliation",
+      },
+      {
+        type: "p",
+        text: "Compare the active employee master with the payroll register.",
+      },
+      {
+        type: "p",
+        text: "Check for:",
+      },
+      {
+        type: "list",
+        items: [
+          "Employees missing from payroll.",
+          "Employees who have left but remain active.",
+          "Duplicate employee records.",
+          "New joiners not included in the current wage period.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "8.2 Attendance reconciliation",
+      },
+      {
+        type: "p",
+        text: "Compare approved attendance and leave information with payable days.",
+      },
+      {
+        type: "p",
+        text: "Review:",
+      },
+      {
+        type: "list",
+        items: [
+          "Unpaid leave.",
+          "Missing punches.",
+          "Approved corrections.",
+          "Overtime.",
+          "Joiner and exit proration.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "8.3 Salary reconciliation",
+      },
+      {
+        type: "p",
+        text: "Compare current payroll with the previous month.",
+      },
+      {
+        type: "p",
+        text: "Investigate unusual changes in:",
+      },
+      {
+        type: "list",
+        items: [
+          "Basic pay.",
+          "Allowances.",
+          "Variable earnings.",
+          "Deductions.",
+          "Employer contributions.",
+          "Net salary.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "8.4 Statutory reconciliation",
+      },
+      {
+        type: "p",
+        text: "Verify applicable PF, ESI, PT, LWF and TDS calculations against current records and rules.",
+      },
+      {
+        type: "h3",
+        text: "8.5 Bank reconciliation",
+      },
+      {
+        type: "p",
+        text: "Ensure that the total approved net salary matches the payment instruction submitted to the bank.",
+      },
+      {
+        type: "p",
+        text: "Review rejected transactions and failed salary credits.",
+      },
+      {
+        type: "h3",
+        text: "8.6 Payslip generation",
+      },
+      {
+        type: "p",
+        text: "A payslip should provide a clear summary of employee earnings and deductions.",
+      },
+      {
+        type: "p",
+        text: "Typical information includes:",
+      },
+      {
+        type: "list",
+        items: [
+          "Employer and employee details.",
+          "Wage period.",
+          "Attendance or payable days, where included.",
+          "Earnings.",
+          "Employee-side deductions.",
+          "Net payable salary.",
+          "Relevant statutory details.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A clear payslip helps employees understand their compensation and reduces repetitive salary queries.",
+      },
+      {
+        type: "h2",
+        text: "9. Common Payroll Processing Mistakes",
+      },
+      {
+        type: "p",
+        text: "Payroll errors can arise from incomplete employee information, incorrect statutory configurations and insufficient verification.",
+      },
+      {
+        type: "table",
+        head: ["Common mistake", "Possible impact", "Recommended control"],
+        rows: [
+          [
+            "Incorrect employee master data",
+            "Wrong salary or statutory details",
+            "Validate employee records",
+          ],
+          ["Outdated salary structure", "Incorrect calculations", "Review compensation changes"],
+          ["Missing attendance inputs", "Wrong payable days", "Complete attendance reconciliation"],
+          [
+            "Incorrect wage classification",
+            "Statutory calculation errors",
+            "Review components under applicable law",
+          ],
+          [
+            "Outdated PF eligibility rules",
+            "Incorrect coverage decisions",
+            "Verify current EPFO notifications",
+          ],
+          [
+            "Incorrect ESI wage eligibility",
+            "Contribution discrepancies",
+            "Apply current notified ceiling",
+          ],
+          ["Wrong PT configuration", "State-level non-compliance", "Maintain State-wise settings"],
+          [
+            "Incorrect TDS projection",
+            "Under- or excess deduction",
+            "Recalculate projected taxable income",
+          ],
+          [
+            "Unauthorised deductions",
+            "Wage disputes and compliance exposure",
+            "Validate deduction authority",
+          ],
+          ["Incorrect final settlement", "Employee disputes", "Use an approved exit checklist"],
+        ],
+      },
+      {
+        type: "p",
+        text: "A monthly payroll audit helps identify these problems before salary disbursement.",
+      },
+      {
+        type: "h2",
+        text: "10. How HRMS Software Simplifies Payroll Processing",
+      },
+      {
+        type: "p",
+        text: "As organisations expand, manual payroll processing becomes increasingly difficult.",
+      },
+      {
+        type: "p",
+        text: "Multiple spreadsheets, attendance applications, leave registers and disconnected accounting records can create inconsistencies.",
+      },
+      {
+        type: "p",
+        text: "An integrated HRMS can help connect employee information and payroll-related workflows.",
+      },
+      {
+        type: "p",
+        text: "NGriffinPay is an integrated, AI-enabled HRMS developed by NGriffin Technologies. It brings together Core HR, attendance, leave, payroll, statutory workflows, employee self-service, performance, expenses and employee lifecycle management.",
+      },
+      {
+        type: "p",
+        text: "Its payroll capabilities support a more structured approach to salary administration.",
+      },
+      {
+        type: "h3",
+        text: "10.1 Centralised employee records",
+      },
+      {
+        type: "p",
+        text: "Employee information can be maintained within the broader HRMS environment, reducing repeated data entry across disconnected records.",
+      },
+      {
+        type: "h3",
+        text: "10.2 Attendance and leave coordination",
+      },
+      {
+        type: "p",
+        text: "Validated attendance and leave information can be used as inputs for payroll processing.",
+      },
+      {
+        type: "h3",
+        text: "10.3 Salary administration",
+      },
+      {
+        type: "p",
+        text: "Payroll teams can manage salary information and process applicable earnings and deductions through configured workflows.",
+      },
+      {
+        type: "h3",
+        text: "10.4 Statutory payroll workflows",
+      },
+      {
+        type: "p",
+        text: "Relevant statutory payroll information can be administered through configured processes. The employer must still verify legal applicability, wage calculations and statutory filing requirements.",
+      },
+      {
+        type: "h3",
+        text: "10.5 Employee self-service",
+      },
+      {
+        type: "p",
+        text: "Employees can access available salary-related information and payslips through configured employee self-service functionality.",
+      },
+      {
+        type: "h3",
+        text: "10.6 Better payroll visibility",
+      },
+      {
+        type: "p",
+        text: "Structured payroll information helps HR and Finance teams review employee compensation and payroll records.",
+      },
+      {
+        type: "h3",
+        text: "10.7 Employee lifecycle coordination",
+      },
+      {
+        type: "p",
+        text: "Joining, salary changes and separation information can be coordinated with payroll administration, subject to the organisation's configured processes.",
+      },
+      {
+        type: "p",
+        text: "Technology can reduce administrative work and improve record consistency. It does not replace the employer's responsibility to review legal requirements, approve payroll and complete statutory payments and filings.",
+      },
+      {
+        type: "h2",
+        text: "11. Payroll Processing Checklist for Indian Employers",
+      },
+      {
+        type: "p",
+        text: "The following checklist can be used before each monthly payroll run.",
+      },
+      {
+        type: "h3",
+        text: "Monthly payroll readiness",
+      },
+      {
+        type: "list",
+        items: [
+          "Employee master data reviewed",
+          "New joiners and exits updated",
+          "Salary revisions and variable pay approved",
+          "Attendance and leave records closed",
+          "Payable days and unpaid leave verified",
+          "Overtime and reimbursement inputs approved",
+          "PF eligibility and contribution calculations reviewed",
+          "ESI eligibility and contribution calculations reviewed",
+          "Professional Tax and LWF requirements checked",
+          "Salary TDS calculation updated",
+          "Other deductions legally validated",
+          "Payroll variance report reviewed",
+          "Net salary and bank payment total reconciled",
+          "Payslips generated and checked",
+          "Statutory deposits and filing calendar updated",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Conclusion: Make Payroll Processing Accurate, Controlled and Employee-Friendly",
+      },
+      {
+        type: "p",
+        text: "Payroll processing is a critical business function that connects HR administration, Finance operations and statutory compliance.",
+      },
+      {
+        type: "p",
+        text: "For Indian employers, an effective payroll process requires accurate employee information, validated attendance, correctly classified salary components, current statutory configurations and reliable payroll reconciliation.",
+      },
+      {
+        type: "p",
+        text: "The changes introduced through the Labour Codes and the Income-tax Act, 2025 make periodic payroll reviews particularly important. Businesses should ensure that salary structures and payroll systems reflect applicable current provisions rather than relying on outdated calculations.",
+      },
+      {
+        type: "p",
+        text: "An integrated HRMS can help organisations bring employee information, attendance, leave and payroll workflows together, making monthly salary administration more systematic.",
+      },
+      {
+        type: "p",
+        text: "**Simplify HR and payroll administration with NGriffinPay.**",
+      },
+      {
+        type: "p",
+        text: "NGriffinPay brings Core HR, attendance, leave, payroll, statutory workflows, employee self-service, performance, expenses and employee lifecycle management together in one integrated HRMS platform.",
+      },
+      {
+        type: "p",
+        text: "Explore NGriffinPay at www.ngriffinpay.in.",
+      },
+      {
+        type: "faq",
+        title: "Frequently Asked Questions",
+        items: [
+          {
+            q: "What is payroll processing in India?",
+            a: "Payroll processing is the calculation and administration of employee salaries, allowances, deductions, statutory contributions and net pay for a specified wage period. It also includes salary payment, payslip generation and applicable statutory reporting.",
+          },
+          {
+            q: "What are the main components of an Indian salary structure?",
+            a: "Common components include basic salary, DA, HRA, special allowances, variable pay and employer-funded benefits. The exact structure depends on the employment arrangement and applicable statutory requirements.",
+          },
+          {
+            q: "What is the difference between CTC, gross salary and net salary?",
+            a: "CTC represents the organisation's total employment cost. Gross salary generally represents employee earnings before employee-side deductions. Net salary is the amount payable after applicable deductions and adjustments.",
+          },
+          {
+            q: "What are the major statutory payroll deductions in India?",
+            a: "Depending on applicability, payroll may include employee PF, ESI, Professional Tax, Labour Welfare Fund and salary TDS. Other deductions may be made only where authorised under applicable law.",
+          },
+          {
+            q: "What is the new EPFO wage ceiling effective September 2026?",
+            a: "The Government announced an increase in the wage ceiling for mandatory EPFO coverage from ₹15,000 to ₹25,000 per month, effective 17 September 2026. Employers must apply the relevant Gazette notification and EPFO scheme instructions, including the rules concerning existing members and new enrolments.",
+          },
+          {
+            q: "What is the ESI wage ceiling in November 2026?",
+            a: "A Central Government notification dated 20 November 2026 specifies ₹21,000 per month as the general ESI membership wage ceiling, effective 21 November 2026. It specifies ₹25,000 for the covered category of persons with disabilities.",
+          },
+          {
+            q: "What is the 50% wage rule under the Code on Wages?",
+            a: "Under Section 2(y), where specified excluded components exceed 50% of total remuneration, or another percentage notified by the Central Government, the excess is added back to wages for the relevant statutory calculation. The components and calculation must be reviewed carefully.",
+          },
+          {
+            q: "Which Income-tax Act applies to salary payments made in Tax Year 2026–27?",
+            a: "The Income-tax Act, 2025 applies to salary payments made from 1 April 2026 onwards. The Income Tax Department identifies Section 392(1) as the salary TDS provision for Tax Year 2026–27.",
+          },
+          {
+            q: "Is Professional Tax the same across India?",
+            a: "No. Professional Tax is governed by State-level legislation. Rates, exemptions, payment procedures and applicability differ by State.",
+          },
+          {
+            q: "How can HRMS software improve payroll processing?",
+            a: "An integrated HRMS can coordinate employee records, attendance, leave, payroll workflows, statutory information and payslips. It helps reduce repeated manual work, but legal verification, approvals and statutory responsibilities remain with the employer.",
+          },
+          {
+            q: "Why is payroll reconciliation important?",
+            a: "Payroll reconciliation helps verify that employee records, attendance, salary calculations, statutory deductions and bank payment amounts agree before salary disbursement. It reduces the risk of incorrect payments and unresolved payroll discrepancies.",
+          },
+        ],
+      },
+      {
+        type: "h2",
+        text: "Research sources and statutory references",
+      },
+      {
+        type: "p",
+        text: "The following primary government sources were used for this article.",
+      },
+      {
+        type: "steps",
+        items: [
+          "**Ministry of Labour and Employment:** Code on Wages, 2019. Sections 2(y), 18 and related provisions address the definition of wages and authorised deductions.",
+        ],
+      },
+      {
+        type: "steps",
+        items: [
+          "**Ministry of Labour and Employment:** Additional FAQs on Labour Codes, dated 16 March 2026. Provides clarifications on the 50% wage calculation.",
+        ],
+      },
+      {
+        type: "steps",
+        items: [
+          "**Ministry of Labour and Employment:** Labour Codes – official rules and notifications. Includes the Central Rules and implementation notifications.",
+        ],
+      },
+      {
+        type: "steps",
+        items: [
+          "**Press Information Bureau, Government of India:** EPFO wage ceiling increase announced on 16 September 2026. Announces the change from ₹15,000 to ₹25,000 effective 17 September 2026.",
+        ],
+      },
+      {
+        type: "steps",
+        items: [
+          "**Press Information Bureau, Government of India:** EPFO wage ceiling implementation update. Refers to Gazette Notification S.O. 5109(E) and the revised coverage.",
+        ],
+      },
+      {
+        type: "steps",
+        items: [
+          "**Ministry of Labour and Employment, Gazette of India:** Notification S.O. 6339(E), dated 20 November 2026. Specifies the ESI wage ceiling effective 21 November 2026.",
+        ],
+      },
+      {
+        type: "steps",
+        items: [
+          "**Income Tax Department, Government of India:** TDS compliance FAQs. Explains the transition from the Income-tax Act, 1961 to the Income-tax Act, 2025 for salary TDS.",
+        ],
+      },
+      {
+        type: "steps",
+        items: [
+          "**Income Tax Department:** TDS rates for Tax Year 2026–27. Identifies salary TDS under Section 392 of the Income-tax Act, 2025.",
+        ],
+      },
+      {
+        type: "steps",
+        items: ["**India Code:** Code on Wages, 2019. Official statutory text."],
+      },
+      {
+        type: "p",
+        text: "**Editorial and legal disclaimer:** This article is intended for general HR, payroll and business information as of 9 December 2026. Statutory applicability, wage definitions, contribution rates, ceilings, tax provisions and filing requirements may change through legislation, rules, Gazette notifications and regulator directions. EPF, ESI, Professional Tax, LWF and income-tax calculations must be verified against the latest applicable provisions and the employee's circumstances. Illustrative calculations are not legal or tax determinations. Employers should obtain a case-specific payroll and compliance review before implementing salary restructuring or changing statutory deductions. This article does not constitute legal, tax or financial advice.",
+      },
+    ],
+  },
+  {
+    slug: "environment-protection-act-1986-industrial-compliance-india",
+    title: "Environment (Protection) Act, 1986: What Indian Businesses and Factories Need to Know",
+    date: "2026-12-11",
+    category: "Compliance",
+    author: "NGriffinPay Team",
+    image: I("environment-protection-act-1986-industrial-compliance-india.jpg"),
+    excerpt: "Understand the Environment (Protection) Act, 1986, its key provisions, factory approvals, pollution-control requirements, waste-management rules and environmental compliance responsibilities in India.",
+    content: [
+      {
+        type: "h2",
+        text: "Introduction",
+      },
+      {
+        type: "p",
+        text: "Environmental compliance has become an important responsibility for businesses operating manufacturing facilities, industrial units, warehouses and commercial establishments in India.",
+      },
+      {
+        type: "p",
+        text: "Industrial activities can generate air emissions, wastewater, hazardous waste, electronic waste, noise and other environmental impacts. Depending on the nature and scale of operations, businesses may need to obtain specific permissions, maintain environmental records, implement pollution-control measures and comply with prescribed standards.",
+      },
+      {
+        type: "p",
+        text: "One of India's key environmental laws is the **Environment (Protection) Act, 1986**. It provides the central legal framework for protecting and improving the environment and authorises the Central Government to prescribe standards, regulate activities and issue directions to prevent environmental pollution.",
+      },
+      {
+        type: "p",
+        text: "For business owners, factory management teams and compliance professionals, understanding this legislation is essential. However, it is equally important to recognise that the Act operates alongside several other environmental laws, rules and notifications. Compliance requirements depend on the actual industrial activity, processes, waste generated and applicable regulatory approvals.",
+      },
+      {
+        type: "h2",
+        text: "1. What is the Environment (Protection) Act, 1986?",
+      },
+      {
+        type: "p",
+        text: "The Environment (Protection) Act, 1986 is a central legislation enacted to provide for the protection and improvement of the environment and matters connected with it.",
+      },
+      {
+        type: "p",
+        text: "The Act was enacted on 23 May 1986 and came into force on 19 November 1986. It extends across India.",
+      },
+      {
+        type: "p",
+        text: "It is commonly described as an umbrella environmental legislation because it empowers the Central Government to take measures and make rules addressing different forms of environmental pollution.",
+      },
+      {
+        type: "p",
+        text: "These powers support regulatory frameworks covering areas such as:",
+      },
+      {
+        type: "list",
+        items: [
+          "Industrial emissions and effluent discharge.",
+          "Handling and management of hazardous substances.",
+          "Hazardous and other waste management.",
+          "Electronic waste management.",
+          "Battery waste management.",
+          "Environmental impact assessment and clearance.",
+          "Other environmental protection requirements prescribed through notifications and rules.",
+        ],
+      },
+      {
+        type: "callout",
+        title: "Important distinction",
+        text: "The Environment (Protection) Act is not a single environmental licence that every business must obtain. It is the parent legislation under which several rules, standards and regulatory requirements operate.",
+      },
+      {
+        type: "h2",
+        text: "2. Objectives and scope of the Act",
+      },
+      {
+        type: "p",
+        text: "The legislation seeks to establish a framework for preventing, controlling and reducing environmental pollution.",
+      },
+      {
+        type: "p",
+        text: "Its principal objectives include:",
+      },
+      {
+        type: "h3",
+        text: "A. Prevention of environmental pollution",
+      },
+      {
+        type: "p",
+        text: "The Act empowers the government to prescribe standards and take measures to prevent pollution affecting air, water and land.",
+      },
+      {
+        type: "h3",
+        text: "B. Regulation of industrial activities",
+      },
+      {
+        type: "p",
+        text: "Industrial operations may be subject to prescribed environmental standards, conditions and restrictions depending on their processes and environmental impact.",
+      },
+      {
+        type: "h3",
+        text: "C. Safe handling of hazardous substances",
+      },
+      {
+        type: "p",
+        text: "Businesses handling hazardous substances must follow the prescribed procedures and safeguards to prevent harm to people and the environment.",
+      },
+      {
+        type: "h3",
+        text: "D. Environmental monitoring and inspection",
+      },
+      {
+        type: "p",
+        text: "The Act provides powers for authorised officials to inspect premises, examine equipment and records, and collect environmental samples in accordance with the applicable legal procedure.",
+      },
+      {
+        type: "h3",
+        text: "E. Regulatory directions",
+      },
+      {
+        type: "p",
+        text: "The Central Government has powers to issue directions under Section 5. These can include directions for the closure, prohibition or regulation of an industry or operation, and stoppage or regulation of services such as electricity or water.",
+      },
+      {
+        type: "h2",
+        text: "3. Important provisions businesses should understand",
+      },
+      {
+        type: "p",
+        text: "The following provisions are particularly relevant to industries and businesses.",
+      },
+      {
+        type: "table",
+        head: ["Section", "Subject", "Business relevance"],
+        rows: [
+          [
+            "Section 3",
+            "Central Government's power to take measures",
+            "Enables environmental protection measures and regulatory action",
+          ],
+          [
+            "Section 5",
+            "Power to issue directions",
+            "Supports directions regulating or stopping certain industrial activities",
+          ],
+          [
+            "Section 6",
+            "Rules to regulate environmental pollution",
+            "Provides the basis for prescribed environmental rules",
+          ],
+          [
+            "Section 7",
+            "Emission and discharge standards",
+            "Industries must not exceed prescribed pollutant standards",
+          ],
+          [
+            "Section 8",
+            "Handling hazardous substances",
+            "Requires compliance with prescribed procedural safeguards",
+          ],
+          [
+            "Section 9",
+            "Furnishing information to authorities",
+            "Addresses duties in specified pollution incidents",
+          ],
+          ["Section 10", "Inspection powers", "Enables authorised inspections"],
+          [
+            "Section 11",
+            "Sampling powers",
+            "Provides the legal procedure for environmental sampling",
+          ],
+        ],
+      },
+      {
+        type: "h3",
+        text: "Section 7: Control of emissions and discharges",
+      },
+      {
+        type: "p",
+        text: "Section 7 prohibits any person carrying on an industry, operation or process from discharging or emitting environmental pollutants in excess of the prescribed standards.",
+      },
+      {
+        type: "p",
+        text: "For example, a manufacturing unit generating process wastewater must ensure that any discharge is within the applicable standards and is handled in accordance with the permissions and conditions governing the facility.",
+      },
+      {
+        type: "h3",
+        text: "Section 8: Handling hazardous substances",
+      },
+      {
+        type: "p",
+        text: "Section 8 requires persons handling hazardous substances to comply with the prescribed procedural safeguards.",
+      },
+      {
+        type: "p",
+        text: "Depending on the substance and activity, businesses may need appropriate storage arrangements, handling procedures, safety controls and emergency measures.",
+      },
+      {
+        type: "h3",
+        text: "Section 9: Information in certain cases",
+      },
+      {
+        type: "p",
+        text: "Section 9 addresses the furnishing of information to prescribed authorities or agencies in specified circumstances, including certain accidental discharges or emissions exceeding applicable standards.",
+      },
+      {
+        type: "p",
+        text: "Businesses should establish an incident-response procedure so that relevant personnel know how to contain, report and document an environmental incident.",
+      },
+      {
+        type: "h2",
+        text: "4. Environmental approvals and permissions for industries",
+      },
+      {
+        type: "p",
+        text: "A common misconception among business owners is that every factory must obtain the same environmental licence.",
+      },
+      {
+        type: "p",
+        text: "This is incorrect. The permissions applicable to an industrial unit depend on its location, activity, production process, pollution potential, waste streams and the relevant statutory framework.",
+      },
+      {
+        type: "p",
+        text: "The following approvals and regulatory requirements may be relevant.",
+      },
+      {
+        type: "h3",
+        text: "4.1 Consent to Establish (CTE)",
+      },
+      {
+        type: "p",
+        text: "Consent to Establish is generally obtained from the relevant State Pollution Control Board or Pollution Control Committee before establishing or undertaking an activity covered by the applicable consent requirements.",
+      },
+      {
+        type: "p",
+        text: "In Karnataka, the Karnataka State Pollution Control Board (KSPCB) administers relevant pollution-control consent processes.",
+      },
+      {
+        type: "p",
+        text: "The requirement and conditions depend on the applicable provisions of the Water (Prevention and Control of Pollution) Act, 1974, the Air (Prevention and Control of Pollution) Act, 1981, and relevant notifications and exemptions.",
+      },
+      {
+        type: "h3",
+        text: "4.2 Consent to Operate (CTO)",
+      },
+      {
+        type: "p",
+        text: "Consent to Operate is the applicable operating consent required for covered activities before commencing or continuing operations.",
+      },
+      {
+        type: "p",
+        text: "Businesses should review:",
+      },
+      {
+        type: "list",
+        items: [
+          "Whether their industrial activity requires consent.",
+          "The validity period and renewal conditions.",
+          "Approved production capacity and process descriptions.",
+          "Permitted emission and effluent conditions.",
+          "Requirements relating to pollution-control equipment.",
+          "Any reporting or monitoring conditions imposed by the authority.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A business should not assume that obtaining one consent automatically satisfies every environmental approval requirement.",
+      },
+      {
+        type: "h3",
+        text: "4.3 Environmental Clearance (EC)",
+      },
+      {
+        type: "p",
+        text: "Environmental Clearance is required for projects or activities falling within the applicable categories under the Environmental Impact Assessment (EIA) Notification, 2006, as amended.",
+      },
+      {
+        type: "p",
+        text: "It is not a universal requirement for every factory or commercial establishment.",
+      },
+      {
+        type: "p",
+        text: "Applicability depends on the project category, capacity, location and relevant notification provisions. Businesses proposing new projects or expansion should examine the applicable EIA schedule and amendments before proceeding.",
+      },
+      {
+        type: "h3",
+        text: "4.4 Waste-related authorisations and registrations",
+      },
+      {
+        type: "p",
+        text: "Certain activities may require additional registrations, authorisations or compliance under specific waste-management rules.",
+      },
+      {
+        type: "p",
+        text: "For example:",
+      },
+      {
+        type: "list",
+        items: [
+          "A facility generating regulated hazardous waste may have obligations under the Hazardous and Other Wastes (Management and Transboundary Movement) Rules, 2016.",
+          "Entities covered by the E-Waste (Management) Rules, 2022 may have registration, recordkeeping and other responsibilities.",
+          "Businesses covered by the Battery Waste Management Rules, 2022 may have relevant waste-management obligations.",
+          "Activities covered by the Solid Waste Management Rules, 2026 must be assessed under the updated framework.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The applicable obligations vary according to the business's role, such as generator, producer, manufacturer, refurbisher, recycler or bulk waste generator.",
+      },
+      {
+        type: "h2",
+        text: "5. Waste-management rules businesses should be aware of",
+      },
+      {
+        type: "p",
+        text: "The Environment (Protection) Act provides the legal basis for several rules addressing specific categories of waste and environmental risks.",
+      },
+      {
+        type: "p",
+        text: "For businesses, identifying the type of waste generated is often the first step towards determining the applicable compliance requirements.",
+      },
+      {
+        type: "h3",
+        text: "A. Hazardous and Other Wastes Rules, 2016",
+      },
+      {
+        type: "p",
+        text: "The Hazardous and Other Wastes (Management and Transboundary Movement) Rules, 2016 regulate specified hazardous and other waste streams.",
+      },
+      {
+        type: "p",
+        text: "Depending on applicability, an occupier may need to address:",
+      },
+      {
+        type: "list",
+        items: [
+          "Identification and classification of waste.",
+          "Safe storage and handling.",
+          "Authorisation requirements.",
+          "Transfer to authorised recyclers or treatment facilities.",
+          "Records and applicable returns.",
+          "Safe transportation and disposal.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A business should not classify waste as hazardous or non-hazardous merely on the basis of its appearance. Applicable schedules, process information and prescribed characteristics must be considered.",
+      },
+      {
+        type: "h3",
+        text: "B. E-Waste (Management) Rules, 2022",
+      },
+      {
+        type: "p",
+        text: "The E-Waste (Management) Rules, 2022 came into force on 1 April 2023.",
+      },
+      {
+        type: "p",
+        text: "They apply to specified entities involved in the manufacture, production, sale, transfer, purchase, refurbishing, dismantling, recycling and processing of covered electrical and electronic equipment and e-waste.",
+      },
+      {
+        type: "p",
+        text: "The rules provide an Extended Producer Responsibility framework and impose responsibilities on relevant entities, including registration and reporting requirements where applicable.",
+      },
+      {
+        type: "p",
+        text: "For example, an organisation manufacturing covered electronic equipment must assess its role under the rules rather than treating all electronic waste generated at its office as equivalent to producer obligations.",
+      },
+      {
+        type: "h3",
+        text: "C. Battery Waste Management Rules, 2022",
+      },
+      {
+        type: "p",
+        text: "The Battery Waste Management Rules, 2022 cover specified entities and activities involving waste batteries, including producers and other stakeholders involved in collection, segregation, refurbishment and recycling.",
+      },
+      {
+        type: "p",
+        text: "The rules establish an Extended Producer Responsibility framework for covered producers. Amendments have also been issued, so businesses should check the current consolidated requirements.",
+      },
+      {
+        type: "h3",
+        text: "D. Solid Waste Management Rules, 2026",
+      },
+      {
+        type: "p",
+        text: "An important recent regulatory development is the notification of the Solid Waste Management Rules, 2026.",
+      },
+      {
+        type: "p",
+        text: "The Ministry of Environment, Forest and Climate Change notified these rules on 27 January 2026, with effect from **1 April 2026**. They establish an updated framework for solid waste management and address responsibilities of various stakeholders, including local bodies, State Pollution Control Boards and concerned waste generators.",
+      },
+      {
+        type: "p",
+        text: "Businesses should review the new rules and determine their obligations based on the nature of the premises, waste generation and applicable definitions.",
+      },
+      {
+        type: "p",
+        text: "**Practical point:** Do not continue relying only on older solid-waste compliance checklists without checking the 2026 rules and any relevant implementation directions.",
+      },
+      {
+        type: "h2",
+        text: "6. Environmental compliance checklist for factories",
+      },
+      {
+        type: "p",
+        text: "Environmental compliance should be treated as an ongoing management responsibility rather than a one-time approval exercise.",
+      },
+      {
+        type: "p",
+        text: "The following checklist can help factory management and compliance teams organise their review.",
+      },
+      {
+        type: "table",
+        head: ["Compliance area", "What the business should review"],
+        rows: [
+          [
+            "Industrial activity",
+            "Confirm the correct industry classification and applicable environmental requirements",
+          ],
+          ["Establishment approval", "Check whether Consent to Establish is required and obtained"],
+          [
+            "Operating approval",
+            "Verify Consent to Operate applicability, conditions and validity",
+          ],
+          [
+            "Environmental Clearance",
+            "Assess whether the project falls within the EIA Notification schedule",
+          ],
+          [
+            "Air pollution",
+            "Review applicable emission standards and pollution-control arrangements",
+          ],
+          ["Water pollution", "Assess wastewater generation, treatment and permitted discharge"],
+          ["Hazardous substances", "Review storage, handling and prescribed safeguards"],
+          ["Waste management", "Identify each waste stream and applicable management rules"],
+          [
+            "Authorised disposal",
+            "Verify that regulated waste is transferred through permitted channels",
+          ],
+          [
+            "Records and returns",
+            "Maintain applicable registers, manifests, reports and statutory submissions",
+          ],
+          ["Monitoring", "Complete prescribed environmental monitoring and testing"],
+          [
+            "Incident response",
+            "Establish procedures for reporting and managing environmental incidents",
+          ],
+          ["Approval tracking", "Monitor validity periods, renewal dates and consent conditions"],
+        ],
+      },
+      {
+        type: "p",
+        text: "The exact documents, returns, testing frequency and approvals must be confirmed against the applicable legislation, State Board directions and conditions imposed on the facility.",
+      },
+      {
+        type: "h2",
+        text: "7. Penalties for non-compliance",
+      },
+      {
+        type: "p",
+        text: "Environmental violations can result in significant financial and operational consequences.",
+      },
+      {
+        type: "p",
+        text: "The Jan Vishwas (Amendment of Provisions) Act, 2023 amended the Environment (Protection) Act, with the relevant penalty amendments taking effect from **1 April 2024**. The revised framework introduced adjudication-based monetary penalties for specified contraventions.",
+      },
+      {
+        type: "p",
+        text: "Examples include:",
+      },
+      {
+        type: "table",
+        head: ["Provision", "Nature of contravention", "Statutory penalty framework"],
+        rows: [
+          [
+            "Section 14A",
+            "Violation of Section 7 or 8",
+            "₹1 lakh to ₹15 lakh; additional ₹50,000 per day for continuing contravention",
+          ],
+          [
+            "Section 14B",
+            "Violation of Sections 9, 10 or 11",
+            "₹10,000 to ₹5 lakh; additional ₹10,000 per day for continuing contravention",
+          ],
+          [
+            "Section 15",
+            "Other contraventions where no specific penalty is provided",
+            "₹10,000 to ₹15 lakh; additional ₹10,000 per day for continuing contravention",
+          ],
+          [
+            "Section 15A",
+            "Contravention by companies",
+            "₹1 lakh to ₹15 lakh; additional ₹1 lakh per day for continuing contravention",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "These are statutory penalty ranges, not automatic fines for every environmental lapse. The applicable provision, facts, adjudication process and any relevant orders must be considered.",
+      },
+      {
+        type: "p",
+        text: "In addition to monetary penalties under the Act, businesses may face other regulatory consequences, including directions restricting operations, closure-related action, or proceedings under other applicable environmental legislation.",
+      },
+      {
+        type: "h2",
+        text: "8. Practical examples: Why environmental applicability differs by industry",
+      },
+      {
+        type: "p",
+        text: "Environmental requirements cannot be determined merely by looking at a company's industry name. The actual process is critical.",
+      },
+      {
+        type: "p",
+        text: "Consider the following examples.",
+      },
+      {
+        type: "h3",
+        text: "Example 1: Dry-process electronic assembly",
+      },
+      {
+        type: "p",
+        text: "An establishment assembling electronic components through a completely dry process may have a different environmental compliance profile from a unit involving chemical treatment, plating or surface coating.",
+      },
+      {
+        type: "p",
+        text: "The assessment should consider:",
+      },
+      {
+        type: "list",
+        items: [
+          "Whether any process emissions are generated.",
+          "Whether wastewater is generated.",
+          "Whether hazardous substances are handled.",
+          "Whether electronic or other regulated waste is generated.",
+          "The applicable industry categorisation and State Board directions.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A dry-process description alone does not establish that every environmental permission is unnecessary.",
+      },
+      {
+        type: "h3",
+        text: "Example 2: Metal fabrication and surface treatment",
+      },
+      {
+        type: "p",
+        text: "A unit undertaking metal fabrication with chemical cleaning, electroplating or painting may generate different types of emissions, effluents and waste.",
+      },
+      {
+        type: "p",
+        text: "The business should assess the applicable consent requirements, pollution-control arrangements and waste-management obligations based on the actual process.",
+      },
+      {
+        type: "h3",
+        text: "Example 3: Office and commercial establishment",
+      },
+      {
+        type: "p",
+        text: "An office may generate ordinary solid waste, discarded electronic equipment and used batteries.",
+      },
+      {
+        type: "p",
+        text: "Even where industrial consents are not applicable, waste segregation, handover and other relevant waste-management responsibilities may still need to be assessed.",
+      },
+      {
+        type: "p",
+        text: "These examples illustrate why environmental compliance should be based on a process-specific assessment rather than a generic checklist.",
+      },
+      {
+        type: "faq",
+        title: "Frequently Asked Questions",
+        items: [
+          {
+            q: "Is the Environment (Protection) Act, 1986 applicable to all factories in India?",
+            a: "The Act extends across India and establishes broad environmental protection powers and requirements. However, the specific approvals, standards and rules applicable to a particular factory depend on its activities, processes, environmental impact and the relevant statutory provisions.",
+          },
+          {
+            q: "Is Environmental Clearance mandatory for every manufacturing unit?",
+            a: "No. Environmental Clearance is required for projects and activities covered by the applicable EIA Notification, 2006 and its amendments. It is not a universal requirement for all manufacturing units.",
+          },
+          {
+            q: "What is the difference between Consent to Establish and Consent to Operate?",
+            a: "Consent to Establish generally relates to setting up or undertaking a covered industrial activity. Consent to Operate relates to operating the covered activity. Their applicability, conditions and validity depend on the relevant pollution-control legislation and State Board requirements.",
+          },
+          {
+            q: "Does a factory need an environmental licence if it does not generate wastewater?",
+            a: "Not necessarily, but the absence of wastewater alone does not determine whether environmental consent or other permissions are required. Air emissions, waste generation, hazardous-substance handling, industry classification and other factors must also be examined.",
+          },
+          {
+            q: "What is the role of KSPCB in Karnataka?",
+            a: "The Karnataka State Pollution Control Board administers relevant pollution-control functions in Karnataka, including applicable consent processes, monitoring and enforcement under the laws within its jurisdiction.",
+          },
+          {
+            q: "What are the latest Solid Waste Management Rules?",
+            a: "The Solid Waste Management Rules, 2026 were notified on 27 January 2026 and came into effect on 1 April 2026. Businesses should assess their obligations under the updated framework rather than automatically relying on the earlier 2016 rules.",
+          },
+          {
+            q: "Can a company be penalised for not maintaining environmental records?",
+            a: "Yes, where recordkeeping or reporting is required under the applicable Act, rules, authorisation or regulatory direction, failure to comply may attract consequences under the relevant provision. The specific requirement and penalty must be checked against the applicable legal framework.",
+          },
+        ],
+      },
+      {
+        type: "h2",
+        text: "Conclusion",
+      },
+      {
+        type: "p",
+        text: "The Environment (Protection) Act, 1986 forms an important part of India's environmental regulatory framework. For businesses and factories, compliance involves more than obtaining a single approval. It requires understanding the actual manufacturing process, identifying environmental risks, securing applicable permissions, managing waste responsibly and maintaining ongoing compliance records.",
+      },
+      {
+        type: "p",
+        text: "With amendments and updated rules continuing to shape environmental regulation, organisations should periodically review their operations and verify the requirements applicable to each facility.",
+      },
+      {
+        type: "p",
+        text: "A structured compliance approach can help businesses reduce regulatory exposure, improve operational discipline and strengthen their environmental responsibility.",
+      },
+      {
+        type: "h3",
+        text: "How N Griffin and NGriffinPay support business operations",
+      },
+      {
+        type: "p",
+        text: "N Griffin Management Consulting brings experience in HR, payroll and labour-compliance management, helping organisations strengthen their workforce-related statutory and administrative processes.",
+      },
+      {
+        type: "p",
+        text: "For businesses looking to improve internal HR operations, **NGriffinPay** offers an integrated HRMS covering Core HR, attendance, leave, payroll, employee self-service, performance, expenses and employee lifecycle management.",
+      },
+      {
+        type: "p",
+        text: "Although HRMS software does not replace environmental approvals, pollution monitoring or EHS management systems, organised workforce records and employee administration can complement an organisation's broader compliance framework.",
+      },
+      {
+        type: "p",
+        text: "**Looking to streamline HR, payroll and workforce management? Explore NGriffinPay at www.ngriffinpay.in.**",
+      },
+    ],
+  },
 ];
 
 /* ---------- helpers ---------- */
