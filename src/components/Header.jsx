@@ -30,24 +30,25 @@ const HALF = Math.ceil(PRODUCTS.length / 2); // left column gets the extra item
 // Resources menu items [label, link] — add more here later (Case Studies, Guides …)
 const RESOURCES = [["Blogs", "/blog"]];
 
-// Location menu is hidden for now — set this to true to show it again
-const SHOW_LOCATION = false;
+// Location menu — each area opens its HRMS & payroll location page.
+// Links must match the route paths in App.jsx (some URLs keep their original spelling).
+const SHOW_LOCATION = true;
 
 const LOCATIONS = [
-  ["Bannerghatta Road", "#"],
-  ["JP Nagar", "#"],
-  ["HSR Layout", "#"],
-  ["Indranagar", "#"],
-  ["KIADB", "#"],
-  ["Basavanagudi", "#"],
-  ["Nelamangala", "#"],
-  ["Kormangala", "#"],
-  ["Whitefield", "#"],
-  ["ITPL", "#"],
-  ["Sarjapur", "#"],
-  ["Harohalli", "#"],
-  ["Magadi Road", "#"],
-  ["Electronic City", "#"],
+  ["Bannerghatta Road", "/hr-payroll-software-bannerghatta-road-bangalore"],
+  ["JP Nagar", "/hr-payroll-software-jp-nagar-bangalore"],
+  ["HSR Layout", "/hr-payroll-software-hsr-layout-bangalore"],
+  ["Indiranagar", "/hr-payroll-software-indranagar-bangalore"],
+  ["KIADB", "/hr-payroll-software-kiadb-bangalore"],
+  ["Basavanagudi", "/hr-payroll-software-basavanagudi-bangalore"],
+  ["Nelamangala", "/hr-payroll-software-nelamangala-bangalore"],
+  ["Koramangala", "/hr-payroll-software-kormangala-bangalore"],
+  ["Whitefield", "/hr-payroll-software-whitefield-bangalore"],
+  ["ITPL", "/hr-payroll-software-itpl-bangalore"],
+  ["Sarjapur", "/hr-payroll-software-sarjapur-bangalore"],
+  ["Harohalli", "/hr-payroll-software-harohalli-bangalore"],
+  ["Magadi Road", "/hr-payroll-software-magadi-road-bangalore"],
+  ["Electronic City", "/hr-payroll-software-electronic-city-bangalore"],
 ];
 
 export default function Header() {
@@ -229,7 +230,7 @@ export default function Header() {
           </div>
         </div>
 
-        {/* LOCATION dropdown (hidden while SHOW_LOCATION is false) */}
+        {/* LOCATION dropdown — links to the 14 location pages */}
         {SHOW_LOCATION && (
           <div {...item("location")}>
             <a href="#" onClick={toggle("location")}>
