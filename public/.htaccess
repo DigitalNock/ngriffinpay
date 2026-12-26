@@ -18,7 +18,13 @@ DirectoryIndex index.html
   # 3) Form endpoints: /api/contact → api/contact.php (same URLs as on Vercel)
   RewriteRule ^api/(contact|demo|demo-popup|enquiry)/?$ api/$1.php [L]
 
-  # 4) React Router: any other URL that is not a real file/folder → index.html
+  # 4) Location pages with their own SEO tags: /hr-payroll-software-xyz-bangalore → xyz.html
+  #    (the .html files are written by the build — see vite.config.js)
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^([a-z0-9-]+)/?$ $1.html [L]
+
+  # 5) React Router: any other URL that is not a real file/folder → index.html
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteCond %{REQUEST_URI} !^/api/

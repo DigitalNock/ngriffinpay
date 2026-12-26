@@ -43,6 +43,8 @@
 // If an image is missing, a built-in dashboard mockup is shown instead.
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useLocation } from "react-router-dom";
+import { LOCATION_SEO, applySeo } from "../locationSeo";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { I } from "../data";
@@ -1922,9 +1924,18 @@ export default function HrmsLocation({
   industries,
   checklist, // optional: { title: [plain, highlighted], items: [...], note }
 }) {
+  // On-page SEO: title, description, keywords, canonical, Open Graph, geo (see src/locationSeo.js)
+  const { pathname } = useLocation();
   useEffect(() => {
-    document.title = `Best HRMS & Payroll Software in ${area}, Bengaluru | NGriffinPay`;
-  }, [area]);
+    const path = pathname.replace(/\/+$/, "") || "/";
+    if (!LOCATION_SEO[path]) {
+      // page not listed in locationSeo.js — keep a sensible title
+      const prev = document.title;
+      document.title = `Best HRMS & Payroll Software in ${area}, Bengaluru | NGriffinPay`;
+      return () => (document.title = prev);
+    }
+    return applySeo(path); // puts the site's default tags back when leaving the page
+  }, [pathname, area]);
 
   return (
     <main className="loc-page">
